@@ -12,7 +12,7 @@ function cardFace(name, ctx, extra = '') {
   return `<button type="button" class="bcard${extra}" data-card="${esc(name)}" title="${esc(name)}">${inner}</button>`;
 }
 
-export function renderBoardState(state, moved, ctx) {
+export function renderBoardState(state, moved, ctx, format = 'speed') {
   const hi = (name, zone) => (moved.has(`${name}|${zone}`) ? ' hi' : '');
   const row = (zone, size, label) => {
     const cells = state[zone].map((name) => {
@@ -27,10 +27,16 @@ export function renderBoardState(state, moved, ctx) {
     const cards = state[zone].map((name) => cardFace(name, ctx, hi(name, zone))).join('');
     return `<div class="bpile"><span class="blabel">${esc(label)} (${state[zone].length})</span><div class="bcells bcells-wrap">${cards || '<span class="muted small">empty</span>'}</div></div>`;
   };
-  return `<div class="board">
-    ${row('spell-trap-zone', 5, 'Spell/Trap zone')}
+  // Rush: a Field Zone, 3 Spell/Trap zones and 3 Monster zones. Speed: 5 + 5 and 2 Extra Monster Zones.
+  const zones = format === 'rush'
+    ? `${row('field-zone', 1, 'Field Zone')}
+    ${row('spell-trap-zone', 3, 'Spell/Trap zone')}
+    ${row('monster-zone', 3, 'Monster zone')}`
+    : `${row('spell-trap-zone', 5, 'Spell/Trap zone')}
     ${row('monster-zone', 5, 'Monster zone')}
-    ${row('extra-monster-zone', 2, 'Extra Monster Zone')}
+    ${row('extra-monster-zone', 2, 'Extra Monster Zone')}`;
+  return `<div class="board">
+    ${zones}
     ${pile('hand', 'Hand')}
     <div class="bpiles">${pile('graveyard', 'Graveyard')}${pile('banished', 'Banished')}</div>
   </div>`;
@@ -43,8 +49,8 @@ export function stepCaption(step) {
 }
 
 // Every snapshot is rendered up front (start plus one per step); the browser only shows one at a time.
-export function renderScenarioBoard(scenario, ctx) {
-  const { states } = simulateScenario(scenario);
+export function renderScenarioBoard(scenario, ctx, format = 'speed') {
+  const { states } = simulateScenario(scenario, format);
   const total = scenario.steps.length;
   const panels = states
     .map((state, i) => {
@@ -54,7 +60,7 @@ export function renderScenarioBoard(scenario, ctx) {
       );
       return `<div class="board-step" data-board-step="${i}"${i === 0 ? '' : ' hidden'}>
       <p class="board-caption"><strong>${i === 0 ? 'Start.' : `Step ${i} of ${total}.`}</strong> ${esc(stepCaption(step))}</p>
-      ${renderBoardState(state, moved, ctx)}
+      ${renderBoardState(state, moved, ctx, format)}
     </div>`;
     })
     .join('');

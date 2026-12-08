@@ -64,3 +64,15 @@ What was built, in order, and why. Dates are the days the work was done (the git
 
 ## 2026-11-23: Icejade, a second build (Palladino BR)
 - **Icejade** now has two deck versions chosen in the play guide: YRalps (27 cards, full list) and Palladino BR (20 cards, the budget list with a single Ran Aegirine, 3 Lava Golem, 2 Kosmochlor and the Marincess Coral Anemone line). The guide's single `videoList` became two `videoLists`, the three old lines got `build: "yralps"`, and the new build has three lines (practice combo, replay vs Horus, replay vs Dark Magician), all going first. Four comparison topics were added to the Alternatives tab. Eight new card notes, banned/limited check done with `scripts/banlist-history.js`.
+
+## 2026-12-04: Rush Duel support
+- The user asked for a Rush Duel deck (Tomatosaurs, Magician of Black Chaos) and chose **full Rush support first** ([plans/2026-12-04-rush-support.md](plans/2026-12-04-rush-support.md)). Key fact: 416 Rush cards share a name with a different Speed card, so Rush is kept apart everywhere.
+- **Data**: `npm run fetch` also fetches Rush (`rush=true`) into `data/rush/` (3213 cards, 213 skills, 97 top decks).
+- **Board**: per-format rules in `board.js`; Rush has 3 Monster Zones, 3 Spell/Trap Zones and a Field Zone, no Extra Monster Zone and no Xyz materials.
+- **Site data**: `rush-cards.json`, `rush-skills.json` and Rush extra data; `index.json` entries carry `format`; a Rush deck page reads only Rush cards (`cardContext`).
+- **Speed/Rush switch** on the decks, collection, boxes and build pages, remembered in the browser. Rush cards owned are stored as `rush:<name>`, so existing collections need no change.
+- **Pictures**: the image script can fetch Rush pictures from Duel Links Meta (`--format rush`, 200 px WebP); nothing downloaded yet.
+- **Glossary**: a Rush Duel section (drawing to 5, Normal Summons, [REQUIREMENT]/[EFFECT], Maximum Summon, Legend cards, Ritual and Fusion Summon). The Legend line is worded from the Rush top decks in the data. The Extra Deck entry now also names Fusion monsters.
+
+## 2026-12-04: Magician of Black Chaos, the first Rush Duel guide
+- Tomatosaurs' deck profile (2026-12-03). Three play lines read from the Duel Log of his replays: going first (turn 1 set-up, turn 3 win) and going second (turn 2). The skill works from turn 2 of the duel, so the player going second uses it in their first turn.

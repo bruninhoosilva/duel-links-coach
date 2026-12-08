@@ -348,3 +348,5 @@ main p, main li, main dd { max-width: 78ch; }
 .play-pick { margin: 1rem 0 1.2rem; padding: .9rem 1.1rem .5rem; border: 1px solid var(--line-gold); border-radius: var(--radius); background: linear-gradient(180deg, var(--surface-2, rgba(255, 255, 255, .04)), transparent); }
 .play-pick .blabel { margin: .2rem 0 .3rem; font-weight: 700; }
 .play-pick .chips { margin: .2rem 0 .7rem; }
+.badge-rush { color: #ff9a8a; border-color: #ff9a8a; background: rgba(255, 154, 138, .08); }
+.format-switch { margin: 0 0 1rem; }

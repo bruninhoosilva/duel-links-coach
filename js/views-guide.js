@@ -134,7 +134,7 @@ export function renderPlay(guide, ctx = { cards: {} }, pick = {}) {
       <h2>${esc(sc.title)}</h2>
       <p class="muted">${esc(describeRequires(sc.requires))}</p>
       <p><span class="tag${sc.skillPlan?.uses ? ' tag-skill' : ''}">${sc.skillPlan?.uses ? 'Uses the skill' : 'Skill not used'}</span> ${esc(sc.skillPlan?.note ?? '')}</p>
-      ${hasBoard ? renderScenarioBoard(sc, ctx) : ''}
+      ${hasBoard ? renderScenarioBoard(sc, ctx, guide.format) : ''}
       <ol class="steps">${(sc.steps ?? []).map((st, i) => renderStep(st, i + 1, hasBoard, ctx)).join('')}</ol>
       ${sc.chainNotes ? `<p><strong>Chain notes:</strong> ${esc(sc.chainNotes)}</p>` : ''}
       <p><strong>End board:</strong> ${esc(sc.endBoard)}</p>

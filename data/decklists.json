@@ -4565,6 +4565,569 @@
       }
     ]
   },
+  "magician-of-black-chaos": {
+    "defaultId": "video",
+    "lists": [
+      {
+        "id": "video",
+        "video": true,
+        "author": "Tomatosaurs",
+        "event": "Video list",
+        "created": "2026-12-04",
+        "url": "https://www.youtube.com/watch?v=G_bPwRZCXMw",
+        "tier": null,
+        "main": [
+          {
+            "name": "Chaos Winged Dragon",
+            "count": 3
+          },
+          {
+            "name": "Balloon Butier",
+            "count": 3
+          },
+          {
+            "name": "Beaver Warrior on the March",
+            "count": 3
+          },
+          {
+            "name": "Griffore the Beckoner of Light",
+            "count": 3
+          },
+          {
+            "name": "Winged Dragon, Guardian of the Fortress #1",
+            "count": 1
+          },
+          {
+            "name": "Destructor Soldier Plumber",
+            "count": 3
+          },
+          {
+            "name": "Pot of Greed",
+            "count": 1
+          },
+          {
+            "name": "Over Rush Storm",
+            "count": 2
+          },
+          {
+            "name": "Curse of the Rising Light",
+            "count": 1
+          },
+          {
+            "name": "Black Magic Ritual",
+            "count": 3
+          },
+          {
+            "name": "Ceremonial Gate",
+            "count": 3
+          },
+          {
+            "name": "Trap Hole",
+            "count": 1
+          },
+          {
+            "name": "Shiny Shady",
+            "count": 3
+          }
+        ],
+        "extra": [
+          {
+            "name": "Magician of Black Chaos",
+            "count": 3
+          },
+          {
+            "name": "Ceremonial Knight",
+            "count": 3
+          },
+          {
+            "name": "Ceremonial Sorcerer",
+            "count": 3
+          }
+        ],
+        "mainSize": 30,
+        "extraSize": 9,
+        "distance": 0
+      },
+      {
+        "id": "6b121b0323d12e3ea991d3d6",
+        "author": "QuantumCubes",
+        "event": null,
+        "created": "2026-12-04",
+        "url": "https://www.duellinksmeta.com/top-decks/community-tournaments/quantum-rush/122/magician-of-chaos-rush!/quantumcubes/eBrPZ/",
+        "tier": null,
+        "main": [
+          {
+            "name": "Chaos Winged Dragon",
+            "count": 3
+          },
+          {
+            "name": "Balloon Butier",
+            "count": 3
+          },
+          {
+            "name": "Amazing Dealer",
+            "count": 3
+          },
+          {
+            "name": "Ultimate Flag Beast Boltricorn",
+            "count": 1
+          },
+          {
+            "name": "Beaver Warrior on the March",
+            "count": 3
+          },
+          {
+            "name": "Griffore the Beckoner of Light",
+            "count": 3
+          },
+          {
+            "name": "Pot of Greed",
+            "count": 1
+          },
+          {
+            "name": "Over Rush Storm",
+            "count": 3
+          },
+          {
+            "name": "Black Magic Ritual",
+            "count": 3
+          },
+          {
+            "name": "Ceremonial Gate",
+            "count": 3
+          },
+          {
+            "name": "Widespread Ruin",
+            "count": 1
+          },
+          {
+            "name": "Shiny Shady",
+            "count": 3
+          }
+        ],
+        "extra": [
+          {
+            "name": "Magician of Black Chaos",
+            "count": 3
+          },
+          {
+            "name": "Ceremonial Knight",
+            "count": 3
+          },
+          {
+            "name": "Ceremonial Sorcerer",
+            "count": 3
+          }
+        ],
+        "mainSize": 30,
+        "extraSize": 9,
+        "distance": 1.5
+      },
+      {
+        "id": "6b121b0323d12e3ea991d3d7",
+        "author": "Sak",
+        "event": null,
+        "created": "2026-12-04",
+        "url": "https://www.duellinksmeta.com/top-decks/community-tournaments/quantum-rush/122/magician-of-chaos-rush!/sak/fq9zi/",
+        "tier": null,
+        "main": [
+          {
+            "name": "Chaos Winged Dragon",
+            "count": 3
+          },
+          {
+            "name": "Balloon Butier",
+            "count": 3
+          },
+          {
+            "name": "Royal Rebel's Shout",
+            "count": 2
+          },
+          {
+            "name": "Ultimate Flag Beast Boltricorn",
+            "count": 1
+          },
+          {
+            "name": "Beaver Warrior on the March",
+            "count": 3
+          },
+          {
+            "name": "Griffore the Beckoner of Light",
+            "count": 3
+          },
+          {
+            "name": "Pot of Greed",
+            "count": 1
+          },
+          {
+            "name": "Over Rush Storm",
+            "count": 3
+          },
+          {
+            "name": "Black Magic Ritual",
+            "count": 3
+          },
+          {
+            "name": "Ceremonial Gate",
+            "count": 3
+          },
+          {
+            "name": "Buffered Slime",
+            "count": 1
+          },
+          {
+            "name": "Widespread Ruin",
+            "count": 1
+          },
+          {
+            "name": "Shiny Shady",
+            "count": 3
+          }
+        ],
+        "extra": [
+          {
+            "name": "Magician of Black Chaos",
+            "count": 3
+          },
+          {
+            "name": "Ceremonial Knight",
+            "count": 3
+          },
+          {
+            "name": "Ceremonial Sorcerer",
+            "count": 3
+          }
+        ],
+        "mainSize": 30,
+        "extraSize": 9,
+        "distance": 1.5
+      },
+      {
+        "id": "6b11d8fb7ca80c6f38a77123",
+        "author": "Kuro",
+        "event": "King of Games",
+        "created": "2026-12-03",
+        "url": "https://www.duellinksmeta.com/top-decks/king-of-games/december-2026/magician-of-chaos-rush!/kuro/HK2wG/",
+        "tier": null,
+        "main": [
+          {
+            "name": "Chaos Winged Dragon",
+            "count": 3
+          },
+          {
+            "name": "Plasmatic Model Lenoir",
+            "count": 2
+          },
+          {
+            "name": "Balloon Butier",
+            "count": 3
+          },
+          {
+            "name": "Ultimate Flag Beast Boltricorn",
+            "count": 1
+          },
+          {
+            "name": "Beaver Warrior on the March",
+            "count": 3
+          },
+          {
+            "name": "Griffore the Beckoner of Light",
+            "count": 3
+          },
+          {
+            "name": "Pot of Greed",
+            "count": 1
+          },
+          {
+            "name": "Over Rush Storm",
+            "count": 3
+          },
+          {
+            "name": "Black Magic Ritual",
+            "count": 3
+          },
+          {
+            "name": "Ceremonial Gate",
+            "count": 3
+          },
+          {
+            "name": "Buffered Slime",
+            "count": 1
+          },
+          {
+            "name": "Widespread Ruin",
+            "count": 1
+          },
+          {
+            "name": "Shiny Shady",
+            "count": 3
+          }
+        ],
+        "extra": [
+          {
+            "name": "Magician of Black Chaos",
+            "count": 3
+          },
+          {
+            "name": "Ceremonial Knight",
+            "count": 3
+          },
+          {
+            "name": "Ceremonial Sorcerer",
+            "count": 3
+          }
+        ],
+        "mainSize": 30,
+        "extraSize": 9,
+        "distance": 1.5
+      },
+      {
+        "id": "6b10cf468639b66760e9cfda",
+        "author": "Samir",
+        "event": null,
+        "created": "2026-12-03",
+        "url": "https://www.duellinksmeta.com/top-decks/community-tournaments/cloudy-city-rush-weekly/47/magician-of-chaos-rush!/samir/G1SY8/",
+        "tier": null,
+        "main": [
+          {
+            "name": "Chaos Winged Dragon",
+            "count": 3
+          },
+          {
+            "name": "Plasmatic Model Lenoir",
+            "count": 2
+          },
+          {
+            "name": "Balloon Butier",
+            "count": 3
+          },
+          {
+            "name": "Ultimate Flag Beast Boltricorn",
+            "count": 1
+          },
+          {
+            "name": "Beaver Warrior on the March",
+            "count": 3
+          },
+          {
+            "name": "Griffore the Beckoner of Light",
+            "count": 3
+          },
+          {
+            "name": "Pot of Greed",
+            "count": 1
+          },
+          {
+            "name": "Over Rush Storm",
+            "count": 3
+          },
+          {
+            "name": "Black Magic Ritual",
+            "count": 3
+          },
+          {
+            "name": "Ceremonial Gate",
+            "count": 3
+          },
+          {
+            "name": "Buffered Slime",
+            "count": 1
+          },
+          {
+            "name": "Widespread Ruin",
+            "count": 1
+          },
+          {
+            "name": "Shiny Shady",
+            "count": 3
+          }
+        ],
+        "extra": [
+          {
+            "name": "Magician of Black Chaos",
+            "count": 3
+          },
+          {
+            "name": "Ceremonial Knight",
+            "count": 3
+          },
+          {
+            "name": "Ceremonial Sorcerer",
+            "count": 3
+          }
+        ],
+        "mainSize": 30,
+        "extraSize": 9,
+        "distance": 1.5
+      },
+      {
+        "id": "6b121b0323d12e3ea991d3d9",
+        "author": "elchicokozmo",
+        "event": null,
+        "created": "2026-12-04",
+        "url": "https://www.duellinksmeta.com/top-decks/community-tournaments/quantum-rush/122/magician-of-chaos-rush!/elchicokozmo/AwjN9/",
+        "tier": null,
+        "main": [
+          {
+            "name": "Chaos Winged Dragon",
+            "count": 3
+          },
+          {
+            "name": "Plasmatic Model Lenoir",
+            "count": 2
+          },
+          {
+            "name": "Balloon Butier",
+            "count": 3
+          },
+          {
+            "name": "Ultimate Flag Beast Boltricorn",
+            "count": 1
+          },
+          {
+            "name": "Beaver Warrior on the March",
+            "count": 3
+          },
+          {
+            "name": "Griffore the Beckoner of Light",
+            "count": 3
+          },
+          {
+            "name": "Pot of Greed",
+            "count": 1
+          },
+          {
+            "name": "Over Rush Storm",
+            "count": 3
+          },
+          {
+            "name": "Black Magic Ritual",
+            "count": 3
+          },
+          {
+            "name": "Ceremonial Gate",
+            "count": 3
+          },
+          {
+            "name": "Nobody Phantom Thief",
+            "count": 1
+          },
+          {
+            "name": "Buffered Slime",
+            "count": 1
+          },
+          {
+            "name": "Widespread Ruin",
+            "count": 1
+          },
+          {
+            "name": "Shiny Shady",
+            "count": 3
+          }
+        ],
+        "extra": [
+          {
+            "name": "Magician of Black Chaos",
+            "count": 3
+          },
+          {
+            "name": "Ceremonial Knight",
+            "count": 3
+          },
+          {
+            "name": "Ceremonial Sorcerer",
+            "count": 3
+          }
+        ],
+        "mainSize": 31,
+        "extraSize": 9,
+        "distance": 2
+      },
+      {
+        "id": "6b1115bbcddcc3b7e62ddf3a",
+        "author": "kortezzy",
+        "event": "King of Games",
+        "created": "2026-12-03",
+        "url": "https://www.duellinksmeta.com/top-decks/king-of-games/december-2026/magician-of-chaos-rush!/kortezzy/-Kzhi/",
+        "tier": null,
+        "main": [
+          {
+            "name": "Chaos Winged Dragon",
+            "count": 3
+          },
+          {
+            "name": "Balloon Butier",
+            "count": 3
+          },
+          {
+            "name": "Royal Rebel's Shout",
+            "count": 2
+          },
+          {
+            "name": "Ultimate Flag Beast Boltricorn",
+            "count": 1
+          },
+          {
+            "name": "Beaver Warrior on the March",
+            "count": 3
+          },
+          {
+            "name": "Griffore the Beckoner of Light",
+            "count": 3
+          },
+          {
+            "name": "Pot of Greed",
+            "count": 1
+          },
+          {
+            "name": "Curse of the Rising Light",
+            "count": 2
+          },
+          {
+            "name": "Over Rush Storm",
+            "count": 2
+          },
+          {
+            "name": "Black Magic Ritual",
+            "count": 2
+          },
+          {
+            "name": "Ceremonial Gate",
+            "count": 3
+          },
+          {
+            "name": "Buffered Slime",
+            "count": 1
+          },
+          {
+            "name": "Widespread Ruin",
+            "count": 1
+          },
+          {
+            "name": "Shiny Shady",
+            "count": 3
+          }
+        ],
+        "extra": [
+          {
+            "name": "Magician of Black Chaos",
+            "count": 3
+          },
+          {
+            "name": "Ceremonial Knight",
+            "count": 3
+          },
+          {
+            "name": "Ceremonial Sorcerer",
+            "count": 3
+          }
+        ],
+        "mainSize": 30,
+        "extraSize": 9,
+        "distance": 4.5
+      }
+    ]
+  },
   "mathmech": {
     "defaultId": "video-ignister",
     "lists": [

@@ -10,6 +10,7 @@
 | [Elemental HERO](elemental-hero.md) | verified | 2026-10-20 | Miracle Neos Contact | 1 | 24 |
 | [Horus](horus.md) | verified | 2026-10-16 | Precious Cards of the Dark | 1 | 23 |
 | [Icejade](icejade.md) | verified | 2026-11-23 | A World of Ice and Water | 2 | 30 |
+| [Magician of Black Chaos](magician-of-black-chaos.md) | verified | 2026-12-04 | Black Chaos Rising | 1 | 16 |
 | [Mathmech](mathmech.md) | verified | 2026-11-09 | Mathmech Slicer | 2 | 29 |
 | [Memento](memento.md) | verified | 2026-10-14 | Precious Cards of the Dark | 1 | 26 |
 | [Red-Eyes](red-eyes.md) | verified | 2026-10-19 | Red-Eyes Armament | 1 | 25 |

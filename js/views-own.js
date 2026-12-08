@@ -3,7 +3,8 @@ import { esc } from './dom.js';
 // Export, import and clear controls, a one-time status message, and the backup reminder.
 // ctx.owned: the collection; ctx.ownMsg: result of the last import; ctx.backupNote: text from backupNudge().
 export function renderOwnTools(ctx) {
-  const any = Object.keys(ctx.owned ?? {}).length > 0;
+  // Export and clear act on the whole collection (Speed and Rush), not only the part this page shows.
+  const any = Object.keys(ctx.ownedAll ?? ctx.owned ?? {}).length > 0;
   return `<div class="own-tools">
     <button type="button" class="linklike" data-own-export${any ? '' : ' disabled'}>Export my collection</button>
     <label class="linklike own-import">Import a collection<input type="file" accept="application/json,.json" data-own-import class="sr-only"></label>

@@ -1,0 +1,755 @@
+{
+  "Amazing Dealer": {
+    "name": "Amazing Dealer",
+    "pt": null,
+    "image": "img/cards/rush/amazing-dealer.webp",
+    "type": "Monster",
+    "race": "Spellcaster",
+    "attribute": "WATER",
+    "level": 3,
+    "atk": 0,
+    "def": 1000,
+    "monsterType": [
+      "Effect"
+    ],
+    "text": "[REQUIREMENT] If you have 3 or less monsters in your Graveyard, pay 300 LP.\n[Effect] Send 3 cards from your hand to the Graveyard. Then, draw 3 cards.",
+    "obtain": [
+      {
+        "kind": "set",
+        "name": "High Dragon of Solid Strikes",
+        "boxType": "Deck Build Box",
+        "amount": 1,
+        "url": "https://www.duellinksmeta.com/articles/sets/deck-build-box-high-dragon-of-solid-strikes/"
+      },
+      {
+        "kind": "set",
+        "name": "Rush Selection Box Vol. 03",
+        "boxType": "Selection Box",
+        "amount": 2,
+        "url": "https://www.duellinksmeta.com/articles/sets/rush-selection-box-vol-03/"
+      }
+    ],
+    "maxAtk": null,
+    "legend": false
+  },
+  "Balloon Butier": {
+    "name": "Balloon Butier",
+    "pt": null,
+    "image": "img/cards/rush/balloon-butier.webp",
+    "type": "Monster",
+    "race": "Beast",
+    "attribute": "LIGHT",
+    "level": 4,
+    "atk": 1000,
+    "def": 500,
+    "monsterType": [
+      "Effect"
+    ],
+    "text": "[REQUIREMENT] During a turn you have not Special Summoned a monster.\n[EFFECT] Send the top 2 cards of your Deck to the Graveyard. Then, you can Special Summon 1 Level 6 or lower monster among the cards sent face-up to your field.",
+    "obtain": [
+      {
+        "kind": "set",
+        "name": "Eternal Genesis",
+        "boxType": "Mini Box",
+        "amount": 1,
+        "url": "https://www.duellinksmeta.com/articles/sets/eternal-genesis/"
+      }
+    ],
+    "maxAtk": null,
+    "legend": false
+  },
+  "Beaver Warrior on the March": {
+    "name": "Beaver Warrior on the March",
+    "pt": null,
+    "image": "img/cards/rush/beaver-warrior-on-the-march.webp",
+    "type": "Monster",
+    "race": "Beast-Warrior",
+    "attribute": "EARTH",
+    "level": 4,
+    "atk": 1200,
+    "def": 1500,
+    "monsterType": [
+      "Effect"
+    ],
+    "text": "[REQUIREMENT] During the turn you Normal Summoned this card.\n[EFFECT] Send the top 2 cards of your Deck to the Graveyard. Then, you can Special Summon 1 monster with 1200 ATK and 1500 DEF or 1400 ATK and 1200 DEF from your Graveyard in face-up Defense Position to your field.",
+    "obtain": [
+      {
+        "kind": "set",
+        "name": "Chaos Ritual Summon",
+        "boxType": "Mini Box",
+        "amount": 11,
+        "url": "https://www.duellinksmeta.com/articles/sets/chaos-ritual-summon/"
+      }
+    ],
+    "maxAtk": null,
+    "legend": false
+  },
+  "Black Magic Ritual": {
+    "name": "Black Magic Ritual",
+    "pt": null,
+    "image": "img/cards/rush/black-magic-ritual.webp",
+    "type": "Spell",
+    "race": "Ritual",
+    "attribute": null,
+    "level": null,
+    "atk": null,
+    "def": null,
+    "monsterType": [],
+    "text": "[REQUIREMENT] None\n[EFFECT] Ritual Summon \"Magician of Black Chaos\" by sending monsters from your hand and/or field to the Graveyard whose total Levels equal 8 or more as material (you cannot use more monsters than necessary as material).",
+    "obtain": [
+      {
+        "kind": "set",
+        "name": "Chaos Ritual Summon",
+        "boxType": "Mini Box",
+        "amount": 9,
+        "url": "https://www.duellinksmeta.com/articles/sets/chaos-ritual-summon/"
+      }
+    ],
+    "maxAtk": null,
+    "legend": false
+  },
+  "Buffered Slime": {
+    "name": "Buffered Slime",
+    "pt": null,
+    "image": "img/cards/rush/buffered-slime.webp",
+    "type": "Trap",
+    "race": "Normal",
+    "attribute": null,
+    "level": null,
+    "atk": null,
+    "def": null,
+    "monsterType": [],
+    "text": "[REQUIREMENT] When an opponent's Level 8 or lower monster declares an attack.\n[Effect] Send the top card of your Deck to the Graveyard. This turn, you take no battle damage. Also, if your LP are 3000 or more, take 2000 damage.",
+    "obtain": [
+      {
+        "kind": "other",
+        "name": "Special Set",
+        "url": null
+      }
+    ],
+    "maxAtk": null,
+    "legend": false
+  },
+  "Celtic Guardian": {
+    "name": "Celtic Guardian",
+    "pt": null,
+    "image": "img/cards/rush/celtic-guardian.webp",
+    "type": "Monster",
+    "race": "Warrior",
+    "attribute": "EARTH",
+    "level": 4,
+    "atk": 1400,
+    "def": 1200,
+    "monsterType": [
+      "Normal"
+    ],
+    "text": "An elf who learned to wield a sword, he baffles enemies with lightning-swift attacks.\n\n",
+    "obtain": [
+      {
+        "kind": "character",
+        "name": "Yuga Ohdo",
+        "level": "Starter Deck",
+        "url": "https://www.duellinksmeta.com/articles/farming/all-characters/yuga-ohdo/"
+      },
+      {
+        "kind": "character",
+        "name": "Gavin Sogetsu",
+        "level": "Starter Deck",
+        "url": "https://www.duellinksmeta.com/articles/farming/all-characters/gavin-sogetsu/"
+      },
+      {
+        "kind": "character",
+        "name": "Mimi Imimi",
+        "level": "Starter Deck",
+        "url": "https://www.duellinksmeta.com/articles/farming/all-characters/mimi-imimi/"
+      },
+      {
+        "kind": "character",
+        "name": "Roa Kassidy",
+        "level": "Starter Deck",
+        "url": "https://www.duellinksmeta.com/articles/farming/all-characters/roa-kassidy/"
+      },
+      {
+        "kind": "character",
+        "name": "Asana Mutsuba",
+        "level": "Starter Deck",
+        "url": "https://www.duellinksmeta.com/articles/farming/all-characters/asana-mutsuba/"
+      },
+      {
+        "kind": "character",
+        "name": "Yuhi Ohdo",
+        "level": "Starter Deck",
+        "url": "https://www.duellinksmeta.com/articles/farming/all-characters/yuhi-ohdo/"
+      },
+      {
+        "kind": "character",
+        "name": "Yudias Velgear",
+        "level": "Starter Deck",
+        "url": "https://www.duellinksmeta.com/articles/farming/all-characters/yudias-velgear/"
+      },
+      {
+        "kind": "character",
+        "name": "Maddox Sogetsu",
+        "level": "Starter Deck",
+        "url": "https://www.duellinksmeta.com/articles/farming/all-characters/maddox-sogetsu/"
+      },
+      {
+        "kind": "character",
+        "name": "Yuka Goha",
+        "level": "Starter Deck",
+        "url": "https://www.duellinksmeta.com/articles/farming/all-characters/yuka-goha/"
+      },
+      {
+        "kind": "character",
+        "name": "Tiadosia \"Tiger\" Kallister",
+        "level": "Starter Deck",
+        "url": "https://www.duellinksmeta.com/articles/farming/all-characters/tiadosia-tiger-kallister/"
+      },
+      {
+        "kind": "character",
+        "name": "Immi Imimi",
+        "level": "Starter Deck",
+        "url": "https://www.duellinksmeta.com/articles/farming/all-characters/immi-imimi/"
+      },
+      {
+        "kind": "character",
+        "name": "Saburamen",
+        "level": "Starter Deck",
+        "url": "https://www.duellinksmeta.com/articles/farming/all-characters/saburamen/"
+      },
+      {
+        "kind": "character",
+        "name": "Celestia Noodlina",
+        "level": "Drop",
+        "url": null
+      },
+      {
+        "kind": "character",
+        "name": "Celestia Noodlina",
+        "level": "Starter Deck",
+        "url": null
+      }
+    ],
+    "maxAtk": null,
+    "legend": false
+  },
+  "Ceremonial Gate": {
+    "name": "Ceremonial Gate",
+    "pt": null,
+    "image": "img/cards/rush/ceremonial-gate.webp",
+    "type": "Spell",
+    "race": "Ritual",
+    "attribute": null,
+    "level": null,
+    "atk": null,
+    "def": null,
+    "monsterType": [],
+    "text": "[REQUIREMENT] None\n[EFFECT] Ritual Summon \"Ceremonial Sorcerer\" or \"Ceremonial Knight\" by sending 1 or more face-up monster(s) whose total Levels equal 7 or more from your field to the Graveyard (cannot use additional monsters as material).",
+    "obtain": [
+      {
+        "kind": "set",
+        "name": "Chaos Ritual Summon",
+        "boxType": "Mini Box",
+        "amount": 9,
+        "url": "https://www.duellinksmeta.com/articles/sets/chaos-ritual-summon/"
+      }
+    ],
+    "maxAtk": null,
+    "legend": false
+  },
+  "Ceremonial Knight": {
+    "name": "Ceremonial Knight",
+    "pt": null,
+    "image": "img/cards/rush/ceremonial-knight.webp",
+    "type": "Monster",
+    "race": "Warrior",
+    "attribute": "DARK",
+    "level": 7,
+    "atk": 2300,
+    "def": 2500,
+    "monsterType": [
+      "Ritual",
+      "Effect"
+    ],
+    "text": "[REQUIREMENT] Send the top card of your Deck to the Graveyard.\n[EFFECT] This card gains 1000 ATK until the end of this turn. If you have a face-up Level 8 Spellcaster Type Ritual Monster on your field, all face-up monsters on your field gain 500 ATK until the end of this turn.",
+    "obtain": [
+      {
+        "kind": "set",
+        "name": "Chaos Ritual Summon",
+        "boxType": "Mini Box",
+        "amount": 1,
+        "url": "https://www.duellinksmeta.com/articles/sets/chaos-ritual-summon/"
+      }
+    ],
+    "maxAtk": null,
+    "legend": false
+  },
+  "Ceremonial Sorcerer": {
+    "name": "Ceremonial Sorcerer",
+    "pt": null,
+    "image": "img/cards/rush/ceremonial-sorcerer.webp",
+    "type": "Monster",
+    "race": "Spellcaster",
+    "attribute": "DARK",
+    "level": 7,
+    "atk": 2300,
+    "def": 2500,
+    "monsterType": [
+      "Ritual",
+      "Effect"
+    ],
+    "text": "[REQUIREMENT] If you have a face-up Level 8 Spellcaster Type Ritual Monster on your field.\n[EFFECT] Destroy 1 card on your opponent's field.",
+    "obtain": [
+      {
+        "kind": "set",
+        "name": "Chaos Ritual Summon",
+        "boxType": "Mini Box",
+        "amount": 1,
+        "url": "https://www.duellinksmeta.com/articles/sets/chaos-ritual-summon/"
+      }
+    ],
+    "maxAtk": null,
+    "legend": false
+  },
+  "Chaos Winged Dragon": {
+    "name": "Chaos Winged Dragon",
+    "pt": null,
+    "image": "img/cards/rush/chaos-winged-dragon.webp",
+    "type": "Monster",
+    "race": "Dragon",
+    "attribute": "WIND",
+    "level": 4,
+    "atk": 1400,
+    "def": 1200,
+    "monsterType": [
+      "Effect"
+    ],
+    "text": "[REQUIREMENT] During your Main Phase that you Normal or Special Summoned this card.\n[EFFECT] Set 1 \"Black Magic Ritual\" from your Graveyard to your Spell & Trap Zone. If you have not drawn a card during the Main Phase, you can also draw 1 card.",
+    "obtain": [
+      {
+        "kind": "set",
+        "name": "Chaos Ritual Summon",
+        "boxType": "Mini Box",
+        "amount": 1,
+        "url": "https://www.duellinksmeta.com/articles/sets/chaos-ritual-summon/"
+      }
+    ],
+    "maxAtk": null,
+    "legend": false
+  },
+  "Curse of the Rising Light": {
+    "name": "Curse of the Rising Light",
+    "pt": null,
+    "image": "img/cards/rush/curse-of-the-rising-light.webp",
+    "type": "Spell",
+    "race": "Normal",
+    "attribute": null,
+    "level": null,
+    "atk": null,
+    "def": null,
+    "monsterType": [],
+    "text": "[REQUIREMENT] Your opponent has 1 card or less in their hand.\n[EFFECT] Change 1 monster on your opponent's field to face-up Attack Position or face-down Defense Position. Then, if your opponent activated a Trap Card this turn, or if this turn is the first turn of the player going second, each player draws 2 cards.",
+    "obtain": [
+      {
+        "kind": "set",
+        "name": "Rush Selection Box Vol. 03",
+        "boxType": "Selection Box",
+        "amount": 2,
+        "url": "https://www.duellinksmeta.com/articles/sets/rush-selection-box-vol-03/"
+      }
+    ],
+    "maxAtk": null,
+    "legend": false
+  },
+  "Destructor Soldier Plumber": {
+    "name": "Destructor Soldier Plumber",
+    "pt": null,
+    "image": "img/cards/rush/destructor-soldier-plumber.webp",
+    "type": "Monster",
+    "race": "Wyrm",
+    "attribute": "FIRE",
+    "level": 4,
+    "atk": 1200,
+    "def": 1500,
+    "monsterType": [
+      "Normal"
+    ],
+    "text": "Demolish, construct, demolish, construct... Seeking a route to a utopia, this soldier pushes forth without relent.\n\n",
+    "obtain": [
+      {
+        "kind": "other",
+        "name": "Card Trader",
+        "url": null
+      }
+    ],
+    "maxAtk": null,
+    "legend": false
+  },
+  "Griffore the Beckoner of Light": {
+    "name": "Griffore the Beckoner of Light",
+    "pt": null,
+    "image": "img/cards/rush/griffore-the-beckoner-of-light.webp",
+    "type": "Monster",
+    "race": "Beast",
+    "attribute": "EARTH",
+    "level": 4,
+    "atk": 1200,
+    "def": 1500,
+    "monsterType": [
+      "Effect"
+    ],
+    "text": "[REQUIREMENT] Reveal 1 Warrior or Spellcaster Type Ritual Monster with 2500 or higher DEF in your Extra Deck.\n[EFFECT] Set 1 Ritual Spell that mentions the name of the monster revealed to meet the requirement, from your Graveyard to your Spell & Trap Zone.",
+    "obtain": [
+      {
+        "kind": "set",
+        "name": "Chaos Ritual Summon",
+        "boxType": "Mini Box",
+        "amount": 11,
+        "url": "https://www.duellinksmeta.com/articles/sets/chaos-ritual-summon/"
+      }
+    ],
+    "maxAtk": null,
+    "legend": false
+  },
+  "Magician of Black Chaos": {
+    "name": "Magician of Black Chaos",
+    "pt": null,
+    "image": "img/cards/rush/magician-of-black-chaos.webp",
+    "type": "Monster",
+    "race": "Spellcaster",
+    "attribute": "DARK",
+    "level": 8,
+    "atk": 2800,
+    "def": 2600,
+    "monsterType": [
+      "Ritual",
+      "Effect"
+    ],
+    "text": "This card's name becomes \"Dark Magician\" while in the Graveyard.\n[REQUIREMENT] None\n[EFFECT] None",
+    "obtain": [
+      {
+        "kind": "set",
+        "name": "Chaos Ritual Summon",
+        "boxType": "Mini Box",
+        "amount": 1,
+        "url": "https://www.duellinksmeta.com/articles/sets/chaos-ritual-summon/"
+      }
+    ],
+    "maxAtk": null,
+    "legend": false
+  },
+  "Nobody Phantom Thief": {
+    "name": "Nobody Phantom Thief",
+    "pt": null,
+    "image": "img/cards/rush/nobody-phantom-thief.webp",
+    "type": "Trap",
+    "race": "Normal",
+    "attribute": null,
+    "level": null,
+    "atk": null,
+    "def": null,
+    "monsterType": [],
+    "text": "[REQUIREMENT] When a monster on your field is destroyed by an opponent's attack or their card effect.\n[Effect] Draw 3 cards. Then, send 1 or more cards from your hand to the Graveyard. Then, if you have no monsters on your field, you take no battle damage from your opponent's Level 8 or lower monsters' attacks this turn.",
+    "obtain": [
+      {
+        "kind": "other",
+        "name": "Special Set",
+        "url": null
+      }
+    ],
+    "maxAtk": null,
+    "legend": false
+  },
+  "Over Rush Storm": {
+    "name": "Over Rush Storm",
+    "pt": null,
+    "image": "img/cards/rush/over-rush-storm.webp",
+    "type": "Spell",
+    "race": "Normal",
+    "attribute": null,
+    "level": null,
+    "atk": null,
+    "def": null,
+    "monsterType": [],
+    "text": "[REQUIREMENT] Place 2 monsters from your Graveyard on the bottom of the Deck in any order.\n[EFFECT] Place 1 Spell/Trap Card from your opponent's field on the bottom of the owner's Deck.",
+    "obtain": [
+      {
+        "kind": "set",
+        "name": "The Distant Neo Space",
+        "boxType": "Mini Box",
+        "amount": 1,
+        "url": "https://www.duellinksmeta.com/articles/sets/the-distant-neo-space/"
+      }
+    ],
+    "maxAtk": null,
+    "legend": false
+  },
+  "Plasmatic Model Lenoir": {
+    "name": "Plasmatic Model Lenoir",
+    "pt": null,
+    "image": "img/cards/rush/plasmatic-model-lenoir.webp",
+    "type": "Monster",
+    "race": "Thunder",
+    "attribute": "LIGHT",
+    "level": 4,
+    "atk": 1300,
+    "def": 800,
+    "monsterType": [
+      "Effect"
+    ],
+    "text": "[REQUIREMENT] During the turn you Normal Summoned this card, Send 1 card from your hand to the Graveyard.\n[EFFECT] Increase this card's Level by 4 until the end of this turn. If you have not drawn a card during the Main Phase, you can also draw 1 card.",
+    "obtain": [
+      {
+        "kind": "set",
+        "name": "Chaos Ritual Summon",
+        "boxType": "Mini Box",
+        "amount": 1,
+        "url": "https://www.duellinksmeta.com/articles/sets/chaos-ritual-summon/"
+      }
+    ],
+    "maxAtk": null,
+    "legend": false
+  },
+  "Pot of Greed": {
+    "name": "Pot of Greed",
+    "pt": null,
+    "image": "img/cards/rush/pot-of-greed.webp",
+    "type": "Spell",
+    "race": "Normal",
+    "attribute": null,
+    "level": null,
+    "atk": null,
+    "def": null,
+    "monsterType": [],
+    "text": "[REQUIREMENT] None\n[Effect] Draw 2 cards.",
+    "obtain": [
+      {
+        "kind": "other",
+        "name": "Special Campaigns",
+        "url": null
+      }
+    ],
+    "maxAtk": null,
+    "legend": true
+  },
+  "Royal Rebel's Shout": {
+    "name": "Royal Rebel's Shout",
+    "pt": null,
+    "image": "img/cards/rush/royal-rebel-s-shout.webp",
+    "type": "Monster",
+    "race": "Fiend",
+    "attribute": "LIGHT",
+    "level": 4,
+    "atk": 1200,
+    "def": 0,
+    "monsterType": [
+      "Effect"
+    ],
+    "text": "[REQUIREMENT] If your opponent has a face-up Level 7 or higher monster on their field, send 1 card from your hand to the Graveyard.\n[Effect] Send up to 2 random cards from your opponent's hand to the Graveyard.",
+    "obtain": [
+      {
+        "kind": "character",
+        "name": "Roa Kassidy",
+        "level": "Level 7",
+        "url": "https://www.duellinksmeta.com/articles/farming/all-characters/roa-kassidy/"
+      },
+      {
+        "kind": "character",
+        "name": "Roa Kassidy",
+        "level": "Level 13",
+        "url": "https://www.duellinksmeta.com/articles/farming/all-characters/roa-kassidy/"
+      },
+      {
+        "kind": "character",
+        "name": "Roa Kassidy",
+        "level": "Level 20",
+        "url": "https://www.duellinksmeta.com/articles/farming/all-characters/roa-kassidy/"
+      }
+    ],
+    "maxAtk": null,
+    "legend": false
+  },
+  "Shiny Shady": {
+    "name": "Shiny Shady",
+    "pt": null,
+    "image": "img/cards/rush/shiny-shady.webp",
+    "type": "Trap",
+    "race": "Normal",
+    "attribute": null,
+    "level": null,
+    "atk": null,
+    "def": null,
+    "monsterType": [],
+    "text": "[REQUIREMENT] When your opponent Normal or Special Summons a monster during their turn, send 1 card from your hand to the Graveyard.\n[EFFECT] Change up to 2 face-up Effect Monsters on the field to face-down Defense Position. Then, if you changed a monster on your opponent's field with 2600 or more original ATK to face-down Defense Position by this effect, gain 1500 LP.",
+    "obtain": [
+      {
+        "kind": "set",
+        "name": "Forbidden Fantastic Show",
+        "boxType": "Deck Build Box",
+        "amount": 1,
+        "url": "https://www.duellinksmeta.com/articles/sets/deck-build-box-forbidden-fantastic-show/"
+      }
+    ],
+    "maxAtk": null,
+    "legend": false
+  },
+  "Trap Hole": {
+    "name": "Trap Hole",
+    "pt": null,
+    "image": "img/cards/rush/trap-hole.webp",
+    "type": "Trap",
+    "race": "Normal",
+    "attribute": null,
+    "level": null,
+    "atk": null,
+    "def": null,
+    "monsterType": [],
+    "text": "[REQUIREMENT] When your opponent Normal Summons a monster with 1000 or more ATK.\n[Effect] Destroy that monster.",
+    "obtain": [
+      {
+        "kind": "other",
+        "name": "Special Set",
+        "url": null
+      }
+    ],
+    "maxAtk": null,
+    "legend": true
+  },
+  "Ultimate Flag Beast Boltricorn": {
+    "name": "Ultimate Flag Beast Boltricorn",
+    "pt": null,
+    "image": "img/cards/rush/ultimate-flag-beast-boltricorn.webp",
+    "type": "Monster",
+    "race": "Machine",
+    "attribute": "LIGHT",
+    "level": 3,
+    "atk": 1200,
+    "def": 200,
+    "monsterType": [
+      "Effect"
+    ],
+    "text": "[REQUIREMENT] If you have no other monsters on your field, send the top card of your Deck to the Graveyard.\n[Effect] 1 face-down Spell/Trap Card on your opponent's field cannot be activated until the end of your opponent's next turn.",
+    "obtain": [
+      {
+        "kind": "other",
+        "name": "Lifetime Missions",
+        "url": null
+      }
+    ],
+    "maxAtk": null,
+    "legend": false
+  },
+  "Widespread Ruin": {
+    "name": "Widespread Ruin",
+    "pt": null,
+    "image": "img/cards/rush/widespread-ruin.webp",
+    "type": "Trap",
+    "race": "Normal",
+    "attribute": null,
+    "level": null,
+    "atk": null,
+    "def": null,
+    "monsterType": [],
+    "text": "[REQUIREMENT] When an opponent's monster declares an attack.\n[Effect] Destroy 1 Attack Position monster with the highest ATK on your opponent's field.",
+    "obtain": [
+      {
+        "kind": "other",
+        "name": "Special Set",
+        "url": null
+      }
+    ],
+    "maxAtk": null,
+    "legend": true
+  },
+  "Winged Dragon, Guardian of the Fortress #1": {
+    "name": "Winged Dragon, Guardian of the Fortress #1",
+    "pt": null,
+    "image": "img/cards/rush/winged-dragon-guardian-of-the-fortress-1.webp",
+    "type": "Monster",
+    "race": "Dragon",
+    "attribute": "WIND",
+    "level": 4,
+    "atk": 1400,
+    "def": 1200,
+    "monsterType": [
+      "Normal"
+    ],
+    "text": "A dragon commonly found guarding mountain fortresses. Its signature attack is a sweeping dive from out of the blue.\n\n",
+    "obtain": [
+      {
+        "kind": "character",
+        "name": "Lucidien \"Luke\" Kallister",
+        "level": "Starter Deck",
+        "url": "https://www.duellinksmeta.com/articles/farming/all-characters/lucidien-luke-kallister/"
+      },
+      {
+        "kind": "character",
+        "name": "Romin Kassidy",
+        "level": "Starter Deck",
+        "url": "https://www.duellinksmeta.com/articles/farming/all-characters/romin-kassidy/"
+      },
+      {
+        "kind": "character",
+        "name": "Roa Kassidy",
+        "level": "Starter Deck",
+        "url": "https://www.duellinksmeta.com/articles/farming/all-characters/roa-kassidy/"
+      },
+      {
+        "kind": "character",
+        "name": "Nail Saionji",
+        "level": "Starter Deck",
+        "url": "https://www.duellinksmeta.com/articles/farming/all-characters/nail-saionji/"
+      },
+      {
+        "kind": "character",
+        "name": "Asana Mutsuba",
+        "level": "Starter Deck",
+        "url": "https://www.duellinksmeta.com/articles/farming/all-characters/asana-mutsuba/"
+      },
+      {
+        "kind": "character",
+        "name": "Yuamu Ohdo",
+        "level": "Starter Deck",
+        "url": "https://www.duellinksmeta.com/articles/farming/all-characters/yuamu-ohdo/"
+      },
+      {
+        "kind": "character",
+        "name": "Yudias Velgear",
+        "level": "Starter Deck",
+        "url": "https://www.duellinksmeta.com/articles/farming/all-characters/yudias-velgear/"
+      },
+      {
+        "kind": "character",
+        "name": "Zuwijo Zwil Velgear",
+        "level": "Starter Deck",
+        "url": "https://www.duellinksmeta.com/articles/farming/all-characters/zuwijo-zwil-velgear/"
+      },
+      {
+        "kind": "character",
+        "name": "Yuka Goha",
+        "level": "Starter Deck",
+        "url": "https://www.duellinksmeta.com/articles/farming/all-characters/yuka-goha/"
+      },
+      {
+        "kind": "character",
+        "name": "Yuro Goha",
+        "level": "Starter Deck",
+        "url": "https://www.duellinksmeta.com/articles/farming/all-characters/yuro-goha/"
+      },
+      {
+        "kind": "character",
+        "name": "Asaka Mutsuba",
+        "level": "Starter Deck",
+        "url": "https://www.duellinksmeta.com/articles/farming/all-characters/asaka-mutsuba/"
+      },
+      {
+        "kind": "character",
+        "name": "Celestia Noodlina",
+        "level": "Starter Deck",
+        "url": null
+      }
+    ],
+    "maxAtk": null,
+    "legend": false
+  }
+}

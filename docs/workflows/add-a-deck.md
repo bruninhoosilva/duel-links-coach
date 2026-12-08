@@ -52,7 +52,7 @@ npm run check            # 0 errors, 0 warnings for the new guide
 npm run build:site       # fails if the guide uses a card or skill that is not in the data
 node scripts/fetch-card-images.js --dry-run     # lists missing card pictures
 ```
-Missing pictures: ask the user for permission, then `node scripts/fetch-card-images.js` (small files from YGOPRODeck, saved in `site/img/cards/`). YGOPRODeck names files without leading zeros of the passcode (already handled in `scripts/lib/card-images.js`).
+Missing pictures: ask the user for permission, then `node scripts/fetch-card-images.js` (small files from YGOPRODeck, saved in `site/img/cards/`). YGOPRODeck names files without leading zeros of the passcode (already handled in `scripts/lib/card-images.js`). For a Rush deck add `--format rush` (see below).
 
 ## 6. Look at it
 ```bash
@@ -67,6 +67,15 @@ npm test
 git add guides site docs tests && git commit
 ```
 Then add anything uncertain to [../decks/known-issues.md](../decks/known-issues.md), tell the user what is uncertain, and **ask before publishing** ([publish.md](publish.md)).
+
+## Rush Duel decks
+The same steps, with these differences:
+- Set `"format": "rush"`. The guide is checked against `data/rush/cards.json` and `data/rush/skills.json`, not the Speed files. Many Rush cards share a name with a different Speed card (Dark Magician, Blue-Eyes White Dragon), so always read Rush text from `data/rush/`. `scripts/evidence.js` reads the Speed data only: query `data/rush/cards.json` directly.
+- Rush card text is written as `[REQUIREMENT]` (what you must do or have first) and `[EFFECT]`. MAXIMUM monsters have `maxAtk`; Legend cards have `legend: true`.
+- The table has 3 Monster Zones, 3 Spell/Trap Zones and a `field-zone` (1 card). There is no `extra-monster-zone` and no `overlay`: the validator rejects them.
+- Explain the Rush rules a beginner needs in the guide text (drawing until 5 cards, any number of Normal Summons, Tributes for Level 5+); the glossary has a Rush Duel section to link to.
+- Pictures: `node scripts/fetch-card-images.js --format rush --dry-run`, then (with the user's yes) without `--dry-run`. They come from Duel Links Meta (`_w200.webp`, about 21 KB each) into `site/img/cards/rush/`. After the first Rush download, check the picture shape against the card frames (the CSS frames are 177/254, the Speed shape).
+- Duel Links Meta's Rush top decks: `data/rush/decks.json` (and `site/data/rush-otherdecks.json`).
 
 ## Checklist
 - [ ] Skill found and described from its real text

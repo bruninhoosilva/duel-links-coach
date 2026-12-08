@@ -9,7 +9,7 @@ All card names must exist in `data/cards.json` (English names, exact spelling) a
 | Field | Required | Notes |
 |---|---|---|
 | `deck` | yes | Display name, also used to find the Meta deck lists (case-insensitive match) |
-| `format` | yes | `"speed"` (the standard Duel Links format) or `"rush"` |
+| `format` | yes | `"speed"` (the standard Duel Links format) or `"rush"`. A Rush guide is checked against the Rush cards and skills in `data/rush/` and uses the Rush table (see `moves` below) |
 | `status` | yes | `"draft"` or `"verified"` (only verified guides are published) |
 | `updated` | yes | `YYYY-MM-DD`, shown on the site |
 | `featuredCard` | no | Card shown beside the deck box on the Decks page |
@@ -67,6 +67,8 @@ Card step:
 Skill step: `{ "type": "skill", "skill": "Name", "when": "...", "needs": "...", "gives": "...", "used": true, "reason": "...", "confidence", "source", "moves" }`.
 
 `moves` replay the table: `from` and `to` are zones `hand`, `deck`, `extra-deck`, `graveyard`, `banished`, `monster-zone`, `extra-monster-zone`, `spell-trap-zone` or `overlay` (Xyz material; then `under` names the Xyz monster). The validator **simulates every scenario** and rejects an impossible move (a card that is not where the move says, a full zone, an Xyz with materials leaving the field). `deck` and `extra-deck` are not tracked, so cards can leave them freely. Field zones hold 5 (monster, spell/trap) and 2 (extra monster). A Field Spell is placed in `spell-trap-zone`.
+
+**Rush Duel guides** (`"format": "rush"`) are simulated on the Rush table: `monster-zone` holds 3, `spell-trap-zone` holds 3, and a Field Spell goes in `field-zone` (holds 1). Rush has no `extra-monster-zone` and no `overlay`: a move or a start state that uses them is an error ("Rush Duel has no Extra Monster Zone"). A Speed guide cannot use `field-zone`. The rules live in `RULES` in `site/js/board.js`; the play guide draws the 3 + 3 table for a Rush deck.
 
 `confidence`: `high` = shown clearly on screen or stated by the creator; `medium` = reconstructed from captions and card text (say so in the guide and to the user); `low` is not allowed in a verified guide.
 

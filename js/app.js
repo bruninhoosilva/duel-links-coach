@@ -1,4 +1,4 @@
-import { loadData, loadExtra } from './data.js';
+import { cardContext, loadData, loadExtra } from './data.js';
 import { esc } from './dom.js';
 import { parseRoute } from './router.js';
 import { handleBoardClick } from './board-ui.js';
@@ -18,6 +18,8 @@ import { renderBuildPage } from './views-build.js';
 import { renderOtherDeck } from './views-other-deck.js';
 import { addCard, cleanVersions, createVersion, deleteVersion, duplicateVersion, loadVersions, renameVersion, saveVersions, setCardCount, upsertVersion } from './versions.js';
 import { renderVersionResults } from './views-myversion.js';
+import { decksOfFormat, formatOfGuide, loadFormat, ownKey, ownedView, renderFormatSwitch, saveFormat } from './format.js';
+import { flyIntoHand, markNav, restoreOpenDetails, trackOpenDetails } from './page-ui.js';
 
 const app = document.getElementById('app');
 const dialog = document.getElementById('card-dialog');
@@ -33,23 +35,35 @@ const turns = new Map(); // deck slug -> 'first' or 'second', chosen in the hand
 const chosenLists = new Map(); // deck slug -> the deck list id chosen in the Deck lists tab
 let data = null;
 let currentSlug = null;
-let extra = null; // { searchIndex, otherdecks, extracards }, loaded the first time a page needs it
-let extraPromise = null; // the load of `extra` while it is in flight
+const extras = {}; // format -> { searchIndex, otherdecks, extracards }, loaded the first time a page needs it
+const extraLoads = {}; // format -> the load of its extra data while it is in flight
 let collectionQuery = '';
+let siteFormat = loadFormat(); // Speed Duel or Rush Duel, chosen with the switch on the decks and collection pages
 
-const pageCtx = () => ({
-  ...data,
-  ...(extra ?? {}),
-  cards: { ...(extra?.extracards ?? {}), ...data.cards },
-  owned,
-  listChoices,
-  ownMsg,
-  ownMsgKind,
-  backupNote: backupNudge(loadBackupMeta()),
-  versions,
-  verState: verState.get(currentSlug ?? ''),
-  playPick: playPick.get(currentSlug ?? ''),
-});
+// A deck page is in its guide's format; every other page in the format the reader switched to.
+const formatOfRoute = (route) => (route.name === 'deck' ? formatOfGuide(data.guides[route.slug]) : siteFormat);
+const pageFormat = () => (currentSlug ? formatOfGuide(data.guides[currentSlug]) : siteFormat);
+// Each page sees one format: its decks, its cards and its part of the collection (Rush cards are saved as "rush:<name>").
+const pageCtx = () => {
+  const format = pageFormat();
+  const extra = extras[format];
+  return {
+    ...data,
+    ...(extra ?? {}),
+    ...cardContext(data, extra, format),
+    format,
+    index: decksOfFormat(data.index, format),
+    owned: ownedView(owned, format),
+    ownedAll: owned,
+    listChoices,
+    ownMsg,
+    ownMsgKind,
+    backupNote: backupNudge(loadBackupMeta()),
+    versions,
+    verState: verState.get(currentSlug ?? ''),
+    playPick: playPick.get(currentSlug ?? ''),
+  };
+};
 // The pages that wait for the extra card data (search index, other decks, extra cards).
 const needsExtra = (route) => ['collection', 'boxes', 'build', 'other'].includes(route.name) || (route.name === 'deck' && route.tab === 'myversion');
 // A page that uses the extra data. The handlers that test it also accept `currentSlug`, which is set on every
@@ -67,15 +81,6 @@ function notFound() {
   return '<section><h1>Page not found</h1><p><a href="#/">Back to the decks</a></p></section>';
 }
 
-// Highlights the sidebar link of the section being shown.
-const NAV_OF = { decks: 'decks', deck: 'decks', other: 'collection', collection: 'collection', boxes: 'collection', build: 'build', glossary: 'glossary' };
-function markNav(routeName) {
-  for (const a of document.querySelectorAll('.side-nav a')) {
-    if (a.dataset.nav === NAV_OF[routeName]) a.setAttribute('aria-current', 'page');
-    else a.removeAttribute('aria-current');
-  }
-}
-
 // The play guide of a deck built from several videos lets the reader pick the deck version, then the situation.
 // What was picked is kept per deck while the page is open, and a link to one play line picks the version that holds it.
 const playPick = new Map(); // deck slug -> { build, scenario }
@@ -86,80 +91,49 @@ function pickFromAnchor(slug, route) {
   const sc = route.anchor ? data.guides[slug]?.scenarios?.find((x) => x.id === route.anchor && x.build) : null;
   if (sc) playPick.set(slug, { build: sc.build, scenario: sc.id });
 }
-// The boxes page: the boxes the reader opened stay open when marking a card redraws the page. The best box starts open.
-const openBoxes = new Set();
-let boxesSeeded = false;
-function restoreBoxes(route) {
-  if (route.name !== 'boxes') return;
-  const all = [...app.querySelectorAll('details.box-details')];
-  if (!boxesSeeded && all.length) {
-    openBoxes.add(all[0].dataset.box);
-    boxesSeeded = true;
-  }
-  for (const d of all) if (openBoxes.has(d.dataset.box)) d.open = true;
-  for (const f of app.querySelectorAll('details.deck-filter')) if (openFilters.has(f.dataset.fdeck)) f.open = true;
-}
-// The decks of the list filter the reader opened stay open when a chip redraws the page.
-const openFilters = new Set();
-app.addEventListener(
-  'toggle',
-  (event) => {
-    const d = event.target;
-    if (!d.matches?.('details.deck-filter')) return;
-    if (d.open) openFilters.add(d.dataset.fdeck);
-    else openFilters.delete(d.dataset.fdeck);
-  },
-  true,
-);
-app.addEventListener(
-  'toggle',
-  (event) => {
-    const d = event.target;
-    if (!d.matches?.('details.box-details')) return;
-    if (d.open) openBoxes.add(d.dataset.box);
-    else openBoxes.delete(d.dataset.box);
-  },
-  true,
-);
+trackOpenDetails(app);
 function render({ keepScroll = false } = {}) {
   const route = parseRoute(location.hash);
   const scroll = window.scrollY;
   currentSlug = null;
   let title = 'Duel Links Coach';
 
-  if (needsExtra(route) && !extra) {
+  const format = formatOfRoute(route);
+  if (needsExtra(route) && !extras[format]) {
     app.innerHTML = '<p class="muted">Loading the card data…</p>';
-    // One load at a time; when it lands, only touch the page if the user is still on a page that needs it.
-    extraPromise ??= loadExtra().then(
+    // One load per format at a time; when it lands, only touch the page if the user is still on a page that needs it.
+    extraLoads[format] ??= loadExtra(undefined, format).then(
       (loaded) => {
-        extra = loaded;
+        extras[format] = loaded;
         if (onCollectionPage()) render();
       },
       (err) => {
-        extraPromise = null; // let a later visit try again
+        delete extraLoads[format]; // let a later visit try again
         if (onCollectionPage()) app.innerHTML = `<p class="error">Could not load the card data (${esc(err.message)}).</p>`;
       },
     );
     return;
   }
 
+  const formatSwitch = renderFormatSwitch(siteFormat);
   if (route.name === 'decks') {
-    app.innerHTML = renderDeckList(data.index);
+    app.innerHTML = formatSwitch + renderDeckList(decksOfFormat(data.index, siteFormat), siteFormat);
   } else if (route.name === 'glossary') {
     app.innerHTML = renderGlossary();
     title = 'Glossary · Duel Links Coach';
   } else if (route.name === 'collection') {
-    app.innerHTML = renderCollectionPage(pageCtx(), collectionQuery);
+    app.innerHTML = formatSwitch + renderCollectionPage(pageCtx(), collectionQuery);
     title = 'My collection · Duel Links Coach';
   } else if (route.name === 'boxes') {
-    app.innerHTML = renderBoxesPage(pageCtx());
+    app.innerHTML = formatSwitch + renderBoxesPage(pageCtx());
     title = 'Which box should I open? · Duel Links Coach';
   } else if (route.name === 'build') {
-    app.innerHTML = renderBuildPage(pageCtx());
+    app.innerHTML = formatSwitch + renderBuildPage(pageCtx());
     title = 'What can I build? · Duel Links Coach';
   } else if (route.name === 'other') {
+    const others = extras[format].otherdecks ?? {};
     app.innerHTML = renderOtherDeck(pageCtx(), route.slug);
-    title = `${(Object.hasOwn(extra.otherdecks ?? {}, route.slug) && extra.otherdecks[route.slug].name) || 'Deck'} · Duel Links Coach`;
+    title = `${(Object.hasOwn(others, route.slug) && others[route.slug].name) || 'Deck'} · Duel Links Coach`;
   } else if (route.name === 'deck' && Object.hasOwn(data.guides, route.slug)) {
     const guide = data.guides[route.slug];
     currentSlug = route.slug;
@@ -171,26 +145,11 @@ function render({ keepScroll = false } = {}) {
   }
   document.title = title;
   markNav(route.name);
-  restoreBoxes(route);
+  restoreOpenDetails(app, route);
 
   if (keepScroll) window.scrollTo(0, scroll);
   else if (route.anchor && document.getElementById(`sc-${route.anchor}`)) document.getElementById(`sc-${route.anchor}`).scrollIntoView();
   else window.scrollTo(0, 0);
-}
-
-// Slide the card that was just added from where it was tapped into its place in the hand.
-function flyIntoHand(from, slot, delay = 0) {
-  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-  const el = document.querySelector(`[data-hand-slot="${slot}"]`);
-  if (!el?.animate) return;
-  const to = el.getBoundingClientRect();
-  el.animate(
-    [
-      { transform: `translate(${from.left - to.left}px, ${from.top - to.top}px) scale(${from.width / to.width})`, opacity: 0.85 },
-      { transform: 'none', opacity: 1 },
-    ],
-    { duration: 380, delay, fill: 'backwards', easing: 'cubic-bezier(.2,.8,.2,1)' },
-  );
 }
 
 // The card pop-up can move to the cards beside the one you opened: the other tiles of the same deck list,
@@ -208,9 +167,10 @@ function cardSequence(button) {
 function showCard({ keepScroll = false } = {}) {
   const name = cardSeq.names[cardSeq.index];
   const nav = cardSeq.names.length > 1 ? { index: cardSeq.index, total: cardSeq.names.length } : null;
-  // On a deck page, a card added from the search may exist only in the extra card data: use it once loaded.
+  // pageCtx() holds the cards of the page's format; on a Speed page it adds the extra card data once loaded
+  // (a card added from the search may exist only there).
   dialog.innerHTML = currentSlug
-    ? renderCardDialog(name, data.guides[currentSlug], extra ? pageCtx() : { ...data, owned }, currentSlug, nav)
+    ? renderCardDialog(name, data.guides[currentSlug], pageCtx(), currentSlug, nav)
     : renderCardDialog(name, null, pageCtx(), undefined, nav);
   if (!keepScroll) dialog.scrollTop = 0;
   if (!dialog.open) dialog.showModal();
@@ -263,6 +223,14 @@ document.addEventListener('click', (event) => {
     document.querySelector(again)?.focus({ preventScroll: true });
     return;
   }
+  const formatChip = event.target.closest('[data-format]');
+  if (formatChip) {
+    siteFormat = formatChip.dataset.format === 'rush' ? 'rush' : 'speed';
+    saveFormat(siteFormat);
+    render({ keepScroll: true });
+    document.querySelector(`[data-format="${siteFormat}"]`)?.focus({ preventScroll: true });
+    return;
+  }
   const listChip = event.target.closest('[data-box-list]');
   const listPreset = event.target.closest('[data-box-lists]');
   if ((listChip || listPreset) && onCollectionPage()) {
@@ -273,7 +241,7 @@ document.addEventListener('click', (event) => {
       if (list) listChoices = toggleList(listChoices, slug, deckData, list);
     } else {
       const mode = listPreset.dataset.boxLists;
-      listChoices = mode === 'default' ? defaultChoices() : setAllLists(data.index, data.decklists, mode === 'all');
+      listChoices = mode === 'default' ? defaultChoices() : setAllLists(pageCtx().index, data.decklists, mode === 'all');
     }
     saveListChoices(listChoices);
     render({ keepScroll: true });
@@ -283,7 +251,7 @@ document.addEventListener('click', (event) => {
   }
   const ownBtn = event.target.closest('[data-own]');
   if (ownBtn && (currentSlug || onCollectionPage())) {
-    owned = changeOwned(owned, ownBtn.dataset.own, Number(ownBtn.dataset.delta));
+    owned = changeOwned(owned, ownKey(ownBtn.dataset.own, pageFormat()), Number(ownBtn.dataset.delta));
     ownMsg = saveWarning(saveCollection(owned));
     noteChange();
     render({ keepScroll: true });
@@ -307,7 +275,7 @@ document.addEventListener('click', (event) => {
   }
   const checkRestBtn = event.target.closest('[data-own-checkrest]');
   if (checkRestBtn && (currentSlug || onCollectionPage())) {
-    owned = checkRest(owned, JSON.parse(checkRestBtn.dataset.ownCheckrest));
+    owned = checkRest(owned, JSON.parse(checkRestBtn.dataset.ownCheckrest).map((name) => ownKey(name, pageFormat())));
     ownMsg = saveWarning(saveCollection(owned));
     noteChange();
     render({ keepScroll: true });

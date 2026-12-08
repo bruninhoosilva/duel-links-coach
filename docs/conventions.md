@@ -22,7 +22,7 @@ Read this before changing anything. It records how the project owner wants the w
 | Decision | Why |
 |---|---|
 | Static site, no server, no live API calls | Free hosting, simple, nothing to maintain |
-| Standard format = "Speed" on Duel Links Meta; Rush later | Duel Links already plays by Speed Duel rules |
+| Standard format = "Speed" on Duel Links Meta; Rush Duel supported since 2026-12-04, always kept apart (own data, own site files, own collection keys `rush:<name>`) | Duel Links plays by Speed Duel rules; Rush reuses Speed card names with different cards |
 | Public GitHub Pages hosting **with the Konami card images** | The user chose it. Card artwork belongs to Konami and is shown only as a reference for the guides; the footer says "unofficial fan tool" and the Pages README invites rights holders to open an issue |
 | Separate site-only repository for hosting; the project repository is never pushed | The project folder has no remote and sits inside unrelated personal files |
 | Dark navy and gold in-game look, Cinzel titles + Source Sans 3 body | User request: closer to Duel Links, text very readable |

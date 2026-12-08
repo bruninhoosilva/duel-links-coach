@@ -8021,6 +8021,1121 @@
       }
     ]
   },
+  "magician-of-black-chaos": {
+    "deck": "Magician of Black Chaos",
+    "format": "rush",
+    "status": "verified",
+    "updated": "2026-12-04",
+    "featuredCard": "Magician of Black Chaos",
+    "metaDeck": "Magician of Chaos: Rush!",
+    "skill": {
+      "name": "Black Chaos Rising",
+      "enablerCards": [
+        "Beaver Warrior on the March",
+        "Griffore the Beckoner of Light",
+        "Chaos Winged Dragon",
+        "Destructor Soldier Plumber",
+        "Winged Dragon, Guardian of the Fortress #1"
+      ],
+      "trigger": "From turn 2 of the duel on (your first turn if you go second, your second turn if you go first), by showing a monster with 1200 ATK and 1500 DEF, or 1400 ATK and 1200 DEF, from your hand.",
+      "enabler": "Your deck may hold no Level 5 or higher monster except Dark Magician and Dark Magician Girl, and your Extra Deck must hold only Ritual monsters. Then the skill adds up to 2 cards from your deck to your hand, picked from Black Magic Ritual, Ceremonial Gate and the 1200/1500 or 1400/1200 monsters, and you send 1 card from your hand to the Graveyard. 13 cards in this list can be shown to start it."
+    },
+    "sources": [
+      {
+        "title": "RITUALS ARE HERE AND THEY'RE BROKEN!! | Rush Duel Links Deck Profile: Magician of Black Chaos!!",
+        "creator": "Tomatosaurs",
+        "language": "English",
+        "url": "https://www.youtube.com/watch?v=G_bPwRZCXMw"
+      }
+    ],
+    "gamePlan": "In Rush Duel your Ritual monsters wait in the Extra Deck, and only the two Ritual Spells sit in the main deck. Fill the field (and, for Black Magic Ritual, your hand) with Level 4 monsters, play a Ritual Spell, and send monsters whose Levels add up to 8 (Magician of Black Chaos) or 7 (Ceremonial Sorcerer or Knight) to the Graveyard. Chaos Winged Dragon and Griffore set used Ritual Spells back from the Graveyard, so you can summon again and again. With Magician of Black Chaos on the field, each Ceremonial Sorcerer destroys one of the opponent's cards, and Ceremonial Knight makes all your monsters stronger. The deck often wins on its second turn by clearing the board and attacking with three big monsters.",
+    "strengths": [
+      "Its skill searches 2 cards and 13 cards in the deck can start it.",
+      "Chaos Winged Dragon, Beaver Warrior on the March and Griffore keep giving back Ritual Spells, so the deck rarely runs out of plays.",
+      "Ceremonial Sorcerer can be summoned several times in a turn and destroys a card each time while Magician of Black Chaos is on the field.",
+      "It can fill all three monster zones with big monsters and win in one attack turn."
+    ],
+    "weaknesses": [
+      "Shiny Shady (turning its monsters face down) is a real problem: this deck cannot Tribute Summon, so the only way it clears its own face-down monster is to use it as material for Black Magic Ritual.",
+      "Many Trap Cards slow it down; it then has to play a longer game.",
+      "Ritual Spells cannot use more material than needed: an exact Level total is required, so the board can get clogged.",
+      "The deck sends many cards from your deck to the Graveyard: in a long game, count the cards left (the creator lost a game by running out)."
+    ],
+    "cards": [
+      {
+        "name": "Chaos Winged Dragon",
+        "role": "starter",
+        "copies": 3,
+        "note": "When you Normal or Special Summon it, set a Black Magic Ritual from your Graveyard to your Spell & Trap Zone; if you have not drawn a card during the Main Phase, you also draw 1. That draw is why you play Pot of Greed and Curse of the Rising Light after it, not before. Shown to start the skill (1400/1200)."
+      },
+      {
+        "name": "Beaver Warrior on the March",
+        "role": "starter",
+        "copies": 3,
+        "note": "Only when Normal Summoned: send the top 2 cards of your deck to the Graveyard, then you can Special Summon a 1200/1500 or 1400/1200 monster from your Graveyard in Defense Position. Bringing back Chaos Winged Dragon or Griffore gives you their effect too. Shown to start the skill (1200/1500)."
+      },
+      {
+        "name": "Griffore the Beckoner of Light",
+        "role": "extender",
+        "copies": 3,
+        "note": "Show a Ritual monster from your Extra Deck to set its Ritual Spell from your Graveyard to your Spell & Trap Zone. This is how you reuse Ceremonial Gate (Chaos Winged Dragon only brings back Black Magic Ritual). Shown to start the skill (1200/1500)."
+      },
+      {
+        "name": "Balloon Butier",
+        "role": "extender",
+        "copies": 3,
+        "note": "In a turn you have not Special Summoned: send the top 2 cards of your deck to the Graveyard, then you can Special Summon a Level 6 or lower monster among them. It fills the Graveyard and can bring out Chaos Winged Dragon or Griffore. Use it before any other Special Summon that turn."
+      },
+      {
+        "name": "Destructor Soldier Plumber",
+        "role": "extender",
+        "copies": 3,
+        "note": "A Normal Monster with no effect. It is here for its stats (1200/1500), which start the skill, and as a Level 4 body for the Ritual Spells or extra damage.",
+        "substitutes": [
+          {
+            "name": "Celtic Guardian",
+            "why": "Not named by the creator: any monster with 1200/1500 or 1400/1200 starts the skill, and Celtic Guardian (Normal, 1400/1200) is one. The creator calls these Normal Monsters a way to start the skill more often."
+          }
+        ]
+      },
+      {
+        "name": "Winged Dragon, Guardian of the Fortress #1",
+        "role": "extender",
+        "copies": 1,
+        "note": "A Normal Monster (1400/1200) that starts the skill, like Destructor Soldier Plumber."
+      },
+      {
+        "name": "Black Magic Ritual",
+        "role": "extender",
+        "copies": 3,
+        "note": "Ritual Summons Magician of Black Chaos with monsters from your hand and/or field whose Levels add up to 8. It is the only Ritual Spell that can use cards in your hand and face-down monsters, so it fills your third monster zone and clears a monster flipped face down by Shiny Shady."
+      },
+      {
+        "name": "Ceremonial Gate",
+        "role": "extender",
+        "copies": 3,
+        "note": "Ritual Summons Ceremonial Sorcerer or Ceremonial Knight with face-up monsters from your field whose Levels add up to 7 or more. You can send a Ceremonial Sorcerer that already used its effect to summon a new one."
+      },
+      {
+        "name": "Magician of Black Chaos",
+        "role": "payoff",
+        "copies": 3,
+        "note": "Extra Deck. Level 8, 2800 ATK, no effect except that its name becomes Dark Magician in the Graveyard. Having it face up switches on the Ceremonial monsters."
+      },
+      {
+        "name": "Ceremonial Sorcerer",
+        "role": "removal",
+        "copies": 3,
+        "note": "Extra Deck. While you have a face-up Level 8 Spellcaster Ritual monster (Magician of Black Chaos), destroy 1 card on the opponent's field. Summon it again with Ceremonial Gate to destroy more."
+      },
+      {
+        "name": "Ceremonial Knight",
+        "role": "payoff",
+        "copies": 3,
+        "note": "Extra Deck. Send the top card of your deck to the Graveyard: it gains 1000 ATK this turn, and with Magician of Black Chaos face up all your face-up monsters gain 500 ATK. Usually the finisher."
+      },
+      {
+        "name": "Pot of Greed",
+        "role": "extender",
+        "copies": 1,
+        "note": "Legend card. Draw 2 cards. Play it after Chaos Winged Dragon's effect, because that effect only draws if you have not drawn in the Main Phase."
+      },
+      {
+        "name": "Over Rush Storm",
+        "role": "removal",
+        "copies": 2,
+        "note": "Put 2 monsters from your Graveyard on the bottom of your deck (Ritual monsters go back to the Extra Deck) to put 1 of the opponent's Spell/Trap cards on the bottom of their deck. It does not destroy, so it also gets past cards that cannot be destroyed. Weak if you open it going second with an empty Graveyard. The creator cut it from 3 to 2."
+      },
+      {
+        "name": "Curse of the Rising Light",
+        "role": "removal",
+        "copies": 1,
+        "note": "If the opponent has 1 card or less in hand: change 1 of their monsters to face-up Attack Position or face-down Defense Position. If they activated a Trap this turn (for example Shiny Shady), or it is the first turn of the player going second, each player draws 2. Play it after Chaos Winged Dragon's effect."
+      },
+      {
+        "name": "Trap Hole",
+        "role": "removal",
+        "copies": 1,
+        "note": "Legend card. Destroys a monster with 1000 or more ATK when the opponent Normal Summons it. Good in the mirror match against Beaver Warrior on the March; the creator says it may be cut later."
+      },
+      {
+        "name": "Shiny Shady",
+        "role": "removal",
+        "copies": 3,
+        "note": "When the opponent Normal or Special Summons in their turn, send 1 card from your hand to the Graveyard to turn up to 2 face-up Effect Monsters face down (you gain 1500 LP if one of theirs had 2600 or more original ATK). Good against almost every deck, and in the mirror match."
+      }
+    ],
+    "synergies": [
+      {
+        "card": "Beaver Warrior on the March",
+        "partners": [
+          {
+            "name": "Chaos Winged Dragon",
+            "link": "revives",
+            "reason": "Beaver brings the Dragon back from the Graveyard, and the Dragon's summon effect then sets a Black Magic Ritual and can draw a card."
+          },
+          {
+            "name": "Griffore the Beckoner of Light",
+            "link": "revives",
+            "reason": "Beaver brings Griffore back, and Griffore then sets a used Ritual Spell from the Graveyard."
+          }
+        ]
+      },
+      {
+        "card": "Chaos Winged Dragon",
+        "partners": [
+          {
+            "name": "Black Magic Ritual",
+            "link": "sets again",
+            "reason": "Its summon effect sets a Black Magic Ritual from your Graveyard to the field, ready to use again."
+          }
+        ]
+      },
+      {
+        "card": "Griffore the Beckoner of Light",
+        "partners": [
+          {
+            "name": "Ceremonial Gate",
+            "link": "sets again",
+            "reason": "Show Ceremonial Sorcerer or Knight in your Extra Deck to set Ceremonial Gate from your Graveyard to the field."
+          }
+        ]
+      },
+      {
+        "card": "Magician of Black Chaos",
+        "partners": [
+          {
+            "name": "Ceremonial Sorcerer",
+            "link": "switches on",
+            "reason": "The Sorcerer can only destroy a card while a face-up Level 8 Spellcaster Ritual monster is on your field."
+          },
+          {
+            "name": "Ceremonial Knight",
+            "link": "switches on",
+            "reason": "With it face up, the Knight also gives all your face-up monsters 500 ATK."
+          }
+        ]
+      },
+      {
+        "card": "Ceremonial Gate",
+        "partners": [
+          {
+            "name": "Ceremonial Sorcerer",
+            "link": "summons again",
+            "reason": "Send a Sorcerer that already used its effect (Level 7) to summon a fresh one and destroy another card."
+          }
+        ]
+      }
+    ],
+    "videoList": {
+      "main": [
+        {
+          "name": "Chaos Winged Dragon",
+          "count": 3
+        },
+        {
+          "name": "Balloon Butier",
+          "count": 3
+        },
+        {
+          "name": "Beaver Warrior on the March",
+          "count": 3
+        },
+        {
+          "name": "Griffore the Beckoner of Light",
+          "count": 3
+        },
+        {
+          "name": "Winged Dragon, Guardian of the Fortress #1",
+          "count": 1
+        },
+        {
+          "name": "Destructor Soldier Plumber",
+          "count": 3
+        },
+        {
+          "name": "Pot of Greed",
+          "count": 1
+        },
+        {
+          "name": "Over Rush Storm",
+          "count": 2
+        },
+        {
+          "name": "Curse of the Rising Light",
+          "count": 1
+        },
+        {
+          "name": "Black Magic Ritual",
+          "count": 3
+        },
+        {
+          "name": "Ceremonial Gate",
+          "count": 3
+        },
+        {
+          "name": "Trap Hole",
+          "count": 1
+        },
+        {
+          "name": "Shiny Shady",
+          "count": 3
+        }
+      ],
+      "extra": [
+        {
+          "name": "Magician of Black Chaos",
+          "count": 3
+        },
+        {
+          "name": "Ceremonial Knight",
+          "count": 3
+        },
+        {
+          "name": "Ceremonial Sorcerer",
+          "count": 3
+        }
+      ]
+    },
+    "scenarios": [
+      {
+        "id": "first-turn-set",
+        "title": "Going first, turn 1: set your cards and wait",
+        "choice": "Going first (turn 1)",
+        "hand": [
+          "Balloon Butier",
+          "Black Magic Ritual",
+          "Destructor Soldier Plumber",
+          "Ceremonial Gate"
+        ],
+        "requires": {
+          "turn": "first",
+          "hand": [
+            "Ceremonial Gate"
+          ]
+        },
+        "skillPlan": {
+          "uses": false,
+          "note": "The skill can only be used from the second turn of the duel on, so the player going first cannot use it on turn 1. In Rush Duel the player going first cannot attack on turn 1 either."
+        },
+        "start": {
+          "hand": [
+            "Balloon Butier",
+            "Black Magic Ritual",
+            "Destructor Soldier Plumber",
+            "Ceremonial Gate",
+            "Ceremonial Gate"
+          ],
+          "note": "The creator's real hand in his first replay (against Plasmatic): 4 opening cards plus 1 draw. In Rush Duel you draw until you hold 5 at the start of your turn, so setting cards now costs you little: your hand refills next turn."
+        },
+        "steps": [
+          {
+            "type": "card",
+            "card": "Balloon Butier",
+            "action": "set",
+            "reason": "Set Balloon Butier face down in a Monster Zone. On turn 1 you cannot attack, and a face-down monster keeps the opponent guessing.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=G_bPwRZCXMw",
+              "timestamp": "12:44"
+            },
+            "moves": [
+              {
+                "card": "Balloon Butier",
+                "from": "hand",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Destructor Soldier Plumber",
+            "action": "set",
+            "reason": "Set Destructor Soldier Plumber face down too.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=G_bPwRZCXMw",
+              "timestamp": "12:44"
+            },
+            "moves": [
+              {
+                "card": "Destructor Soldier Plumber",
+                "from": "hand",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Black Magic Ritual",
+            "action": "set",
+            "reason": "Set Black Magic Ritual in a Spell & Trap Zone, ready for next turn.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=G_bPwRZCXMw",
+              "timestamp": "12:45"
+            },
+            "moves": [
+              {
+                "card": "Black Magic Ritual",
+                "from": "hand",
+                "to": "spell-trap-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Ceremonial Gate",
+            "action": "set",
+            "reason": "Set a Ceremonial Gate.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=G_bPwRZCXMw",
+              "timestamp": "12:46"
+            },
+            "moves": [
+              {
+                "card": "Ceremonial Gate",
+                "from": "hand",
+                "to": "spell-trap-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Ceremonial Gate",
+            "action": "set",
+            "reason": "Set the second Ceremonial Gate. All 3 Spell & Trap Zones are now full.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=G_bPwRZCXMw",
+              "timestamp": "12:46"
+            },
+            "moves": [
+              {
+                "card": "Ceremonial Gate",
+                "from": "hand",
+                "to": "spell-trap-zone"
+              }
+            ]
+          }
+        ],
+        "chainNotes": "In the replay the opponent used Curse of the Rising Light to flip Balloon Butier face up, destroyed the set Black Magic Ritual and attacked over both monsters, leaving the creator at 4000 LP. That did not stop him: the two Ceremonial Gates survived, and his next turn won the duel (see the next play line).",
+        "endBoard": "Balloon Butier and Destructor Soldier Plumber face down, Black Magic Ritual and two Ceremonial Gates set.",
+        "weakSpots": "Set Spell cards can be destroyed before you use them (here Black Magic Ritual was). That is fine: Chaos Winged Dragon and Griffore set Ritual Spells back from the Graveyard."
+      },
+      {
+        "id": "first-turn3-otk",
+        "title": "Going first, turn 3: three big monsters and a win in one turn",
+        "choice": "Going first (turn 3)",
+        "hand": [
+          "Chaos Winged Dragon",
+          "Beaver Warrior on the March",
+          "Balloon Butier"
+        ],
+        "requires": {
+          "turn": "first",
+          "hand": [
+            "Chaos Winged Dragon",
+            "Beaver Warrior on the March"
+          ],
+          "board": "Continues from turn 1: two Ceremonial Gates still set on your field."
+        },
+        "skillPlan": {
+          "uses": true,
+          "note": "Black Chaos Rising: show Chaos Winged Dragon (1400/1200) from your hand, add Griffore the Beckoner of Light and Destructor Soldier Plumber from your deck, then send 1 card from your hand (here Over Rush Storm) to the Graveyard."
+        },
+        "start": {
+          "hand": [
+            "Chaos Winged Dragon",
+            "Over Rush Storm",
+            "Beaver Warrior on the March",
+            "Beaver Warrior on the March",
+            "Balloon Butier"
+          ],
+          "graveyard": [
+            "Balloon Butier",
+            "Destructor Soldier Plumber",
+            "Black Magic Ritual"
+          ],
+          "spell-trap-zone": [
+            "Ceremonial Gate",
+            "Ceremonial Gate"
+          ],
+          "note": "The table at the start of the creator's turn 3 in his first replay, after drawing up to 5. The opponent had 2 monsters (Plasmatic Model Rising Risteler and Sonic Horse) and 5500 LP; the creator had 4000 LP."
+        },
+        "steps": [
+          {
+            "type": "skill",
+            "skill": "Black Chaos Rising",
+            "when": "In your Main Phase, from turn 2 of the duel on",
+            "needs": "Show a monster with 1200 ATK/1500 DEF or 1400 ATK/1200 DEF from your hand: here Chaos Winged Dragon.",
+            "gives": "Add up to 2 cards from your deck (here Griffore and Destructor Soldier Plumber), then send 1 card from your hand to the Graveyard (here Over Rush Storm).",
+            "used": true,
+            "reason": "Two more monsters means two more Normal Summons this turn, and every Normal Summon is a Ritual material.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=G_bPwRZCXMw",
+              "timestamp": "13:27"
+            },
+            "moves": [
+              {
+                "card": "Griffore the Beckoner of Light",
+                "from": "deck",
+                "to": "hand"
+              },
+              {
+                "card": "Destructor Soldier Plumber",
+                "from": "deck",
+                "to": "hand"
+              },
+              {
+                "card": "Over Rush Storm",
+                "from": "hand",
+                "to": "graveyard"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Chaos Winged Dragon",
+            "action": "normal-summon",
+            "reason": "Normal Summon Chaos Winged Dragon. In Rush Duel you can Normal Summon as many Level 4 monsters as you like.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=G_bPwRZCXMw",
+              "timestamp": "13:32"
+            },
+            "moves": [
+              {
+                "card": "Chaos Winged Dragon",
+                "from": "hand",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Chaos Winged Dragon",
+            "action": "activate",
+            "reason": "Its effect sets Black Magic Ritual from your Graveyard to your Spell & Trap Zone. You have not drawn in this Main Phase yet, so you also draw 1 card (here Shiny Shady).",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=G_bPwRZCXMw",
+              "timestamp": "13:35"
+            },
+            "moves": [
+              {
+                "card": "Black Magic Ritual",
+                "from": "graveyard",
+                "to": "spell-trap-zone"
+              },
+              {
+                "card": "Shiny Shady",
+                "from": "deck",
+                "to": "hand"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Destructor Soldier Plumber",
+            "action": "normal-summon",
+            "reason": "Normal Summon Destructor Soldier Plumber.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=G_bPwRZCXMw",
+              "timestamp": "13:46"
+            },
+            "moves": [
+              {
+                "card": "Destructor Soldier Plumber",
+                "from": "hand",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Ceremonial Sorcerer",
+            "action": "special-summon",
+            "reason": "Activate a Ceremonial Gate: send Chaos Winged Dragon and Plumber (Levels 4 + 4) from your field to the Graveyard and Ritual Summon Ceremonial Sorcerer from your Extra Deck.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=G_bPwRZCXMw",
+              "timestamp": "13:48"
+            },
+            "moves": [
+              {
+                "card": "Ceremonial Gate",
+                "from": "spell-trap-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Chaos Winged Dragon",
+                "from": "monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Destructor Soldier Plumber",
+                "from": "monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Ceremonial Sorcerer",
+                "from": "extra-deck",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Beaver Warrior on the March",
+            "action": "normal-summon",
+            "reason": "Normal Summon Beaver Warrior on the March. Its effect sends the top 2 cards of your deck to the Graveyard (here Trap Hole and a Beaver Warrior), then Special Summons Destructor Soldier Plumber from your Graveyard in Defense Position.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=G_bPwRZCXMw",
+              "timestamp": "13:50"
+            },
+            "moves": [
+              {
+                "card": "Beaver Warrior on the March",
+                "from": "hand",
+                "to": "monster-zone"
+              },
+              {
+                "card": "Trap Hole",
+                "from": "deck",
+                "to": "graveyard"
+              },
+              {
+                "card": "Beaver Warrior on the March",
+                "from": "deck",
+                "to": "graveyard"
+              },
+              {
+                "card": "Destructor Soldier Plumber",
+                "from": "graveyard",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Magician of Black Chaos",
+            "action": "special-summon",
+            "reason": "Activate Black Magic Ritual: send Plumber and Beaver Warrior (4 + 4 = 8) to the Graveyard and Ritual Summon Magician of Black Chaos.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=G_bPwRZCXMw",
+              "timestamp": "13:52"
+            },
+            "moves": [
+              {
+                "card": "Black Magic Ritual",
+                "from": "spell-trap-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Destructor Soldier Plumber",
+                "from": "monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Beaver Warrior on the March",
+                "from": "monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Magician of Black Chaos",
+                "from": "extra-deck",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Ceremonial Sorcerer",
+            "action": "activate",
+            "reason": "Now that Magician of Black Chaos is face up, Ceremonial Sorcerer's effect destroys 1 card on the opponent's field: here their biggest monster, Plasmatic Model Rising Braun.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=G_bPwRZCXMw",
+              "timestamp": "13:56"
+            },
+            "moves": []
+          },
+          {
+            "type": "card",
+            "card": "Griffore the Beckoner of Light",
+            "action": "normal-summon",
+            "reason": "Normal Summon Griffore the Beckoner of Light.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=G_bPwRZCXMw",
+              "timestamp": "14:02"
+            },
+            "moves": [
+              {
+                "card": "Griffore the Beckoner of Light",
+                "from": "hand",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Griffore the Beckoner of Light",
+            "action": "activate",
+            "reason": "Show Magician of Black Chaos in your Extra Deck to set Black Magic Ritual from your Graveyard again.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=G_bPwRZCXMw",
+              "timestamp": "14:06"
+            },
+            "moves": [
+              {
+                "card": "Black Magic Ritual",
+                "from": "graveyard",
+                "to": "spell-trap-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Magician of Black Chaos",
+            "action": "special-summon",
+            "reason": "Activate Black Magic Ritual: send Griffore from your field and Balloon Butier from your hand (4 + 4 = 8) to Ritual Summon a second Magician of Black Chaos. Black Magic Ritual can use cards in your hand, Ceremonial Gate cannot.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=G_bPwRZCXMw",
+              "timestamp": "14:12"
+            },
+            "moves": [
+              {
+                "card": "Black Magic Ritual",
+                "from": "spell-trap-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Griffore the Beckoner of Light",
+                "from": "monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Balloon Butier",
+                "from": "hand",
+                "to": "graveyard"
+              },
+              {
+                "card": "Magician of Black Chaos",
+                "from": "extra-deck",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Ceremonial Knight",
+            "action": "special-summon",
+            "reason": "Activate the second Ceremonial Gate: send Ceremonial Sorcerer (Level 7, its job is done) to Ritual Summon Ceremonial Knight.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=G_bPwRZCXMw",
+              "timestamp": "14:16"
+            },
+            "moves": [
+              {
+                "card": "Ceremonial Gate",
+                "from": "spell-trap-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Ceremonial Sorcerer",
+                "from": "monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Ceremonial Knight",
+                "from": "extra-deck",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Ceremonial Knight",
+            "action": "activate",
+            "reason": "Send the top card of your deck to the Graveyard: Ceremonial Knight gains 1000 ATK, and because Magician of Black Chaos is face up, all your face-up monsters gain 500 ATK this turn.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=G_bPwRZCXMw",
+              "timestamp": "14:23"
+            },
+            "moves": [
+              {
+                "card": "Over Rush Storm",
+                "from": "deck",
+                "to": "graveyard"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Shiny Shady",
+            "action": "set",
+            "reason": "Set Shiny Shady to protect yourself in the opponent's turn.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=G_bPwRZCXMw",
+              "timestamp": "14:24"
+            },
+            "moves": [
+              {
+                "card": "Shiny Shady",
+                "from": "hand",
+                "to": "spell-trap-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Magician of Black Chaos",
+            "action": "attack",
+            "reason": "Attack with everything: the two Magicians (3300 each) destroy the opponent's monsters and Ceremonial Knight (3800) attacks directly. In the replay this took the opponent from 5500 LP to 0.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=G_bPwRZCXMw",
+              "timestamp": "14:30"
+            },
+            "moves": []
+          }
+        ],
+        "chainNotes": "The opponent had no answer in hand, so the whole line went through. Rush cards are worded so you can follow along: each summon is a separate Normal Summon, and each Ritual Spell needs exactly enough Levels (you cannot send extra monsters).",
+        "endBoard": "Two Magician of Black Chaos and Ceremonial Knight on the field, Shiny Shady set. The opponent lost.",
+        "weakSpots": "This line needs both Ceremonial Gates to survive the opponent's turn. If they are gone, Griffore can set a Ceremonial Gate back from the Graveyard, but only one that is already there."
+      },
+      {
+        "id": "second-turn2",
+        "title": "Going second, turn 2: Magician of Black Chaos and Ceremonial Sorcerer",
+        "choice": "Going second",
+        "hand": [
+          "Chaos Winged Dragon",
+          "Beaver Warrior on the March",
+          "Curse of the Rising Light"
+        ],
+        "requires": {
+          "turn": "second",
+          "hand": [
+            "Chaos Winged Dragon",
+            "Beaver Warrior on the March"
+          ]
+        },
+        "skillPlan": {
+          "uses": true,
+          "note": "Black Chaos Rising works from turn 2 of the duel, so the player going second can use it in their first turn. Here: show Chaos Winged Dragon, add Griffore and Black Magic Ritual, then send that Black Magic Ritual straight to the Graveyard, because Chaos Winged Dragon sets it from there."
+        },
+        "start": {
+          "hand": [
+            "Curse of the Rising Light",
+            "Shiny Shady",
+            "Shiny Shady",
+            "Over Rush Storm",
+            "Balloon Butier"
+          ],
+          "note": "From the creator's second replay (against Plasmatic). These are his real 5 cards: 4 opening cards plus Balloon Butier drawn this turn. He does not have Chaos Winged Dragon or Beaver Warrior yet: Curse of the Rising Light draws them. The opponent had Plasmatic Model Rising Braun (a Ritual monster) and 1 set card."
+        },
+        "steps": [
+          {
+            "type": "card",
+            "card": "Balloon Butier",
+            "action": "normal-summon",
+            "reason": "Normal Summon Balloon Butier. The opponent answered with Trap Hole and destroyed it, so its effect was not used.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=G_bPwRZCXMw",
+              "timestamp": "14:53"
+            },
+            "moves": [
+              {
+                "card": "Balloon Butier",
+                "from": "hand",
+                "to": "monster-zone"
+              },
+              {
+                "card": "Balloon Butier",
+                "from": "monster-zone",
+                "to": "graveyard"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Curse of the Rising Light",
+            "action": "activate",
+            "reason": "The opponent has 1 card or less in hand, so you can change Plasmatic Model Rising Braun to face-down Defense Position. This is the first turn of the player going second, so each player then draws 2 (here Chaos Winged Dragon and Beaver Warrior on the March).",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=G_bPwRZCXMw",
+              "timestamp": "14:58"
+            },
+            "moves": [
+              {
+                "card": "Curse of the Rising Light",
+                "from": "hand",
+                "to": "graveyard"
+              },
+              {
+                "card": "Chaos Winged Dragon",
+                "from": "deck",
+                "to": "hand"
+              },
+              {
+                "card": "Beaver Warrior on the March",
+                "from": "deck",
+                "to": "hand"
+              }
+            ]
+          },
+          {
+            "type": "skill",
+            "skill": "Black Chaos Rising",
+            "when": "In your Main Phase, from turn 2 of the duel on",
+            "needs": "Show Chaos Winged Dragon (1400/1200) from your hand.",
+            "gives": "Add Griffore the Beckoner of Light and Black Magic Ritual from your deck, then send 1 card from your hand to the Graveyard: here the Black Magic Ritual you just added.",
+            "used": true,
+            "reason": "Chaos Winged Dragon sets Black Magic Ritual from the Graveyard, not from the hand, so sending it there loses nothing.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=G_bPwRZCXMw",
+              "timestamp": "15:00"
+            },
+            "moves": [
+              {
+                "card": "Griffore the Beckoner of Light",
+                "from": "deck",
+                "to": "hand"
+              },
+              {
+                "card": "Black Magic Ritual",
+                "from": "deck",
+                "to": "hand"
+              },
+              {
+                "card": "Black Magic Ritual",
+                "from": "hand",
+                "to": "graveyard"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Chaos Winged Dragon",
+            "action": "normal-summon",
+            "reason": "Normal Summon Chaos Winged Dragon.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=G_bPwRZCXMw",
+              "timestamp": "15:02"
+            },
+            "moves": [
+              {
+                "card": "Chaos Winged Dragon",
+                "from": "hand",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Chaos Winged Dragon",
+            "action": "activate",
+            "reason": "Set Black Magic Ritual from your Graveyard. You already drew with Curse of the Rising Light during this Main Phase, so there is no extra draw this time.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=G_bPwRZCXMw",
+              "timestamp": "15:04"
+            },
+            "moves": [
+              {
+                "card": "Black Magic Ritual",
+                "from": "graveyard",
+                "to": "spell-trap-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Magician of Black Chaos",
+            "action": "special-summon",
+            "reason": "Activate Black Magic Ritual: send Chaos Winged Dragon from your field and Griffore from your hand (4 + 4 = 8) and Ritual Summon Magician of Black Chaos.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=G_bPwRZCXMw",
+              "timestamp": "15:08"
+            },
+            "moves": [
+              {
+                "card": "Black Magic Ritual",
+                "from": "spell-trap-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Chaos Winged Dragon",
+                "from": "monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Griffore the Beckoner of Light",
+                "from": "hand",
+                "to": "graveyard"
+              },
+              {
+                "card": "Magician of Black Chaos",
+                "from": "extra-deck",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Beaver Warrior on the March",
+            "action": "normal-summon",
+            "reason": "Normal Summon Beaver Warrior on the March: send the top 2 cards of your deck to the Graveyard (here Griffore and Ceremonial Gate), then Special Summon Griffore from your Graveyard in Defense Position.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=G_bPwRZCXMw",
+              "timestamp": "15:16"
+            },
+            "moves": [
+              {
+                "card": "Beaver Warrior on the March",
+                "from": "hand",
+                "to": "monster-zone"
+              },
+              {
+                "card": "Griffore the Beckoner of Light",
+                "from": "deck",
+                "to": "graveyard"
+              },
+              {
+                "card": "Ceremonial Gate",
+                "from": "deck",
+                "to": "graveyard"
+              },
+              {
+                "card": "Griffore the Beckoner of Light",
+                "from": "graveyard",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Griffore the Beckoner of Light",
+            "action": "activate",
+            "reason": "Show Ceremonial Sorcerer or Knight in your Extra Deck to set Ceremonial Gate from your Graveyard.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=G_bPwRZCXMw",
+              "timestamp": "15:20"
+            },
+            "moves": [
+              {
+                "card": "Ceremonial Gate",
+                "from": "graveyard",
+                "to": "spell-trap-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Ceremonial Sorcerer",
+            "action": "special-summon",
+            "reason": "Activate Ceremonial Gate: send Griffore and Beaver Warrior (4 + 4, 7 or more) from your field to Ritual Summon Ceremonial Sorcerer.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=G_bPwRZCXMw",
+              "timestamp": "15:24"
+            },
+            "moves": [
+              {
+                "card": "Ceremonial Gate",
+                "from": "spell-trap-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Griffore the Beckoner of Light",
+                "from": "monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Beaver Warrior on the March",
+                "from": "monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Ceremonial Sorcerer",
+                "from": "extra-deck",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Ceremonial Sorcerer",
+            "action": "activate",
+            "reason": "Magician of Black Chaos is face up, so Ceremonial Sorcerer destroys 1 card on the opponent's field: the face-down Plasmatic Model Rising Braun.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=G_bPwRZCXMw",
+              "timestamp": "15:30"
+            },
+            "moves": []
+          },
+          {
+            "type": "card",
+            "card": "Shiny Shady",
+            "action": "set",
+            "reason": "Set both Shiny Shady for the opponent's turn.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=G_bPwRZCXMw",
+              "timestamp": "15:34"
+            },
+            "moves": [
+              {
+                "card": "Shiny Shady",
+                "from": "hand",
+                "to": "spell-trap-zone"
+              },
+              {
+                "card": "Shiny Shady",
+                "from": "hand",
+                "to": "spell-trap-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Magician of Black Chaos",
+            "action": "attack",
+            "reason": "The opponent has no monsters left: attack directly with Magician of Black Chaos (2800) and Ceremonial Sorcerer (2300). The opponent went from 6000 to 900 LP.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=G_bPwRZCXMw",
+              "timestamp": "15:36"
+            },
+            "moves": []
+          }
+        ],
+        "chainNotes": "The opponent's Trap Hole was used on Balloon Butier, so it was gone before Chaos Winged Dragon arrived. On their next turn the opponent turned Ceremonial Sorcerer face down and destroyed Magician of Black Chaos, so this line wins the race but does not end the duel on its own.",
+        "endBoard": "Magician of Black Chaos and Ceremonial Sorcerer on the field, two Shiny Shady set, the opponent at 900 LP with an empty field.",
+        "weakSpots": "Shiny Shady from the opponent turns your monsters face down, and this deck cannot Tribute Summon to clear them: only Black Magic Ritual can use a face-down monster as material."
+      }
+    ]
+  },
   "mathmech": {
     "deck": "Mathmech",
     "format": "speed",

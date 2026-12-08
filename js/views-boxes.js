@@ -83,7 +83,12 @@ function listFilter(ctx) {
 export function renderBoxesPage(ctx) {
   const owned = ctx.owned ?? {};
   const { boxes, noBox, cardsShort, unmarked } = boxPriority(ctx);
-  const noneOn = (ctx.index?.decks ?? []).every((d) => listsOn(ctx.listChoices, d.slug, ctx.decklists?.[d.slug]).length === 0);
+  const guided = ctx.index?.decks ?? [];
+  if (guided.length === 0) {
+    return `<section><p><a href="#/collection">← My collection</a></p><h1>Which box should I open?</h1>
+      <p class="skill-status warn">No ${ctx.format === 'rush' ? 'Rush Duel' : 'Speed Duel'} deck has a guide yet, so there are no lists to count. This page fills in once one is published.</p></section>`;
+  }
+  const noneOn = guided.every((d) => listsOn(ctx.listChoices, d.slug, ctx.decklists?.[d.slug]).length === 0);
   const empty = Object.keys(owned).length === 0
     ? '<p class="skill-status warn">You have not marked any cards yet, so there is nothing to compare. Open <a href="#/collection">My collection</a> and add the cards you own, or mark cards on a deck\'s list.</p>'
     : '';
