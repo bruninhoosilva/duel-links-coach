@@ -16189,7 +16189,7 @@
     "deck": "Swordsoul",
     "format": "speed",
     "status": "verified",
-    "updated": "2026-11-03",
+    "updated": "2026-12-10",
     "featuredCard": "Swordsoul Supreme Sovereign - Chengying",
     "skill": {
       "name": "Intertwining Memories",
@@ -16210,28 +16210,39 @@
         "creator": "Sorem",
         "language": "Portuguese",
         "url": "https://www.youtube.com/watch?v=HWLEhA9aYzk"
+      },
+      {
+        "title": "Yu-Gi-Oh! Duel Links || UPDATED SWORDSOUL ICEJADE! CRIMSON DRAGON VERSION, FULL SYNCHRO BOARD! (English deck explanation and five replays)",
+        "creator": "PaeppTricks",
+        "language": "English",
+        "url": "https://www.youtube.com/watch?v=cwwwgH0erus"
       }
     ],
-    "gamePlan": "A 20-card Synchro deck. On turn one you use the skill (revealing Incredible Ecclesia, Golden Swordsoul, Fallen of Albaz or a card that finds them) to add Swordsoul Strategist Longyuan and Swordsoul Emergence, then make Chengying with Longyuan and a Token, Chixiao with Mo Ye and a Token (Chixiao finds Blackout, Mo Ye draws), and Adamancipator Risen - Dragite with Taia (brought back with Sacred Summit) and a Token. You finish with three Synchro Monsters (negate a monster, negate a Spell/Trap, and banish cards from the field and Graveyard), plus Blackout Set. On turn two you use Fallen of Albaz with Super Polymerization in response, then the same Synchros, and Baxia sends two cards back to the deck. The creator calls it a fair deck: it suffers against Lava Golem, but it passes with three monsters and returns to games.",
+    "gamePlan": "A Synchro deck with two builds, both on the skill Intertwining Memories. Sorem plays 20 cards: on turn one you make Chengying, Chixiao and Adamancipator Risen - Dragite with Blackout Set, and on turn two you add Fallen of Albaz with Super Polymerization. PaeppTricks' Swordsoul Icejade build plays 25 cards: it adds Icejade Ran Aegirine for a second Level 10 Synchro (Icejade Gymir Aegirine) and uses Crimson Dragon to bring out Crystal Clear Wing Synchro Dragon, ending on up to four Synchro Monsters plus Blackout. Choose the build in the play guide.",
     "strengths": [
       "A very strong turn one: three Synchro Monsters (a monster negate, a Spell/Trap negate and a banish engine) with Blackout Set.",
       "Turn two is also strong: Ecclesia is a free Special Summon when the opponent has monsters, and Fallen of Albaz with Super Polymerization in response beats a single negate.",
       "The deck draws a lot (Mo Ye, Qixing Longyuan) and the Synchros banish cards, which keeps Chengying growing and triggers its banish effect.",
-      "Very stable: the creator says the 20-card list gives a skill that is easy to activate (9 of 20 cards reveal or find it), and that even without the skill you still get a decent turn."
+      "Very stable: the creator says the 20-card list gives a skill that is easy to activate (9 of 20 cards reveal or find it), and that even without the skill you still get a decent turn.",
+      "Swordsoul Icejade build: the full turn-one board is Crystal Clear Wing Synchro Dragon, Icejade Gymir Aegirine, Chengying and Chixiao, with Blackout Set. That is a Spell/Trap negate, a monster effect negate, protection from destruction and banishing, and 2 cards destroyed with Blackout.",
+      "Swordsoul Icejade build: Crystal Clear Wing can make itself unaffected by the effect of an opponent's monster once per turn, which saves it from Nibiru."
     ],
     "weaknesses": [
       "It suffers against Lava Golem (like most decks), though passing with three monsters makes the opponent choose.",
       "Every Token you summon blocks Extra Deck Special Summons except Synchro Monsters until it leaves, so you cannot Link, Xyz or Fusion Summon after it.",
       "Two Level 10 Synchros are hard to get in one turn, so the Qixing Longyuan line is not the recommended one.",
       "The deck is a rogue deck, not top tier, according to the creator; it needs experience to play well against different decks.",
-      "The skill only lets you Summon Swordsoul, Ecclesia, Tri-Brigade, Springans, Icejade monsters and Fallen of Albaz or cards that mention it, so the list is closed: the creator says there is almost no room for other cards."
+      "The skill only lets you Summon Swordsoul, Ecclesia, Tri-Brigade, Springans, Icejade monsters and Fallen of Albaz or cards that mention it, so the list is closed: the creator says there is almost no room for other cards.",
+      "Both creators call it a rogue deck. PaeppTricks says it can reach King of Games at the end of the month, but it is not a competitive tier deck.",
+      "Swordsoul Icejade build: Gymir Aegirine needs a WATER Tuner, so Icejade Ran Aegirine needs another Icejade card or WATER monster (usually Mo Ye) in your hand to discard. Without one the board is weaker.",
+      "Swordsoul Icejade build: while the Icejade Token is on the field you can only Special Summon WATER monsters from your Extra Deck, so use it for Gymir Aegirine before you reach for Crimson Dragon."
     ],
     "cards": [
       {
         "name": "Incredible Ecclesia, the Virtuous",
         "role": "starter",
         "copies": 3,
-        "note": "LIGHT Level 4 Tuner and Spellcaster. If the opponent controls more monsters than you, Special Summon it from your hand (once per turn). In the Main Phase (Quick Effect, not in the Battle Phase) Tribute it to Special Summon a Swordsoul monster or Fallen of Albaz from your hand or deck. In the End Phase, if a Fusion Monster went to your Graveyard this turn, it returns to your hand. It is the card the skill reveals because it mentions Albaz, and on turn two it is a free Special Summon. The creator says two copies run fine, but he needs three.",
+        "note": "LIGHT Level 4 Tuner and Spellcaster. If the opponent controls more monsters than you, Special Summon it from your hand (once per turn). In the Main Phase (Quick Effect, not in the Battle Phase) Tribute it to Special Summon a Swordsoul monster or Fallen of Albaz from your hand or deck. In the End Phase, if a Fusion Monster went to your Graveyard this turn, it returns to your hand. It is the card the skill reveals because it mentions Albaz, and on turn two it is a free Special Summon. The creator says two copies run fine, but he needs three. PaeppTricks also plays three, and says that with fewer the deck is less consistent but you can still search it.",
         "substitutes": [
           {
             "name": "Fallen of Albaz",
@@ -16243,31 +16254,31 @@
         "name": "Fallen of Albaz",
         "role": "extender",
         "copies": 1,
-        "note": "A Super Polymerization in monster form. When Normal or Special Summoned, discard 1 card to Fusion Summon using monsters from either field, including itself. The opponent can answer it, but that makes them spend a card. The creator plays 1 because it is a card that holds the game, and Super Polymerization in response beats a negate: they use a card on Albaz and still lose a monster."
+        "note": "A Super Polymerization in monster form. When Normal or Special Summoned, discard 1 card to Fusion Summon using monsters from either field, including itself. The opponent can answer it, but that makes them spend a card. The creator plays 1 because it is a card that holds the game, and Super Polymerization in response beats a negate: they use a card on Albaz and still lose a monster. PaeppTricks plays one too, with Mirrorjade and Albion only, mostly for going second."
       },
       {
         "name": "The Golden Swordsoul",
         "role": "hand-trap",
         "copies": 2,
-        "note": "LIGHT Level 4 Tuner and Spellcaster. When a monster declares an attack, Special Summon it from your hand and negate the attack (with a Fusion Monster that lists Albaz, you can also destroy the attacker). When a monster is banished face-up, banish it to Special Summon a LIGHT Spellcaster whose ATK equals its DEF from your hand or Graveyard (Ecclesia, 1500/1500). Counts as a way to reveal the skill and protects the turn. Limited to 2."
+        "note": "LIGHT Level 4 Tuner and Spellcaster. When a monster declares an attack, Special Summon it from your hand and negate the attack (with a Fusion Monster that lists Albaz, you can also destroy the attacker). When a monster is banished face-up, banish it to Special Summon a LIGHT Spellcaster whose ATK equals its DEF from your hand or Graveyard (Ecclesia, 1500/1500). Counts as a way to reveal the skill and protects the turn. Limited to 2. In the Swordsoul Icejade replays it is also what Longyuan discards and what Synchro Rumble brings back."
       },
       {
         "name": "Swordsoul Strategist Longyuan",
         "role": "starter",
         "copies": 1,
-        "note": "Level 6 FIRE. Discard another Swordsoul card or a Wyrm monster to Special Summon it from your hand, then Special Summon a Swordsoul Token (Level 4 WATER Tuner). With the Token you make Level 10 Chengying. If it is sent to the Graveyard as Synchro material, 600 damage. The creator says one copy is right and two is fine if you like. The skill and Emergence are what find it."
+        "note": "Level 6 FIRE. Discard another Swordsoul card or a Wyrm monster to Special Summon it from your hand, then Special Summon a Swordsoul Token (Level 4 WATER Tuner). With the Token you make Level 10 Chengying. If it is sent to the Graveyard as Synchro material, 600 damage. The creator says one copy is right and two is fine if you like. The skill and Emergence are what find it. PaeppTricks plays two."
       },
       {
         "name": "Swordsoul of Taia",
         "role": "extender",
         "copies": 3,
-        "note": "Level 4 WIND. Banish a Swordsoul card or Wyrm monster from your Graveyard to Special Summon a Swordsoul Token (until the Token leaves you can only Special Summon Synchro Monsters from the Extra Deck). If it is sent to the Graveyard as Synchro material, send a Swordsoul card or Wyrm monster from your deck to the Graveyard. The creator wants 3 because you want to see it in your hand: it is your discard for Longyuan and the second Tuner for Dragite or Baxia. Its WIND Attribute matters for Baxia."
+        "note": "Level 4 WIND. Banish a Swordsoul card or Wyrm monster from your Graveyard to Special Summon a Swordsoul Token (until the Token leaves you can only Special Summon Synchro Monsters from the Extra Deck). If it is sent to the Graveyard as Synchro material, send a Swordsoul card or Wyrm monster from your deck to the Graveyard. The creator wants 3 because you want to see it in your hand: it is your discard for Longyuan and the second Tuner for Dragite or Baxia. Its WIND Attribute matters for Baxia. PaeppTricks plays only one and says he uses it going second, to make Baxia."
       },
       {
         "name": "Swordsoul of Mo Ye",
         "role": "extender",
         "copies": 1,
-        "note": "Level 4 WATER. When Normal or Special Summoned, reveal a Swordsoul card or Wyrm monster in your hand to Special Summon a Token. If it is sent to the Graveyard as Synchro material, draw 1. The creator wants it in the deck, not the hand, so one copy is enough: Ecclesia brings it from the deck. Dragite needs a WATER monster in the Graveyard to negate: Mo Ye is the monster he uses."
+        "note": "Level 4 WATER. When Normal or Special Summoned, reveal a Swordsoul card or Wyrm monster in your hand to Special Summon a Token. If it is sent to the Graveyard as Synchro material, draw 1. The creator wants it in the deck, not the hand, so one copy is enough: Ecclesia brings it from the deck. Dragite needs a WATER monster in the Graveyard to negate: Mo Ye is the monster he uses. PaeppTricks plays three, because it is the WATER monster you discard for Icejade Ran Aegirine. If you do not have Ecclesia, Normal Summon Mo Ye first, and let its draw resolve before Chixiao's search so you can pick the search after seeing the card."
       },
       {
         "name": "Swordsoul Emergence",
@@ -16285,13 +16296,13 @@
         "name": "Swordsoul Blackout",
         "role": "removal",
         "copies": 1,
-        "note": "Trap, one of the cards you want on the board on turn one. Target 1 Wyrm monster you control and 2 cards your opponent controls; destroy them (without targeting for the opponent's cards). Chengying protects itself by banishing a card and then banishes another card from each of the opponent's field and Graveyard, so the combo costs you nothing. If banished, Special Summon a Token."
+        "note": "Trap, one of the cards you want on the board on turn one. Target 1 Wyrm monster you control and 2 cards your opponent controls; destroy them (without targeting for the opponent's cards). Chengying protects itself by banishing a card and then banishes another card from each of the opponent's field and Graveyard, so the combo costs you nothing. If banished, Special Summon a Token. In the Swordsoul Icejade build you choose what Chixiao finds: Sacred Summit to bring Chixiao back for four Synchro Monsters, or Blackout. With one of the two already in hand and the skill available you can get both."
       },
       {
         "name": "Forbidden Droplet",
         "role": "removal",
         "copies": 2,
-        "note": "The creator puts two Forbidden Droplet in \"because it was what the slot had\". The deck has only 20 cards, so it is not an automatic choice. Use it to negate effects at a key moment, or discard it for Super Polymerization or Longyuan."
+        "note": "The creator puts two Forbidden Droplet in \"because it was what the slot had\". The deck has only 20 cards, so it is not an automatic choice. Use it to negate effects at a key moment, or discard it for Super Polymerization or Longyuan. PaeppTricks does not play it: Longyuan and Ran Aegirine already need discards. He says it could still help if you struggle going second."
       },
       {
         "name": "Super Polymerization",
@@ -16303,13 +16314,13 @@
         "name": "Swordsoul Supreme Sovereign - Chengying",
         "role": "payoff",
         "copies": 1,
-        "note": "Level 10 WATER Synchro: Longyuan (Level 6) and the Token (Level 4). Gains 100 ATK and DEF for each banished card and the opponent's monsters lose the same. If it would be destroyed by a card effect, banish a card from your Graveyard instead. When any card is banished, banish 1 card from the opponent's field and 1 from their Graveyard (once per turn). The creator calls it one of the best Level 10 Synchros in the game, and says it saved him in a replay."
+        "note": "Level 10 WATER Synchro: Longyuan (Level 6) and the Token (Level 4). Gains 100 ATK and DEF for each banished card and the opponent's monsters lose the same. If it would be destroyed by a card effect, banish a card from your Graveyard instead. When any card is banished, banish 1 card from the opponent's field and 1 from their Graveyard (once per turn). The creator calls it one of the best Level 10 Synchros in the game, and says it saved him in a replay. In the Swordsoul Icejade build, Gymir Aegirine's banish also sets it off."
       },
       {
         "name": "Swordsoul Grandmaster - Chixiao",
         "role": "extender",
         "copies": 1,
-        "note": "Level 8 LIGHT Synchro made from Mo Ye and a Token. When Synchro Summoned, add or banish a Swordsoul card from your deck (usually to find Blackout). Quick Effect: banish a Swordsoul card or Wyrm monster from your hand or Graveyard and negate an Effect Monster on the field until the end of the turn. He used to play two, but now one is enough for the tight deck."
+        "note": "Level 8 LIGHT Synchro made from Mo Ye and a Token. When Synchro Summoned, add or banish a Swordsoul card from your deck (usually to find Blackout). Quick Effect: banish a Swordsoul card or Wyrm monster from your hand or Graveyard and negate an Effect Monster on the field until the end of the turn. He used to play two, but now one is enough for the tight deck. In the Swordsoul Icejade build it first becomes material for Crimson Dragon and comes back with Sacred Summit at the end."
       },
       {
         "name": "Adamancipator Risen - Dragite",
@@ -16321,7 +16332,7 @@
         "name": "Baxia, Brightness of the Yang Zing",
         "role": "payoff",
         "copies": 1,
-        "note": "Level 8 LIGHT Synchro Wyrm. When Synchro Summoned, shuffle cards on the field back into the deck, up to the number of different original Attributes among the Wyrm monsters used. The creator makes it with Taia (WIND) and the Token (WATER), not Mo Ye (WATER), so that it counts 2 Attributes and sends 2 cards back. Once per turn it can destroy a card you control to Special Summon a Level 4 or lower monster from your Graveyard (such as Albaz or Ecclesia)."
+        "note": "Level 8 LIGHT Synchro Wyrm. When Synchro Summoned, shuffle cards on the field back into the deck, up to the number of different original Attributes among the Wyrm monsters used. The creator makes it with Taia (WIND) and the Token (WATER), not Mo Ye (WATER), so that it counts 2 Attributes and sends 2 cards back. Once per turn it can destroy a card you control to Special Summon a Level 4 or lower monster from your Graveyard (such as Albaz or Ecclesia). PaeppTricks keeps it for going second, especially against Continuous and Field Spells."
       },
       {
         "name": "Swordsoul Sinister Sovereign - Qixing Longyuan",
@@ -16358,6 +16369,60 @@
             "why": "The creator mentions that some players use Starving Venom Predapower Fusion Dragon here (a Level 10 Fusion: a DARK Fusion Monster + another Fusion Monster). He does not recommend it in his list."
           }
         ]
+      },
+      {
+        "name": "Icejade Ran Aegirine",
+        "role": "starter",
+        "copies": 1,
+        "note": "Swordsoul Icejade build. Level 7 WATER Tuner. Discard another Icejade card or WATER monster to Special Summon it from your hand, then you can Special Summon an Icejade Token (Level 3). The two make Level 10 Gymir Aegirine on their own, so it is a one-card start for a second Level 10 Synchro (plus the discard). The skill can add it."
+      },
+      {
+        "name": "Droll & Lock Bird",
+        "role": "hand-trap",
+        "copies": 1,
+        "note": "Swordsoul Icejade build. Send it from your hand when the opponent adds a card from the deck outside the Draw Phase: no more cards can be added by either player this turn. PaeppTricks plays one because Crystal Clear Wing can search it (a WIND monster) when the opponent sends it to the Graveyard, for example with Lava Golem."
+      },
+      {
+        "name": "Spiritualism",
+        "role": "removal",
+        "copies": 3,
+        "note": "Swordsoul Icejade build. Return an opponent's Spell/Trap to the hand; it cannot be negated. PaeppTricks calls it the number one staple to play. In his replays it removes Icejade Curse."
+      },
+      {
+        "name": "Lightning Storm",
+        "role": "removal",
+        "copies": 1,
+        "note": "Swordsoul Icejade build. With no face-up cards of your own, destroy all of the opponent's Spells and Traps, or all of their Attack Position monsters. He says he has only one and that Spiritualism is better, because it cannot be negated.",
+        "substitutes": [
+          {
+            "name": "Spiritualism",
+            "why": "PaeppTricks rates Spiritualism above Lightning Storm because it cannot be negated. His list already has three, so treat the Lightning Storm slot as a free staple slot."
+          }
+        ]
+      },
+      {
+        "name": "Synchro Rumble",
+        "role": "extender",
+        "copies": 1,
+        "note": "Swordsoul Icejade build. Bring back a Tuner (or a Level 7 or 8 Dragon Synchro) from your Graveyard in Defense Position; afterwards you can only Special Summon Synchro Monsters from the Extra Deck this turn. Crimson Dragon searches it, so one copy is enough."
+      },
+      {
+        "name": "Crimson Dragon",
+        "role": "extender",
+        "copies": 1,
+        "note": "Swordsoul Icejade build. Level 12 Synchro (1 Tuner + other monsters), for example Chixiao and a Swordsoul Token. When Special Summoned it adds Synchro Rumble. Then, as a Quick Effect, it returns to the Extra Deck to bring out a Dragon Synchro with the same Level as a Level 7 or higher Synchro on the field: target a Level 10 to get Crystal Clear Wing."
+      },
+      {
+        "name": "Crystal Clear Wing Synchro Dragon",
+        "role": "payoff",
+        "copies": 1,
+        "note": "Swordsoul Icejade build. Level 10 WIND Dragon. Once per turn it negates and destroys a Spell/Trap activation, and once per turn it can become unaffected by the effects of the opponent's monsters (gaining that monster's ATK). This list brings it out with Crimson Dragon, not with its own materials."
+      },
+      {
+        "name": "Icejade Gymir Aegirine",
+        "role": "payoff",
+        "copies": 1,
+        "note": "Swordsoul Icejade build. Level 10 WATER Synchro. Quick Effect: your face-up monsters cannot be destroyed or banished by the opponent's card effects this turn; if you used it in response to a card of theirs, you can also banish the cards with that name on their field and in their Graveyard. Against a Field Spell such as Icejade Cradle he says to use this rather than Wing's negate, because negating the activation lets them activate another copy."
       }
     ],
     "synergies": [
@@ -16463,6 +16528,56 @@
             "name": "Mirrorjade the Iceblade Dragon",
             "reason": "Albion is the Fusion Monster you send from the Extra Deck as Mirrorjade's cost, so it can banish a monster at no card cost.",
             "link": "pays for"
+          }
+        ]
+      },
+      {
+        "card": "Icejade Ran Aegirine",
+        "partners": [
+          {
+            "name": "Swordsoul of Mo Ye",
+            "reason": "Mo Ye is a WATER monster, so you discard it to Special Summon Ran Aegirine.",
+            "link": "is paid for by"
+          },
+          {
+            "name": "Icejade Gymir Aegirine",
+            "reason": "Ran Aegirine (Level 7) and its Icejade Token (Level 3) make Level 10 Gymir Aegirine.",
+            "link": "is material for"
+          }
+        ]
+      },
+      {
+        "card": "Crimson Dragon",
+        "partners": [
+          {
+            "name": "Synchro Rumble",
+            "reason": "Crimson Dragon adds Synchro Rumble when it is Special Summoned.",
+            "link": "searches"
+          },
+          {
+            "name": "Crystal Clear Wing Synchro Dragon",
+            "reason": "With a Level 10 Synchro on the field, Crimson Dragon returns to the Extra Deck and brings out Crystal Clear Wing.",
+            "link": "brings out"
+          }
+        ]
+      },
+      {
+        "card": "Icejade Gymir Aegirine",
+        "partners": [
+          {
+            "name": "Swordsoul Supreme Sovereign - Chengying",
+            "reason": "When Gymir Aegirine banishes a card, Chengying banishes one card from the opponent's field and one from their Graveyard.",
+            "link": "sets off"
+          }
+        ]
+      },
+      {
+        "card": "Crystal Clear Wing Synchro Dragon",
+        "partners": [
+          {
+            "name": "Droll & Lock Bird",
+            "reason": "If the opponent sends the Synchro Summoned Wing to your Graveyard, it adds a WIND monster: Droll & Lock Bird.",
+            "link": "searches"
           }
         ]
       }
@@ -16785,7 +16900,9 @@
         ],
         "chainNotes": "The opponent (a deck the creator calls weak) tried to Summon Mo Ye, and Chixiao negated it by banishing a card. The creator says this board has a monster effect negate (Chixiao), a Spell/Trap negate (Dragite), a banish of the field and Graveyard (Chengying), and Blackout to destroy 2 cards, plus a protection card in hand. The replay is a simple one: it exists to show the turn-one combo.",
         "endBoard": "Chengying, Chixiao and Adamancipator Risen - Dragite on the field, Swordsoul Blackout Set (and another Set card in the video) with Golden Swordsoul and a protection card in your hand.",
-        "weakSpots": "The creator says the deck suffers against Lava Golem, but that you pass with three monsters, so the opponent has to choose what to remove (unless they have a Nibiru or Lava Golem plus something else). While a Token is on the field you can only Special Summon Synchro Monsters from your Extra Deck, so no Link, Xyz or Fusion until it leaves. Chixiao's search order matters: use its effect before Mo Ye's draw."
+        "weakSpots": "The creator says the deck suffers against Lava Golem, but that you pass with three monsters, so the opponent has to choose what to remove (unless they have a Nibiru or Lava Golem plus something else). While a Token is on the field you can only Special Summon Synchro Monsters from your Extra Deck, so no Link, Xyz or Fusion until it leaves. Chixiao's search order matters: use its effect before Mo Ye's draw.",
+        "build": "sorem",
+        "choice": "Going first"
       },
       {
         "id": "turn-2-vs-galaxy-photon",
@@ -17105,95 +17222,1052 @@
         ],
         "chainNotes": "The opponent had Rebellion Dragon, Number 90 and 2 Set cards. The creator says the Albaz plus Super Polymerization play is the strongest tool of this deck: a negate on Albaz still costs them a card, and the Fusion Monster destroys a card. Afterwards the deck makes Chixiao, Chengying and Baxia from Ecclesia, Mo Ye, Longyuan and Taia. He adds that with Super Polymerization in hand he wins many games on turn two.",
         "endBoard": "Chixiao, Chengying and Baxia on the field. The opponent lost Photon Dragon, a monster from their Graveyard and 2 cards shuffled back into their deck.",
-        "weakSpots": "If Albaz resolves unanswered, you still pay a card. The creator says Super Polymerization is best when the opponent has 2 DARK monsters (it takes both for Starving Venom Fusion Dragon). Order of the replay at speed is medium confidence, and Khaos going back to the Extra Deck is read from \"it was negated, it came back\"."
+        "weakSpots": "If Albaz resolves unanswered, you still pay a card. The creator says Super Polymerization is best when the opponent has 2 DARK monsters (it takes both for Starving Venom Fusion Dragon). Order of the replay at speed is medium confidence, and Khaos going back to the Extra Deck is read from \"it was negated, it came back\".",
+        "build": "sorem",
+        "choice": "Going second"
+      },
+      {
+        "id": "icejade-turn-1-vs-dark-magician",
+        "title": "Turn 1 (replay vs Dark Magician): four Synchro Monsters with Blackout Set",
+        "build": "icejade",
+        "choice": "Going first",
+        "hand": [
+          "Swordsoul of Mo Ye",
+          "Swordsoul Emergence",
+          "Icejade Ran Aegirine",
+          "Droll & Lock Bird"
+        ],
+        "requires": {
+          "turn": "first",
+          "hand": [
+            "Swordsoul of Mo Ye",
+            "Swordsoul Emergence",
+            "Icejade Ran Aegirine"
+          ]
+        },
+        "skillPlan": {
+          "uses": true,
+          "note": "You have no card to reveal at the start. Chixiao finds The Golden Swordsoul, you reveal it and add Swordsoul Blackout and a second Mo Ye (the WATER discard for Ran Aegirine)."
+        },
+        "start": {
+          "hand": [
+            "Swordsoul Emergence",
+            "Swordsoul of Mo Ye",
+            "Icejade Ran Aegirine",
+            "Droll & Lock Bird"
+          ],
+          "note": "The creator's opening hand, read from the screen."
+        },
+        "steps": [
+          {
+            "type": "card",
+            "card": "Swordsoul of Mo Ye",
+            "action": "normal-summon",
+            "reason": "Normal Summon Mo Ye (the creator says to start this way when you do not have Ecclesia).",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=cwwwgH0erus",
+              "timestamp": "14:00"
+            },
+            "moves": [
+              {
+                "card": "Swordsoul of Mo Ye",
+                "from": "hand",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Swordsoul of Mo Ye",
+            "action": "activate",
+            "reason": "Reveal Swordsoul Emergence to Special Summon a Swordsoul Token (Level 4 Tuner).",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=cwwwgH0erus",
+              "timestamp": "14:02"
+            },
+            "moves": []
+          },
+          {
+            "type": "card",
+            "card": "Swordsoul Grandmaster - Chixiao",
+            "action": "special-summon",
+            "reason": "Synchro Summon Chixiao with Mo Ye and the Token.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=cwwwgH0erus",
+              "timestamp": "14:04"
+            },
+            "moves": [
+              {
+                "card": "Swordsoul of Mo Ye",
+                "from": "monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Swordsoul Grandmaster - Chixiao",
+                "from": "extra-deck",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Swordsoul of Mo Ye",
+            "action": "chain",
+            "reason": "Put Chixiao's search first in the chain and Mo Ye's draw second, so the draw happens first. He draws Swordsoul Sacred Summit.",
+            "confidence": "medium",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=cwwwgH0erus",
+              "timestamp": "14:08"
+            },
+            "moves": [
+              {
+                "card": "Swordsoul Sacred Summit",
+                "from": "deck",
+                "to": "hand"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Swordsoul Grandmaster - Chixiao",
+            "action": "activate",
+            "reason": "He already drew Sacred Summit, so Chixiao adds The Golden Swordsoul, a card the skill can reveal.",
+            "confidence": "medium",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=cwwwgH0erus",
+              "timestamp": "14:10"
+            },
+            "moves": [
+              {
+                "card": "The Golden Swordsoul",
+                "from": "deck",
+                "to": "hand"
+              }
+            ]
+          },
+          {
+            "type": "skill",
+            "skill": "Intertwining Memories",
+            "when": "In your Main Phase (effect 2)",
+            "needs": "Reveal The Golden Swordsoul.",
+            "gives": "Add Swordsoul Blackout and Swordsoul of Mo Ye.",
+            "used": true,
+            "reason": "Blackout is the trap for the final board, and Mo Ye is the WATER monster to discard.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=cwwwgH0erus",
+              "timestamp": "14:12"
+            },
+            "moves": [
+              {
+                "card": "Swordsoul Blackout",
+                "from": "deck",
+                "to": "hand"
+              },
+              {
+                "card": "Swordsoul of Mo Ye",
+                "from": "deck",
+                "to": "hand"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Swordsoul Emergence",
+            "action": "activate",
+            "reason": "Add Swordsoul Strategist Longyuan.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=cwwwgH0erus",
+              "timestamp": "14:18"
+            },
+            "moves": [
+              {
+                "card": "Swordsoul Emergence",
+                "from": "hand",
+                "to": "graveyard"
+              },
+              {
+                "card": "Swordsoul Strategist Longyuan",
+                "from": "deck",
+                "to": "hand"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Icejade Ran Aegirine",
+            "action": "special-summon",
+            "reason": "Discard Mo Ye to Special Summon Ran Aegirine, then an Icejade Token (Level 3). While that Token is out, only WATER monsters can come from your Extra Deck.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=cwwwgH0erus",
+              "timestamp": "14:26"
+            },
+            "moves": [
+              {
+                "card": "Swordsoul of Mo Ye",
+                "from": "hand",
+                "to": "graveyard"
+              },
+              {
+                "card": "Icejade Ran Aegirine",
+                "from": "hand",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Icejade Gymir Aegirine",
+            "action": "special-summon",
+            "reason": "Synchro Summon Gymir Aegirine (Level 10) with Ran Aegirine and the Icejade Token. The WATER lock leaves with the Token.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=cwwwgH0erus",
+              "timestamp": "14:29"
+            },
+            "moves": [
+              {
+                "card": "Icejade Ran Aegirine",
+                "from": "monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Icejade Gymir Aegirine",
+                "from": "extra-deck",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Swordsoul Strategist Longyuan",
+            "action": "special-summon",
+            "reason": "Discard The Golden Swordsoul to Special Summon Longyuan, then a Swordsoul Token.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=cwwwgH0erus",
+              "timestamp": "14:32"
+            },
+            "moves": [
+              {
+                "card": "The Golden Swordsoul",
+                "from": "hand",
+                "to": "graveyard"
+              },
+              {
+                "card": "Swordsoul Strategist Longyuan",
+                "from": "hand",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Crimson Dragon",
+            "action": "special-summon",
+            "reason": "Synchro Summon Crimson Dragon (Level 12) with Chixiao (8) and the Token (4).",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=cwwwgH0erus",
+              "timestamp": "14:35"
+            },
+            "moves": [
+              {
+                "card": "Swordsoul Grandmaster - Chixiao",
+                "from": "monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Crimson Dragon",
+                "from": "extra-deck",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Crimson Dragon",
+            "action": "activate",
+            "reason": "Crimson Dragon adds Synchro Rumble.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=cwwwgH0erus",
+              "timestamp": "14:39"
+            },
+            "moves": [
+              {
+                "card": "Synchro Rumble",
+                "from": "deck",
+                "to": "hand"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Crimson Dragon",
+            "action": "activate",
+            "reason": "Target Gymir Aegirine (Level 10): Crimson Dragon returns to the Extra Deck and Crystal Clear Wing comes out.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=cwwwgH0erus",
+              "timestamp": "14:41"
+            },
+            "moves": [
+              {
+                "card": "Crimson Dragon",
+                "from": "monster-zone",
+                "to": "extra-deck"
+              },
+              {
+                "card": "Crystal Clear Wing Synchro Dragon",
+                "from": "extra-deck",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Synchro Rumble",
+            "action": "activate",
+            "reason": "Bring back The Golden Swordsoul (a Level 4 Tuner) in Defense Position.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=cwwwgH0erus",
+              "timestamp": "14:43"
+            },
+            "moves": [
+              {
+                "card": "Synchro Rumble",
+                "from": "hand",
+                "to": "graveyard"
+              },
+              {
+                "card": "The Golden Swordsoul",
+                "from": "graveyard",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Swordsoul Supreme Sovereign - Chengying",
+            "action": "special-summon",
+            "reason": "Synchro Summon Chengying with Longyuan (6) and The Golden Swordsoul (4). Longyuan deals 600 damage.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=cwwwgH0erus",
+              "timestamp": "14:46"
+            },
+            "moves": [
+              {
+                "card": "Swordsoul Strategist Longyuan",
+                "from": "monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "The Golden Swordsoul",
+                "from": "monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Swordsoul Supreme Sovereign - Chengying",
+                "from": "extra-deck",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Swordsoul Sacred Summit",
+            "action": "activate",
+            "reason": "Bring Chixiao back from the Graveyard.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=cwwwgH0erus",
+              "timestamp": "14:50"
+            },
+            "moves": [
+              {
+                "card": "Swordsoul Sacred Summit",
+                "from": "hand",
+                "to": "graveyard"
+              },
+              {
+                "card": "Swordsoul Grandmaster - Chixiao",
+                "from": "graveyard",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Swordsoul Blackout",
+            "action": "set",
+            "reason": "Set Blackout and end the turn, keeping Droll & Lock Bird in hand.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=cwwwgH0erus",
+              "timestamp": "14:52"
+            },
+            "moves": [
+              {
+                "card": "Swordsoul Blackout",
+                "from": "hand",
+                "to": "spell-trap-zone"
+              }
+            ]
+          }
+        ],
+        "chainNotes": "On the opponent's turn he used Crystal Clear Wing's effects, then Gymir Aegirine to banish a card they activated (which set off Chengying), and finally Blackout. The opponent surrendered.",
+        "endBoard": "Crystal Clear Wing, Gymir Aegirine, Chengying and Chixiao, Blackout Set and Droll & Lock Bird in hand.",
+        "weakSpots": "This line was helped by drawing Sacred Summit from Mo Ye. Without it, search Sacred Summit with Chixiao (and keep another way to start the skill) or settle for a smaller board. Which of Sacred Summit and The Golden Swordsoul came from the draw and which from the search is read from the order on screen."
+      },
+      {
+        "id": "icejade-turn-2-vs-horus",
+        "title": "Turn 2 (replay vs Horus): Lightning Storm, Baxia, then Crystal Clear Wing for the win",
+        "build": "icejade",
+        "choice": "Going second",
+        "hand": [
+          "Incredible Ecclesia, the Virtuous",
+          "Incredible Ecclesia, the Virtuous",
+          "The Golden Swordsoul",
+          "Swordsoul Emergence",
+          "Lightning Storm"
+        ],
+        "requires": {
+          "turn": "second",
+          "hand": [
+            "Incredible Ecclesia, the Virtuous",
+            "The Golden Swordsoul",
+            "Swordsoul Emergence"
+          ]
+        },
+        "skillPlan": {
+          "uses": true,
+          "note": "Reveal Ecclesia and add Icejade Ran Aegirine and Swordsoul Strategist Longyuan."
+        },
+        "start": {
+          "hand": [
+            "Incredible Ecclesia, the Virtuous",
+            "Incredible Ecclesia, the Virtuous",
+            "The Golden Swordsoul",
+            "Swordsoul Emergence",
+            "Lightning Storm"
+          ],
+          "note": "The creator's hand after drawing Lightning Storm. The opponent has Coach King Giantrainer and face-down Spell/Trap cards. He needs the second Ecclesia later, as the Tuner for Crimson Dragon."
+        },
+        "steps": [
+          {
+            "type": "card",
+            "card": "Lightning Storm",
+            "action": "activate",
+            "reason": "Destroy all of the opponent's Spells and Traps. They chain Canopic Protector to bring out a Horus monster, and the Protector can Set itself again.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=cwwwgH0erus",
+              "timestamp": "7:14"
+            },
+            "moves": [
+              {
+                "card": "Lightning Storm",
+                "from": "hand",
+                "to": "graveyard"
+              }
+            ]
+          },
+          {
+            "type": "skill",
+            "skill": "Intertwining Memories",
+            "when": "In your Main Phase (effect 2)",
+            "needs": "Reveal Incredible Ecclesia.",
+            "gives": "Add Icejade Ran Aegirine and Swordsoul Strategist Longyuan.",
+            "used": true,
+            "reason": "Longyuan makes the first Synchro.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=cwwwgH0erus",
+              "timestamp": "7:38"
+            },
+            "moves": [
+              {
+                "card": "Icejade Ran Aegirine",
+                "from": "deck",
+                "to": "hand"
+              },
+              {
+                "card": "Swordsoul Strategist Longyuan",
+                "from": "deck",
+                "to": "hand"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Incredible Ecclesia, the Virtuous",
+            "action": "special-summon",
+            "reason": "The opponent has more monsters, so Special Summon one Ecclesia from your hand.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=cwwwgH0erus",
+              "timestamp": "7:41"
+            },
+            "moves": [
+              {
+                "card": "Incredible Ecclesia, the Virtuous",
+                "from": "hand",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Swordsoul Strategist Longyuan",
+            "action": "special-summon",
+            "reason": "Discard The Golden Swordsoul to Special Summon Longyuan and a Swordsoul Token.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=cwwwgH0erus",
+              "timestamp": "7:44"
+            },
+            "moves": [
+              {
+                "card": "The Golden Swordsoul",
+                "from": "hand",
+                "to": "graveyard"
+              },
+              {
+                "card": "Swordsoul Strategist Longyuan",
+                "from": "hand",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Swordsoul Supreme Sovereign - Chengying",
+            "action": "special-summon",
+            "reason": "Synchro Summon Chengying with Longyuan and the Token. Longyuan deals 600 damage.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=cwwwgH0erus",
+              "timestamp": "7:48"
+            },
+            "moves": [
+              {
+                "card": "Swordsoul Strategist Longyuan",
+                "from": "monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Swordsoul Supreme Sovereign - Chengying",
+                "from": "extra-deck",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Incredible Ecclesia, the Virtuous",
+            "action": "activate",
+            "reason": "Tribute Ecclesia to Special Summon Swordsoul of Taia from your deck.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=cwwwgH0erus",
+              "timestamp": "7:53"
+            },
+            "moves": [
+              {
+                "card": "Incredible Ecclesia, the Virtuous",
+                "from": "monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Swordsoul of Taia",
+                "from": "deck",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Swordsoul of Taia",
+            "action": "activate",
+            "reason": "Banish a Swordsoul card from your Graveyard for a Token. A card was banished, so Chengying banishes Canopic Protector and a Horus monster from their Graveyard.",
+            "confidence": "medium",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=cwwwgH0erus",
+              "timestamp": "7:56"
+            },
+            "moves": [
+              {
+                "card": "Swordsoul Strategist Longyuan",
+                "from": "graveyard",
+                "to": "banished"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Baxia, Brightness of the Yang Zing",
+            "action": "special-summon",
+            "reason": "Synchro Summon Baxia with Taia (WIND) and the Token (WATER): 2 Attributes, so it shuffles 2 of their cards into the deck.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=cwwwgH0erus",
+              "timestamp": "8:03"
+            },
+            "moves": [
+              {
+                "card": "Swordsoul of Taia",
+                "from": "monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Baxia, Brightness of the Yang Zing",
+                "from": "extra-deck",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Swordsoul Emergence",
+            "action": "activate",
+            "reason": "Add Swordsoul of Mo Ye.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=cwwwgH0erus",
+              "timestamp": "8:09"
+            },
+            "moves": [
+              {
+                "card": "Swordsoul Emergence",
+                "from": "hand",
+                "to": "graveyard"
+              },
+              {
+                "card": "Swordsoul of Mo Ye",
+                "from": "deck",
+                "to": "hand"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Incredible Ecclesia, the Virtuous",
+            "action": "normal-summon",
+            "reason": "Normal Summon the second Ecclesia.",
+            "confidence": "medium",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=cwwwgH0erus",
+              "timestamp": "8:13"
+            },
+            "moves": [
+              {
+                "card": "Incredible Ecclesia, the Virtuous",
+                "from": "hand",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Crimson Dragon",
+            "action": "special-summon",
+            "reason": "Synchro Summon Crimson Dragon with Ecclesia (4) and Baxia (8).",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=cwwwgH0erus",
+              "timestamp": "8:15"
+            },
+            "moves": [
+              {
+                "card": "Incredible Ecclesia, the Virtuous",
+                "from": "monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Baxia, Brightness of the Yang Zing",
+                "from": "monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Crimson Dragon",
+                "from": "extra-deck",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Crimson Dragon",
+            "action": "activate",
+            "reason": "Crimson Dragon adds Synchro Rumble.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=cwwwgH0erus",
+              "timestamp": "8:18"
+            },
+            "moves": [
+              {
+                "card": "Synchro Rumble",
+                "from": "deck",
+                "to": "hand"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Crimson Dragon",
+            "action": "activate",
+            "reason": "Target Chengying (Level 10) to turn Crimson Dragon into Crystal Clear Wing.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=cwwwgH0erus",
+              "timestamp": "8:20"
+            },
+            "moves": [
+              {
+                "card": "Crimson Dragon",
+                "from": "monster-zone",
+                "to": "extra-deck"
+              },
+              {
+                "card": "Crystal Clear Wing Synchro Dragon",
+                "from": "extra-deck",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Synchro Rumble",
+            "action": "activate",
+            "reason": "Bring back Ecclesia from the Graveyard in Defense Position.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=cwwwgH0erus",
+              "timestamp": "8:24"
+            },
+            "moves": [
+              {
+                "card": "Synchro Rumble",
+                "from": "hand",
+                "to": "graveyard"
+              },
+              {
+                "card": "Incredible Ecclesia, the Virtuous",
+                "from": "graveyard",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Crystal Clear Wing Synchro Dragon",
+            "action": "chain",
+            "reason": "The opponent uses Nibiru. Wing becomes unaffected by it and gains Nibiru's ATK; your other monsters are Tributed.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=cwwwgH0erus",
+              "timestamp": "8:28"
+            },
+            "moves": [
+              {
+                "card": "Incredible Ecclesia, the Virtuous",
+                "from": "monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Swordsoul Supreme Sovereign - Chengying",
+                "from": "monster-zone",
+                "to": "graveyard"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Swordsoul of Mo Ye",
+            "action": "normal-summon",
+            "reason": "Use the extra Normal Summon from the skill on Mo Ye.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=cwwwgH0erus",
+              "timestamp": "8:37"
+            },
+            "moves": [
+              {
+                "card": "Swordsoul of Mo Ye",
+                "from": "hand",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Swordsoul of Mo Ye",
+            "action": "attack",
+            "reason": "Attack and destroy Nibiru.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=cwwwgH0erus",
+              "timestamp": "8:40"
+            },
+            "moves": []
+          },
+          {
+            "type": "card",
+            "card": "Crystal Clear Wing Synchro Dragon",
+            "action": "attack",
+            "reason": "Attack directly with Crystal Clear Wing for the win.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=cwwwgH0erus",
+              "timestamp": "8:43"
+            },
+            "moves": []
+          }
+        ],
+        "chainNotes": "Going to Crimson Dragon and Wing first is what keeps the attack safe: even with Nibiru in their hand, Wing stays on the field.",
+        "endBoard": "The duel is won on turn two with Crystal Clear Wing and Mo Ye.",
+        "weakSpots": "It used a lot of good cards at once: two Ecclesia, Emergence and the skill. Which card Taia banished is not shown clearly. If the opponent can answer Wing with a Spell or Trap, its negate must still be free."
       }
     ],
-    "videoList": {
-      "main": [
-        {
-          "name": "Incredible Ecclesia, the Virtuous",
-          "count": 3
-        },
-        {
-          "name": "Fallen of Albaz",
-          "count": 1
-        },
-        {
-          "name": "The Golden Swordsoul",
-          "count": 2
-        },
-        {
-          "name": "Swordsoul Strategist Longyuan",
-          "count": 1
-        },
-        {
-          "name": "Swordsoul of Taia",
-          "count": 3
-        },
-        {
-          "name": "Swordsoul of Mo Ye",
-          "count": 1
-        },
-        {
-          "name": "Swordsoul Emergence",
-          "count": 3
-        },
-        {
-          "name": "Swordsoul Sacred Summit",
-          "count": 2
-        },
-        {
-          "name": "Swordsoul Blackout",
-          "count": 1
-        },
-        {
-          "name": "Forbidden Droplet",
-          "count": 2
-        },
-        {
-          "name": "Super Polymerization",
-          "count": 1
-        }
-      ],
-      "extra": [
-        {
-          "name": "Khaos Starsource Dragon",
-          "count": 1
-        },
-        {
-          "name": "Mirrorjade the Iceblade Dragon",
-          "count": 1
-        },
-        {
-          "name": "Starving Venom Fusion Dragon",
-          "count": 1
-        },
-        {
-          "name": "Albion the Branded Dragon",
-          "count": 1
-        },
-        {
-          "name": "Swordsoul Sinister Sovereign - Qixing Longyuan",
-          "count": 1
-        },
-        {
-          "name": "Baxia, Brightness of the Yang Zing",
-          "count": 1
-        },
-        {
-          "name": "Swordsoul Supreme Sovereign - Chengying",
-          "count": 1
-        },
-        {
-          "name": "Adamancipator Risen - Dragite",
-          "count": 1
-        },
-        {
-          "name": "Swordsoul Grandmaster - Chixiao",
-          "count": 1
-        }
-      ]
-    }
+    "videoLists": [
+      {
+        "id": "sorem",
+        "title": "CURSO COMPLETO DE SWORDSOUL! VOLUME DE JOGO INSANO! Yu-Gi-Oh! Duel Links",
+        "creator": "Sorem",
+        "url": "https://www.youtube.com/watch?v=HWLEhA9aYzk",
+        "playName": "Swordsoul · Sorem",
+        "playNote": "The 20-card list with Fallen of Albaz and Super Polymerization. Three Synchro Monsters and Blackout on turn one.",
+        "main": [
+          {
+            "name": "Incredible Ecclesia, the Virtuous",
+            "count": 3
+          },
+          {
+            "name": "Fallen of Albaz",
+            "count": 1
+          },
+          {
+            "name": "The Golden Swordsoul",
+            "count": 2
+          },
+          {
+            "name": "Swordsoul Strategist Longyuan",
+            "count": 1
+          },
+          {
+            "name": "Swordsoul of Taia",
+            "count": 3
+          },
+          {
+            "name": "Swordsoul of Mo Ye",
+            "count": 1
+          },
+          {
+            "name": "Swordsoul Emergence",
+            "count": 3
+          },
+          {
+            "name": "Swordsoul Sacred Summit",
+            "count": 2
+          },
+          {
+            "name": "Swordsoul Blackout",
+            "count": 1
+          },
+          {
+            "name": "Forbidden Droplet",
+            "count": 2
+          },
+          {
+            "name": "Super Polymerization",
+            "count": 1
+          }
+        ],
+        "extra": [
+          {
+            "name": "Khaos Starsource Dragon",
+            "count": 1
+          },
+          {
+            "name": "Mirrorjade the Iceblade Dragon",
+            "count": 1
+          },
+          {
+            "name": "Starving Venom Fusion Dragon",
+            "count": 1
+          },
+          {
+            "name": "Albion the Branded Dragon",
+            "count": 1
+          },
+          {
+            "name": "Swordsoul Sinister Sovereign - Qixing Longyuan",
+            "count": 1
+          },
+          {
+            "name": "Baxia, Brightness of the Yang Zing",
+            "count": 1
+          },
+          {
+            "name": "Swordsoul Supreme Sovereign - Chengying",
+            "count": 1
+          },
+          {
+            "name": "Adamancipator Risen - Dragite",
+            "count": 1
+          },
+          {
+            "name": "Swordsoul Grandmaster - Chixiao",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "id": "icejade",
+        "title": "Yu-Gi-Oh! Duel Links || UPDATED SWORDSOUL ICEJADE! CRIMSON DRAGON VERSION, FULL SYNCHRO BOARD!",
+        "creator": "PaeppTricks",
+        "url": "https://www.youtube.com/watch?v=cwwwgH0erus",
+        "playName": "Swordsoul Icejade · PaeppTricks",
+        "playNote": "The 25-card list with Icejade Ran Aegirine, Crimson Dragon and Crystal Clear Wing. Up to four Synchro Monsters and Blackout.",
+        "main": [
+          {
+            "name": "Icejade Ran Aegirine",
+            "count": 1
+          },
+          {
+            "name": "Incredible Ecclesia, the Virtuous",
+            "count": 3
+          },
+          {
+            "name": "Droll & Lock Bird",
+            "count": 1
+          },
+          {
+            "name": "Fallen of Albaz",
+            "count": 1
+          },
+          {
+            "name": "Swordsoul Strategist Longyuan",
+            "count": 2
+          },
+          {
+            "name": "Swordsoul of Taia",
+            "count": 1
+          },
+          {
+            "name": "Swordsoul of Mo Ye",
+            "count": 3
+          },
+          {
+            "name": "The Golden Swordsoul",
+            "count": 2
+          },
+          {
+            "name": "Lightning Storm",
+            "count": 1
+          },
+          {
+            "name": "Synchro Rumble",
+            "count": 1
+          },
+          {
+            "name": "Spiritualism",
+            "count": 3
+          },
+          {
+            "name": "Swordsoul Emergence",
+            "count": 3
+          },
+          {
+            "name": "Swordsoul Sacred Summit",
+            "count": 2
+          },
+          {
+            "name": "Swordsoul Blackout",
+            "count": 1
+          }
+        ],
+        "extra": [
+          {
+            "name": "Mirrorjade the Iceblade Dragon",
+            "count": 1
+          },
+          {
+            "name": "Albion the Branded Dragon",
+            "count": 1
+          },
+          {
+            "name": "Crimson Dragon",
+            "count": 1
+          },
+          {
+            "name": "Swordsoul Sinister Sovereign - Qixing Longyuan",
+            "count": 1
+          },
+          {
+            "name": "Crystal Clear Wing Synchro Dragon",
+            "count": 1
+          },
+          {
+            "name": "Baxia, Brightness of the Yang Zing",
+            "count": 1
+          },
+          {
+            "name": "Icejade Gymir Aegirine",
+            "count": 1
+          },
+          {
+            "name": "Swordsoul Supreme Sovereign - Chengying",
+            "count": 1
+          },
+          {
+            "name": "Swordsoul Grandmaster - Chixiao",
+            "count": 1
+          }
+        ]
+      }
+    ],
+    "buildDifferences": [
+      {
+        "topic": "Size",
+        "a": "Sorem plays 20 cards, so the skill and your key cards show up often.",
+        "b": "PaeppTricks plays 25 cards to fit the Icejade, Crimson Dragon and staple cards.",
+        "why": "The smaller list is steadier. The bigger list has a stronger board when it comes together."
+      },
+      {
+        "topic": "Turn one",
+        "a": "Chengying, Chixiao and Adamancipator Risen - Dragite, with Blackout Set.",
+        "b": "Crystal Clear Wing, Gymir Aegirine and Chengying, plus Chixiao brought back with Sacred Summit, with Blackout Set.",
+        "why": "Wing takes over the Spell/Trap negate and Gymir Aegirine protects the board."
+      },
+      {
+        "topic": "Cards from outside the engine",
+        "a": "2 Forbidden Droplet and Super Polymerization.",
+        "b": "3 Spiritualism, 1 Lightning Storm and 1 Droll & Lock Bird.",
+        "why": "Sorem breaks boards by fusing the opponent's monsters away. PaeppTricks removes their Spells and Traps."
+      },
+      {
+        "topic": "Swordsoul copies",
+        "a": "3 Taia, 1 Mo Ye, 1 Longyuan.",
+        "b": "1 Taia, 3 Mo Ye, 2 Longyuan.",
+        "why": "PaeppTricks wants Mo Ye in hand to discard for Ran Aegirine."
+      },
+      {
+        "topic": "Extra Deck",
+        "a": "Adamancipator Risen - Dragite, Khaos Starsource Dragon and Starving Venom Fusion Dragon.",
+        "b": "Crimson Dragon, Crystal Clear Wing and Icejade Gymir Aegirine instead.",
+        "why": "The Icejade build gives up two Super Polymerization targets for its new Synchros."
+      }
+    ]
   },
   "vaalmonica": {
     "deck": "Vaalmonica",

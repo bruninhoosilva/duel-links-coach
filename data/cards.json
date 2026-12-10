@@ -8451,6 +8451,31 @@
       }
     ]
   },
+  "Crystal Clear Wing Synchro Dragon": {
+    "name": "Crystal Clear Wing Synchro Dragon",
+    "pt": "Dragão Sincro de Asas Transparentes Cristalinas",
+    "image": "img/cards/crystal-clear-wing-synchro-dragon.jpg",
+    "type": "Monster",
+    "race": "Dragon",
+    "attribute": "WIND",
+    "level": 10,
+    "atk": 3000,
+    "def": 2500,
+    "monsterType": [
+      "Synchro",
+      "Effect"
+    ],
+    "text": "1 Tuner Synchro Monster + 1 non-Tuner \"Clear Wing\" monster\r\nOnce per turn, when your opponent activates a monster effect (except during the Damage Step) (Quick Effect): You can activate this effect; until the end of this turn, this face-up card is unaffected by the activated effects of your opponent's monsters, also this card gains ATK equal to that opponent's monster's original ATK. Once per turn, when a Spell/Trap Card or effect is activated (Quick Effect): You can negate the activation, and if you do, destroy that card. If this Synchro Summoned card you control is sent to your GY by an opponent's card: You can add 1 WIND monster from your Deck to your hand.",
+    "obtain": [
+      {
+        "kind": "set",
+        "name": "Chaos Voltage",
+        "boxType": "Main Box",
+        "amount": 1,
+        "url": "https://www.duellinksmeta.com/articles/sets/chaos-voltage/"
+      }
+    ]
+  },
   "Dark Ruler No More": {
     "name": "Dark Ruler No More",
     "pt": "Governante Sombrio, Não Mais!",
@@ -8806,6 +8831,31 @@
         "name": "Aster Phoenix",
         "level": "Character Deck",
         "url": "https://www.duellinksmeta.com/articles/farming/all-characters/aster-phoenix/"
+      }
+    ]
+  },
+  "Spiritualism": {
+    "name": "Spiritualism",
+    "pt": "Espiritualismo",
+    "image": "img/cards/spiritualism.jpg",
+    "type": "Spell",
+    "race": "Normal",
+    "attribute": null,
+    "level": null,
+    "atk": null,
+    "def": null,
+    "monsterType": [],
+    "text": "Return 1 Spell/Trap Card your opponent controls to the hand. This card's activation and effect cannot be negated.",
+    "obtain": [
+      {
+        "kind": "other",
+        "name": "Card Trader",
+        "url": null
+      },
+      {
+        "kind": "other",
+        "name": "Acquirable with Tickets",
+        "url": null
       }
     ]
   },

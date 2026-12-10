@@ -76,3 +76,6 @@ What was built, in order, and why. Dates are the days the work was done (the git
 
 ## 2026-12-04: Magician of Black Chaos, the first Rush Duel guide
 - Tomatosaurs' deck profile (2026-12-03). Three play lines read from the Duel Log of his replays: going first (turn 1 set-up, turn 3 win) and going second (turn 2). The skill works from turn 2 of the duel, so the player going second uses it in their first turn.
+
+## 2026-12-10: Swordsoul Icejade, a second build in the Swordsoul guide
+- PaeppTricks (2026-12-08): Icejade Ran and Gymir Aegirine, Crimson Dragon into Crystal Clear Wing, Spiritualism x3. Two play lines (going first and going second); the play guide now has a deck chooser for Sorem and Swordsoul Icejade.

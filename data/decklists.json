@@ -7985,14 +7985,14 @@
     ]
   },
   "swordsoul": {
-    "defaultId": "video",
+    "defaultId": "video-sorem",
     "lists": [
       {
-        "id": "video",
+        "id": "video-sorem",
         "video": true,
         "author": "Sorem",
         "event": "Video list",
-        "created": "2026-11-03",
+        "created": "2026-12-10",
         "url": "https://www.youtube.com/watch?v=HWLEhA9aYzk",
         "tier": null,
         "main": [
@@ -8080,6 +8080,114 @@
           }
         ],
         "mainSize": 20,
+        "extraSize": 9,
+        "distance": 0
+      },
+      {
+        "id": "video-icejade",
+        "video": true,
+        "author": "PaeppTricks",
+        "event": "Video list",
+        "created": "2026-12-10",
+        "url": "https://www.youtube.com/watch?v=cwwwgH0erus",
+        "tier": null,
+        "main": [
+          {
+            "name": "Icejade Ran Aegirine",
+            "count": 1
+          },
+          {
+            "name": "Incredible Ecclesia, the Virtuous",
+            "count": 3
+          },
+          {
+            "name": "Droll & Lock Bird",
+            "count": 1
+          },
+          {
+            "name": "Fallen of Albaz",
+            "count": 1
+          },
+          {
+            "name": "Swordsoul Strategist Longyuan",
+            "count": 2
+          },
+          {
+            "name": "Swordsoul of Taia",
+            "count": 1
+          },
+          {
+            "name": "Swordsoul of Mo Ye",
+            "count": 3
+          },
+          {
+            "name": "The Golden Swordsoul",
+            "count": 2
+          },
+          {
+            "name": "Lightning Storm",
+            "count": 1
+          },
+          {
+            "name": "Synchro Rumble",
+            "count": 1
+          },
+          {
+            "name": "Spiritualism",
+            "count": 3
+          },
+          {
+            "name": "Swordsoul Emergence",
+            "count": 3
+          },
+          {
+            "name": "Swordsoul Sacred Summit",
+            "count": 2
+          },
+          {
+            "name": "Swordsoul Blackout",
+            "count": 1
+          }
+        ],
+        "extra": [
+          {
+            "name": "Mirrorjade the Iceblade Dragon",
+            "count": 1
+          },
+          {
+            "name": "Albion the Branded Dragon",
+            "count": 1
+          },
+          {
+            "name": "Crimson Dragon",
+            "count": 1
+          },
+          {
+            "name": "Swordsoul Sinister Sovereign - Qixing Longyuan",
+            "count": 1
+          },
+          {
+            "name": "Crystal Clear Wing Synchro Dragon",
+            "count": 1
+          },
+          {
+            "name": "Baxia, Brightness of the Yang Zing",
+            "count": 1
+          },
+          {
+            "name": "Icejade Gymir Aegirine",
+            "count": 1
+          },
+          {
+            "name": "Swordsoul Supreme Sovereign - Chengying",
+            "count": 1
+          },
+          {
+            "name": "Swordsoul Grandmaster - Chixiao",
+            "count": 1
+          }
+        ],
+        "mainSize": 25,
         "extraSize": 9,
         "distance": 0
       },

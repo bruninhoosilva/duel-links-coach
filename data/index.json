@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T11:37:06.317Z",
+  "generatedAt": "2026-12-10T21:55:06.756Z",
   "dataFetchedAt": "2026-11-02T14:02:14.478Z",
   "decks": [
     {
@@ -235,9 +235,9 @@
       "name": "Swordsoul",
       "format": "speed",
       "status": "verified",
-      "updated": "2026-11-03",
+      "updated": "2026-12-10",
       "skill": "Intertwining Memories",
-      "scenarios": 2,
+      "scenarios": 4,
       "stats": {
         "decks": 9,
         "totalDecks": 612,
