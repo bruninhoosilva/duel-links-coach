@@ -6,13 +6,14 @@
 |---|---|---|---|---|---|
 | [Blue-Eyes](blue-eyes.md) | verified | 2026-10-29 | Master of Blue-Eyes | 1 | 24 |
 | [Cyber Dragon](cyber-dragon.md) | verified | 2026-10-19 | I'll Show You Perfection! | 2 | 27 |
-| [Dark Magician](dark-magician.md) | verified | 2026-10-14 | The Eye of the United Dragon | 1 | 25 |
-| [Elemental HERO](elemental-hero.md) | verified | 2026-10-20 | Miracle Neos Contact | 1 | 24 |
+| [Dark Magician](dark-magician.md) | verified | 2026-12-18 | The Eye of the United Dragon | 1 | 25 |
+| [Elemental HERO](elemental-hero.md) | verified | 2026-12-18 | Miracle Neos Contact | 1 | 24 |
 | [Horus](horus.md) | verified | 2026-10-16 | Precious Cards of the Dark | 1 | 23 |
 | [Icejade](icejade.md) | verified | 2026-11-23 | A World of Ice and Water | 2 | 30 |
-| [Magician of Black Chaos](magician-of-black-chaos.md) | verified | 2026-12-04 | Black Chaos Rising | 1 | 16 |
+| [Magician of Black Chaos](magician-of-black-chaos.md) | verified | 2026-12-18 | Black Chaos Rising | 1 | 16 |
+| [Marincess](marincess.md) | verified | 2026-12-18 | Deep Blue of the Mother Ocean | 1 | 23 |
 | [Mathmech](mathmech.md) | verified | 2026-11-09 | Mathmech Slicer | 2 | 29 |
-| [Memento](memento.md) | verified | 2026-10-14 | Precious Cards of the Dark | 1 | 26 |
+| [Memento](memento.md) | verified | 2026-12-18 | Precious Cards of the Dark | 1 | 26 |
 | [Red-Eyes](red-eyes.md) | verified | 2026-10-19 | Red-Eyes Armament | 1 | 25 |
 | [Shining Sarcophagus](shining-sarcophagus.md) | verified | 2026-10-19 | Light the Way to the Future | 2 | 31 |
 | [Swordsoul](swordsoul.md) | verified | 2026-12-10 | Intertwining Memories | 2 | 28 |

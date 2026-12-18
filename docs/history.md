@@ -79,3 +79,6 @@ What was built, in order, and why. Dates are the days the work was done (the git
 
 ## 2026-12-10: Swordsoul Icejade, a second build in the Swordsoul guide
 - PaeppTricks (2026-12-08): Icejade Ran and Gymir Aegirine, Crimson Dragon into Crystal Clear Wing, Spiritualism x3. Two play lines (going first and going second); the play guide now has a deck chooser for Sorem and Swordsoul Icejade.
+
+## 2026-12-18: Marincess, a new Speed guide read from a video without commentary
+- Playmaker Yu-Gi-Oh!'s Deep Blue of the Mother Ocean deck: two play lines (going first and going second), each step with its reason (protection, negation or ATK).

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T21:55:06.756Z",
+  "generatedAt": "2026-12-18T18:26:42.339Z",
   "dataFetchedAt": "2026-11-02T14:02:14.478Z",
   "decks": [
     {
@@ -47,7 +47,7 @@
       "name": "Dark Magician",
       "format": "speed",
       "status": "verified",
-      "updated": "2026-10-14",
+      "updated": "2026-12-18",
       "skill": "The Eye of the United Dragon",
       "scenarios": 2,
       "stats": {
@@ -69,7 +69,7 @@
       "name": "Elemental HERO",
       "format": "speed",
       "status": "verified",
-      "updated": "2026-10-20",
+      "updated": "2026-12-18",
       "skill": "Miracle Neos Contact",
       "scenarios": 2,
       "stats": {
@@ -133,7 +133,7 @@
       "name": "Magician of Black Chaos",
       "format": "rush",
       "status": "verified",
-      "updated": "2026-12-04",
+      "updated": "2026-12-18",
       "skill": "Black Chaos Rising",
       "scenarios": 3,
       "stats": {
@@ -146,6 +146,26 @@
       "featured": {
         "name": "Magician of Black Chaos",
         "image": "img/cards/rush/magician-of-black-chaos.webp"
+      }
+    },
+    {
+      "slug": "marincess",
+      "name": "Marincess",
+      "format": "speed",
+      "status": "verified",
+      "updated": "2026-12-18",
+      "skill": "Deep Blue of the Mother Ocean",
+      "scenarios": 2,
+      "stats": {
+        "decks": 6,
+        "totalDecks": 612,
+        "share": 0.00980392156862745,
+        "tiers": {},
+        "commonTier": null
+      },
+      "featured": {
+        "name": "Marincess Great Bubble Reef",
+        "image": "img/cards/marincess-great-bubble-reef.jpg"
       }
     },
     {
@@ -173,7 +193,7 @@
       "name": "Memento",
       "format": "speed",
       "status": "verified",
-      "updated": "2026-10-14",
+      "updated": "2026-12-18",
       "skill": "Precious Cards of the Dark",
       "scenarios": 2,
       "stats": {

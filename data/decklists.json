@@ -1301,7 +1301,7 @@
         "video": true,
         "author": "PaeppTricks",
         "event": "Video list",
-        "created": "2026-10-14",
+        "created": "2026-12-18",
         "url": "https://www.youtube.com/watch?v=xNSpbDRTX5g",
         "tier": null,
         "main": [
@@ -2124,7 +2124,7 @@
         "video": true,
         "author": "Palladino BR",
         "event": "Video list",
-        "created": "2026-10-20",
+        "created": "2026-12-18",
         "url": "https://www.youtube.com/watch?v=iFcRYuhRFCw",
         "tier": null,
         "main": [
@@ -4573,7 +4573,7 @@
         "video": true,
         "author": "Tomatosaurs",
         "event": "Video list",
-        "created": "2026-12-04",
+        "created": "2026-12-18",
         "url": "https://www.youtube.com/watch?v=G_bPwRZCXMw",
         "tier": null,
         "main": [
@@ -5125,6 +5125,706 @@
         "mainSize": 30,
         "extraSize": 9,
         "distance": 4.5
+      }
+    ]
+  },
+  "marincess": {
+    "defaultId": "video",
+    "lists": [
+      {
+        "id": "video",
+        "video": true,
+        "author": "Playmaker Yu-Gi-Oh!",
+        "event": "Video list",
+        "created": "2026-12-18",
+        "url": "https://www.youtube.com/watch?v=UGvZLFVFSvg",
+        "tier": null,
+        "main": [
+          {
+            "name": "Artifact Lancea",
+            "count": 3
+          },
+          {
+            "name": "Marincess Mandarin",
+            "count": 3
+          },
+          {
+            "name": "Droll & Lock Bird",
+            "count": 3
+          },
+          {
+            "name": "D.D. Crow",
+            "count": 3
+          },
+          {
+            "name": "Mulcharmy Purulia",
+            "count": 1
+          },
+          {
+            "name": "Marincess Sleepy Maiden",
+            "count": 2
+          },
+          {
+            "name": "Marincess Blue Tang",
+            "count": 1
+          },
+          {
+            "name": "Marincess Springirl",
+            "count": 1
+          },
+          {
+            "name": "Marincess Basilalima",
+            "count": 2
+          },
+          {
+            "name": "Marincess Pascalus",
+            "count": 3
+          },
+          {
+            "name": "Marincess Sea Horse",
+            "count": 1
+          },
+          {
+            "name": "Marincess Dive",
+            "count": 1
+          },
+          {
+            "name": "Marincess Battle Ocean",
+            "count": 2
+          },
+          {
+            "name": "Marincess Wave",
+            "count": 3
+          },
+          {
+            "name": "Marincess Cascade",
+            "count": 1
+          }
+        ],
+        "extra": [
+          {
+            "name": "Marincess Aqua Argonaut",
+            "count": 1
+          },
+          {
+            "name": "Marincess Great Bubble Reef",
+            "count": 1
+          },
+          {
+            "name": "Marincess Coral Anemone",
+            "count": 2
+          },
+          {
+            "name": "Marincess Wonder Heart",
+            "count": 1
+          },
+          {
+            "name": "Marincess Coral Triangle",
+            "count": 1
+          },
+          {
+            "name": "Marincess Blue Slug",
+            "count": 1
+          },
+          {
+            "name": "Marincess Crystal Heart",
+            "count": 1
+          },
+          {
+            "name": "Marincess Sea Angel",
+            "count": 1
+          }
+        ],
+        "mainSize": 30,
+        "extraSize": 9,
+        "distance": 0
+      },
+      {
+        "id": "6ac822bf9cfdfa5cb6a808e8",
+        "author": "FΘЯŦЦℕΣᗩέ卂Ŧђ",
+        "event": null,
+        "created": "2026-10-08",
+        "url": "https://www.duellinksmeta.com/top-decks/community-tournaments/starry-cup/195/marincess/fortune-death/MsXYx/",
+        "tier": null,
+        "main": [
+          {
+            "name": "Marincess Crown Tail",
+            "count": 1
+          },
+          {
+            "name": "Mulcharmy Fuwalos",
+            "count": 3
+          },
+          {
+            "name": "Ghost Ogre & Snow Rabbit",
+            "count": 2
+          },
+          {
+            "name": "Marincess Mandarin",
+            "count": 1
+          },
+          {
+            "name": "Droll & Lock Bird",
+            "count": 2
+          },
+          {
+            "name": "Marincess Sleepy Maiden",
+            "count": 1
+          },
+          {
+            "name": "Silent Sea Nettle",
+            "count": 1
+          },
+          {
+            "name": "Marincess Blue Tang",
+            "count": 3
+          },
+          {
+            "name": "Marincess Springirl",
+            "count": 3
+          },
+          {
+            "name": "Marincess Basilalima",
+            "count": 1
+          },
+          {
+            "name": "Marincess Pascalus",
+            "count": 1
+          },
+          {
+            "name": "Marincess Sea Horse",
+            "count": 1
+          },
+          {
+            "name": "Forbidden Droplet",
+            "count": 1
+          },
+          {
+            "name": "Marincess Dive",
+            "count": 3
+          },
+          {
+            "name": "Marincess Battle Ocean",
+            "count": 2
+          },
+          {
+            "name": "Marincess Wave",
+            "count": 3
+          },
+          {
+            "name": "Marincess Cascade",
+            "count": 1
+          }
+        ],
+        "extra": [
+          {
+            "name": "Marincess Aqua Argonaut",
+            "count": 1
+          },
+          {
+            "name": "Marincess Great Bubble Reef",
+            "count": 1
+          },
+          {
+            "name": "Worldsea Dragon Zealantis",
+            "count": 1
+          },
+          {
+            "name": "Marincess Coral Anemone",
+            "count": 1
+          },
+          {
+            "name": "Marincess Wonder Heart",
+            "count": 1
+          },
+          {
+            "name": "Marincess Coral Triangle",
+            "count": 1
+          },
+          {
+            "name": "Marincess Blue Slug",
+            "count": 1
+          },
+          {
+            "name": "Marincess Crystal Heart",
+            "count": 1
+          },
+          {
+            "name": "Marincess Sea Angel",
+            "count": 1
+          }
+        ],
+        "mainSize": 30,
+        "extraSize": 9,
+        "distance": 5
+      },
+      {
+        "id": "6ac4081ec2c3a1a098377813",
+        "author": "SeiiU 🐧",
+        "event": "King of Games",
+        "created": "2026-10-05",
+        "url": "https://www.duellinksmeta.com/top-decks/king-of-games/october-2026/marincess/seiiu-%F0%9F%90%A7/LWiwS/",
+        "tier": null,
+        "main": [
+          {
+            "name": "Marincess Crown Tail",
+            "count": 1
+          },
+          {
+            "name": "Mulcharmy Fuwalos",
+            "count": 1
+          },
+          {
+            "name": "Ghost Ogre & Snow Rabbit",
+            "count": 1
+          },
+          {
+            "name": "Ghost Belle & Haunted Mansion",
+            "count": 1
+          },
+          {
+            "name": "Marincess Mandarin",
+            "count": 1
+          },
+          {
+            "name": "Droll & Lock Bird",
+            "count": 3
+          },
+          {
+            "name": "Marincess Sleepy Maiden",
+            "count": 1
+          },
+          {
+            "name": "Silent Sea Nettle",
+            "count": 1
+          },
+          {
+            "name": "Marincess Blue Tang",
+            "count": 3
+          },
+          {
+            "name": "Marincess Springirl",
+            "count": 2
+          },
+          {
+            "name": "Mulcharmy Purulia",
+            "count": 2
+          },
+          {
+            "name": "Marincess Basilalima",
+            "count": 1
+          },
+          {
+            "name": "Marincess Pascalus",
+            "count": 2
+          },
+          {
+            "name": "Marincess Sea Horse",
+            "count": 1
+          },
+          {
+            "name": "Forbidden Droplet",
+            "count": 1
+          },
+          {
+            "name": "Marincess Dive",
+            "count": 2
+          },
+          {
+            "name": "Marincess Battle Ocean",
+            "count": 2
+          },
+          {
+            "name": "Marincess Wave",
+            "count": 3
+          },
+          {
+            "name": "Marincess Cascade",
+            "count": 1
+          }
+        ],
+        "extra": [
+          {
+            "name": "Marincess Aqua Argonaut",
+            "count": 1
+          },
+          {
+            "name": "Marincess Great Bubble Reef",
+            "count": 1
+          },
+          {
+            "name": "Marincess Coral Anemone",
+            "count": 1
+          },
+          {
+            "name": "Marincess Wonder Heart",
+            "count": 1
+          },
+          {
+            "name": "Marincess Coral Triangle",
+            "count": 1
+          },
+          {
+            "name": "Marincess Blue Slug",
+            "count": 1
+          },
+          {
+            "name": "Marincess Crystal Heart",
+            "count": 1
+          },
+          {
+            "name": "Marincess Sea Angel",
+            "count": 1
+          }
+        ],
+        "mainSize": 30,
+        "extraSize": 8,
+        "distance": 6.5
+      },
+      {
+        "id": "6ac81dbf7d35a8a294310cd1",
+        "author": "DjGrouch",
+        "event": "King of Games",
+        "created": "2026-10-08",
+        "url": "https://www.duellinksmeta.com/top-decks/king-of-games/october-2026/marincess/djgrouch/Wmp15/",
+        "tier": null,
+        "main": [
+          {
+            "name": "Marincess Crown Tail",
+            "count": 1
+          },
+          {
+            "name": "Mulcharmy Fuwalos",
+            "count": 1
+          },
+          {
+            "name": "Marincess Mandarin",
+            "count": 1
+          },
+          {
+            "name": "Effect Veiler",
+            "count": 2
+          },
+          {
+            "name": "D.D. Crow",
+            "count": 2
+          },
+          {
+            "name": "Marincess Sleepy Maiden",
+            "count": 1
+          },
+          {
+            "name": "Marincess Blue Tang",
+            "count": 3
+          },
+          {
+            "name": "Marincess Springirl",
+            "count": 3
+          },
+          {
+            "name": "Marincess Basilalima",
+            "count": 1
+          },
+          {
+            "name": "Marincess Pascalus",
+            "count": 3
+          },
+          {
+            "name": "Forbidden Droplet",
+            "count": 2
+          },
+          {
+            "name": "Marincess Dive",
+            "count": 2
+          },
+          {
+            "name": "Shooting Star Bow - Ceal",
+            "count": 2
+          },
+          {
+            "name": "Marincess Battle Ocean",
+            "count": 2
+          },
+          {
+            "name": "Marincess Wave",
+            "count": 3
+          },
+          {
+            "name": "Marincess Cascade",
+            "count": 1
+          }
+        ],
+        "extra": [
+          {
+            "name": "Marincess Aqua Argonaut",
+            "count": 1
+          },
+          {
+            "name": "Marincess Great Bubble Reef",
+            "count": 1
+          },
+          {
+            "name": "Worldsea Dragon Zealantis",
+            "count": 1
+          },
+          {
+            "name": "Marincess Coral Anemone",
+            "count": 1
+          },
+          {
+            "name": "Marincess Wonder Heart",
+            "count": 1
+          },
+          {
+            "name": "Marincess Coral Triangle",
+            "count": 1
+          },
+          {
+            "name": "Marincess Blue Slug",
+            "count": 1
+          },
+          {
+            "name": "Marincess Crystal Heart",
+            "count": 1
+          },
+          {
+            "name": "Marincess Sea Angel",
+            "count": 1
+          }
+        ],
+        "mainSize": 30,
+        "extraSize": 9,
+        "distance": 12
+      },
+      {
+        "id": "6acc48a569a9424520152b39",
+        "author": "con",
+        "event": "King of Games",
+        "created": "2026-10-12",
+        "url": "https://www.duellinksmeta.com/top-decks/king-of-games/october-2026/marincess/con/814HU/",
+        "tier": null,
+        "main": [
+          {
+            "name": "Marincess Crown Tail",
+            "count": 1
+          },
+          {
+            "name": "Mulcharmy Fuwalos",
+            "count": 2
+          },
+          {
+            "name": "Marincess Mandarin",
+            "count": 1
+          },
+          {
+            "name": "Effect Veiler",
+            "count": 3
+          },
+          {
+            "name": "Droll & Lock Bird",
+            "count": 3
+          },
+          {
+            "name": "Marincess Sleepy Maiden",
+            "count": 1
+          },
+          {
+            "name": "Marincess Blue Tang",
+            "count": 1
+          },
+          {
+            "name": "Marincess Springirl",
+            "count": 1
+          },
+          {
+            "name": "Marincess Basilalima",
+            "count": 1
+          },
+          {
+            "name": "Marincess Pascalus",
+            "count": 2
+          },
+          {
+            "name": "Marincess Sea Horse",
+            "count": 1
+          },
+          {
+            "name": "Forbidden Droplet",
+            "count": 3
+          },
+          {
+            "name": "Marincess Dive",
+            "count": 2
+          },
+          {
+            "name": "Spiritualism",
+            "count": 2
+          },
+          {
+            "name": "Marincess Battle Ocean",
+            "count": 3
+          },
+          {
+            "name": "Marincess Wave",
+            "count": 3
+          }
+        ],
+        "extra": [
+          {
+            "name": "Marincess Aqua Argonaut",
+            "count": 1
+          },
+          {
+            "name": "Marincess Great Bubble Reef",
+            "count": 1
+          },
+          {
+            "name": "Worldsea Dragon Zealantis",
+            "count": 1
+          },
+          {
+            "name": "Marincess Coral Anemone",
+            "count": 1
+          },
+          {
+            "name": "Marincess Wonder Heart",
+            "count": 1
+          },
+          {
+            "name": "Marincess Coral Triangle",
+            "count": 1
+          },
+          {
+            "name": "Marincess Blue Slug",
+            "count": 1
+          },
+          {
+            "name": "Marincess Crystal Heart",
+            "count": 1
+          },
+          {
+            "name": "Marincess Sea Angel",
+            "count": 1
+          }
+        ],
+        "mainSize": 30,
+        "extraSize": 9,
+        "distance": 12.5
+      },
+      {
+        "id": "6ac5ab4ca4c0c8c03b4635ae",
+        "author": "サンアバロンADNAN",
+        "event": null,
+        "created": "2026-10-07",
+        "url": "https://www.duellinksmeta.com/top-decks/community-tournaments/starry-cup/194/marincess/%E3%83%90%E3%83%AC%E3%83%83%E3%83%88-adnan/Nl-1V/",
+        "tier": null,
+        "main": [
+          {
+            "name": "Marincess Crown Tail",
+            "count": 1
+          },
+          {
+            "name": "Marincess Mandarin",
+            "count": 1
+          },
+          {
+            "name": "Marincess Sleepy Maiden",
+            "count": 1
+          },
+          {
+            "name": "Silent Sea Nettle",
+            "count": 1
+          },
+          {
+            "name": "Marincess Blue Tang",
+            "count": 2
+          },
+          {
+            "name": "Marincess Springirl",
+            "count": 2
+          },
+          {
+            "name": "Marincess Basilalima",
+            "count": 1
+          },
+          {
+            "name": "Marincess Pascalus",
+            "count": 3
+          },
+          {
+            "name": "Marincess Sea Horse",
+            "count": 1
+          },
+          {
+            "name": "Triple Tactics Thrust",
+            "count": 2
+          },
+          {
+            "name": "Forbidden Droplet",
+            "count": 3
+          },
+          {
+            "name": "Salvage",
+            "count": 2
+          },
+          {
+            "name": "Marincess Dive",
+            "count": 2
+          },
+          {
+            "name": "Spiritualism",
+            "count": 2
+          },
+          {
+            "name": "Marincess Battle Ocean",
+            "count": 3
+          },
+          {
+            "name": "Marincess Wave",
+            "count": 3
+          }
+        ],
+        "extra": [
+          {
+            "name": "Marincess Aqua Argonaut",
+            "count": 1
+          },
+          {
+            "name": "Marincess Great Bubble Reef",
+            "count": 1
+          },
+          {
+            "name": "Worldsea Dragon Zealantis",
+            "count": 1
+          },
+          {
+            "name": "Marincess Coral Anemone",
+            "count": 1
+          },
+          {
+            "name": "Marincess Wonder Heart",
+            "count": 1
+          },
+          {
+            "name": "Marincess Coral Triangle",
+            "count": 1
+          },
+          {
+            "name": "Marincess Blue Slug",
+            "count": 1
+          },
+          {
+            "name": "Marincess Crystal Heart",
+            "count": 1
+          },
+          {
+            "name": "Marincess Sea Angel",
+            "count": 1
+          }
+        ],
+        "mainSize": 30,
+        "extraSize": 9,
+        "distance": 16
       }
     ]
   },
@@ -5907,7 +6607,7 @@
         "video": true,
         "author": "Sorem",
         "event": "Video list",
-        "created": "2026-10-14",
+        "created": "2026-12-18",
         "url": "https://www.youtube.com/watch?v=NaqoaI6xJ9Q",
         "tier": null,
         "main": [

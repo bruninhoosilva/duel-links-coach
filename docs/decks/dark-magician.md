@@ -2,7 +2,7 @@
 
 > Generated from the guide file by `npm run docs:decks`. Do not edit by hand: change `guides/dark-magician.json` and regenerate. Caveats that are not in the data live in [known-issues.md](known-issues.md).
 
-- Status: **verified**, last updated 2026-10-14
+- Status: **verified**, last updated 2026-12-18
 - Format: speed
 - Guide file: `guides/dark-magician.json`
 - Skill: **The Eye of the United Dragon**

@@ -2,14 +2,14 @@
 
 > Generated from the guide file by `npm run docs:decks`. Do not edit by hand: change `guides/memento.json` and regenerate. Caveats that are not in the data live in [known-issues.md](known-issues.md).
 
-- Status: **verified**, last updated 2026-10-14
+- Status: **verified**, last updated 2026-12-18
 - Format: speed
 - Guide file: `guides/memento.json`
 - Skill: **Precious Cards of the Dark**
 - Featured card on the Decks page: Mementoal Tecuhtlica - Combined Creation
 - Cards in the guide: 26 (3 starter, 8 extender, 5 payoff, 8 removal, 2 hand-trap)
-- Synergy groups: 9
-- Swaps (Alternatives tab): 10 on 5 cards
+- Synergy groups: 8
+- Swaps (Alternatives tab): 9 on 4 cards
 
 ## Sources
 
@@ -31,6 +31,6 @@ From [Curso completo de Memento (Portuguese deck course and replays)](https://ww
 
 | Title | Build | Steps | Medium-confidence steps |
 |---|---|---|---|
-| Turn 1 with Tatsunootoshigo in your hand: build Combined Creation and a protected field |  | 23 | 0 of 23 |
+| Turn 1 with Tatsunootoshigo in your hand: build Combined Creation and a protected field |  | 22 | 1 of 22 |
 | Turn 1 with Angwitch (and no Tatsunootoshigo): fetch it, and keep going when D.D. Crow banishes Ghattic |  | 20 | 0 of 20 |
 

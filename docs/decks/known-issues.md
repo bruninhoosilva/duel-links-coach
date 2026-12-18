@@ -108,3 +108,10 @@ Confidence labels: **high** = shown clearly on screen or stated by the creator; 
 - The Duel Log alone did not name every card: the hands were then read from the hand shown at the bottom of the screen (turn 3 at 13:23-13:35, going second at 14:49-14:57) and Ceremonial Knight's cost card from the log picture (14:23, Over Rush Storm). No card in the lines is unknown now.
 - Destructor Soldier Plumber's substitute (Celtic Guardian) is not named by the creator; it is labelled as our own option because any 1200/1500 or 1400/1200 monster starts the skill.
 - Replays 3 to 10 (Strike Dragons, more Plasmatic, Baseball, 4D Flag Chaos, High-Tech, Dark Magician) were downloaded but not turned into lines.
+
+## Marincess (updated 2026-12-18)
+- One video (Playmaker Yu-Gi-Oh!, 2026-08-27) with no commentary. Plays were read from the replay frames; **the reasons given for each step are our reading of the card texts**, not the creator's words.
+- **Deck list (30 of 30):** the pale Super Rare was too small to read at 480p; the user identified it as Mulcharmy Purulia, and its level, attribute, rarity and art match the thumbnail.
+- Two play lines: going first (the Infernity replay, from 4:46) and going second (the Labrynth replay, from 7:45). The summons, end boards and ATK totals match the screen. Medium confidence: which card goes to the Graveyard or is taken back in a few steps, and which opposing card stopped Pascalus.
+- Marincess Springirl's damage looked like 100 on screen while the card text in our data says 200; the guide gives no number.
+- The other replays are not built as play lines, and replays 5 to 9 were only checked in part or not at all.

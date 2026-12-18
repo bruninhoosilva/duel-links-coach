@@ -2,7 +2,7 @@
 
 > Generated from the guide file by `npm run docs:decks`. Do not edit by hand: change `guides/magician-of-black-chaos.json` and regenerate. Caveats that are not in the data live in [known-issues.md](known-issues.md).
 
-- Status: **verified**, last updated 2026-12-04
+- Status: **verified**, last updated 2026-12-18
 - Format: rush
 - Guide file: `guides/magician-of-black-chaos.json`
 - Skill: **Black Chaos Rising**

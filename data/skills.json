@@ -164,6 +164,21 @@
     "source": "Skill Trader Exchange",
     "characters": []
   },
+  "Deep Blue of the Mother Ocean": {
+    "name": "Deep Blue of the Mother Ocean",
+    "text": "You can use each of this Skill's second and third effects once per Duel if your Deck (excluding the Extra Deck) contains 10 or more \"Marincess\" cards.\n1: You cannot Normal or Special Summon any monsters, except WATER monsters, and any effect damage your cards would inflict to your opponent becomes 0, except effect damage of \"Marincess\" cards.\n2: Reveal 1 Level 4 \"Marincess\" monster or \"Marincess\" Spell Card from your hand, then add up to 2 \"Marincess\" monsters from your Deck to your hand. Then, send 1 card from your hand to the Graveyard or shuffle it into the Deck.\n3: If your opponent controls a monster, or you control a Link 4 monster, add 1 \"Marincess\" Spell/Trap Card from your Deck to your hand, then place 1 \"Marincess Wonder Heart\" from your Extra Deck in your Extra Monster Zone.",
+    "source": null,
+    "characters": [
+      {
+        "name": "Blue Angel",
+        "how": "Skill Exchange Trader"
+      },
+      {
+        "name": "Blue Maiden and Aqua",
+        "how": "Skill Exchange Trader"
+      }
+    ]
+  },
   "Mathmech Slicer": {
     "name": "Mathmech Slicer",
     "text": "You can only use this Skill's second effect once per turn.\n1: At the beginning of the Duel, add 2 \"Primathmech Alembertian\" and 3 \"Mathmech Circular\" from outside your Deck to your Deck or Extra Deck. During this Duel, you cannot Normal or Special Summon (excluding Special Summons from the Extra Deck) any monsters, except \"Mathmech\" monsters, any effect damage your cards would inflict to your opponent becomes 0, and if your \"Mathmech\" Synchro Monster attacks a Defense Position monster, and the attacking monster's ATK is higher than the defense of the target, inflict battle damage equal to the difference between the attacking monster's ATK and the target's DEF.\n2: Reveal 1 \"Mathmech\" Tuner from your hand and send 1 card from your hand or field to the Graveyard, then add 2 \"Mathmech\" monsters from your Deck to your hand. If it is turn 2 onward, you can also set 1 \"Mathmech\" Spell/Trap Card from your hand or Deck. (This card can be activated the same turn.)",

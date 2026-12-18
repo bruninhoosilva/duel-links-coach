@@ -5485,6 +5485,587 @@
       }
     ]
   },
+  "Ghost Belle & Haunted Mansion": {
+    "name": "Ghost Belle & Haunted Mansion",
+    "pt": "Fantasma Belle & Mansão Assombrada",
+    "image": "img/cards/ghost-belle-haunted-mansion.jpg",
+    "type": "Monster",
+    "race": "Zombie",
+    "attribute": "EARTH",
+    "level": 3,
+    "atk": 0,
+    "def": 1800,
+    "monsterType": [
+      "Effect",
+      "Tuner"
+    ],
+    "text": "When a card or effect is activated that includes any of these effects (Quick Effect): You can discard this card; negate that activation.\r\n● Add a card(s) from the GY to the hand, Deck, and/or Extra Deck.\r\n● Special Summon a Monster Card(s) from the GY.\r\n● Banish a card(s) from the GY.\r\nYou can only use this effect of \"Ghost Belle & Haunted Mansion\" once per turn.",
+    "obtain": [
+      {
+        "kind": "set",
+        "name": "Selection Box Vol.09",
+        "boxType": "Selection Box",
+        "amount": 1,
+        "url": "https://www.duellinksmeta.com/articles/sets/selection-box-vol-09/"
+      }
+    ]
+  },
+  "Marincess Aqua Argonaut": {
+    "name": "Marincess Aqua Argonaut",
+    "pt": "Marincesa Aqua Argonauta",
+    "image": "img/cards/marincess-aqua-argonaut.jpg",
+    "type": "Monster",
+    "race": "Cyberse",
+    "attribute": "WATER",
+    "level": null,
+    "atk": 2300,
+    "def": null,
+    "monsterType": [
+      "Link",
+      "Effect"
+    ],
+    "text": "2+ WATER monsters\nWhile this card is in the Extra Monster Zone, your opponent's monsters cannot attack any monsters, except this one. You can only use each of the following effects of \"Marincess Aqua Argonaut\" once per turn. You can target 1 WATER monster you control and 1 card your opponent controls; return them to the hand. During your opponent's turn, when a Spell/Trap Card or effect is activated on the field (Quick Effect): You can Special Summon 1 of your \"Marincess\" Monster Cards equipped to this card, and if you do, negate that activated effect.",
+    "obtain": [
+      {
+        "kind": "set",
+        "name": "Princess of Aqua",
+        "boxType": "Mini Box",
+        "amount": 1,
+        "url": "https://www.duellinksmeta.com/articles/sets/princess-of-aqua/"
+      }
+    ]
+  },
+  "Marincess Basilalima": {
+    "name": "Marincess Basilalima",
+    "pt": "Marincesa Basilalima",
+    "image": "img/cards/marincess-basilalima.jpg",
+    "type": "Monster",
+    "race": "Cyberse",
+    "attribute": "WATER",
+    "level": 4,
+    "atk": 600,
+    "def": 2100,
+    "monsterType": [
+      "Effect"
+    ],
+    "text": "If a monster(s) you control would be destroyed by card effect, you can banish this card from your GY instead. You can only use each of the following effects of \"Marincess Basilalima\" once per turn.\r\n● You can banish 1 \"Marincess\" Trap from your GY; add 1 \"Marincess\" Trap with a different name from your Deck to your hand.\r\n● If this card is banished: You can target 1 face-up monster you control; it gains 600 ATK.",
+    "obtain": [
+      {
+        "kind": "set",
+        "name": "Princess of Aqua",
+        "boxType": "Mini Box",
+        "amount": 10,
+        "url": "https://www.duellinksmeta.com/articles/sets/princess-of-aqua/"
+      }
+    ]
+  },
+  "Marincess Battle Ocean": {
+    "name": "Marincess Battle Ocean",
+    "pt": "Oceano de Batalha Marincesa",
+    "image": "img/cards/marincess-battle-ocean.jpg",
+    "type": "Spell",
+    "race": "Field",
+    "attribute": null,
+    "level": null,
+    "atk": null,
+    "def": null,
+    "monsterType": [],
+    "text": "All \"Marincess\" monsters you control gain 200 ATK, also each one gains 600 ATK for each \"Marincess\" card equipped to it. Monsters you control in the Extra Monster Zone that were Link Summoned using \"Marincess Crystal Heart\" as material are unaffected by your opponent's card effects. When you Link Summon a \"Marincess\" monster to the Extra Monster Zone (except during the Damage Step): You can equip up to 3 \"Marincess\" Link Monsters with different names from your GY to that Link Summoned monster.",
+    "obtain": [
+      {
+        "kind": "set",
+        "name": "Princess of Aqua",
+        "boxType": "Mini Box",
+        "amount": 10,
+        "url": "https://www.duellinksmeta.com/articles/sets/princess-of-aqua/"
+      }
+    ]
+  },
+  "Marincess Blue Slug": {
+    "name": "Marincess Blue Slug",
+    "pt": "Marincesa Lesma Azul",
+    "image": "img/cards/marincess-blue-slug.jpg",
+    "type": "Monster",
+    "race": "Cyberse",
+    "attribute": "WATER",
+    "level": null,
+    "atk": 1500,
+    "def": null,
+    "monsterType": [
+      "Link",
+      "Effect"
+    ],
+    "text": "1 Level 4 or lower \"Marincess\" monster\r\nIf this card is Link Summoned: You can target 1 \"Marincess\" monster in your GY, except \"Marincess Blue Slug\"; add it to your hand, also you cannot Special Summon monsters for the rest of this turn, except WATER monsters. You can only Link Summon \"Marincess Blue Slug\" once per turn.",
+    "obtain": [
+      {
+        "kind": "set",
+        "name": "Princess of Aqua",
+        "boxType": "Mini Box",
+        "amount": 6,
+        "url": "https://www.duellinksmeta.com/articles/sets/princess-of-aqua/"
+      }
+    ]
+  },
+  "Marincess Blue Tang": {
+    "name": "Marincess Blue Tang",
+    "pt": "Marincesa Tang Azul",
+    "image": "img/cards/marincess-blue-tang.jpg",
+    "type": "Monster",
+    "race": "Cyberse",
+    "attribute": "WATER",
+    "level": 4,
+    "atk": 1500,
+    "def": 1200,
+    "monsterType": [
+      "Effect"
+    ],
+    "text": "If this card is Normal or Special Summoned: You can send 1 \"Marincess\" monster from your Deck to the GY, except \"Marincess Blue Tang\". If this card is sent to the GY as material for the Link Summon of a WATER monster: You can excavate the top 3 cards of your Deck, and if you do, you can add 1 excavated \"Marincess\" card to your hand, also shuffle the rest into your Deck. You can only use each effect of \"Marincess Blue Tang\" once per turn.",
+    "obtain": [
+      {
+        "kind": "set",
+        "name": "Princess of Aqua",
+        "boxType": "Mini Box",
+        "amount": 1,
+        "url": "https://www.duellinksmeta.com/articles/sets/princess-of-aqua/"
+      }
+    ]
+  },
+  "Marincess Cascade": {
+    "name": "Marincess Cascade",
+    "pt": "Cascata Marincesa",
+    "image": "img/cards/marincess-cascade.jpg",
+    "type": "Trap",
+    "race": "Normal",
+    "attribute": null,
+    "level": null,
+    "atk": null,
+    "def": null,
+    "monsterType": [],
+    "text": "Banish any number of \"Marincess\" Link Monsters you control (until your next Standby Phase), then target 1 face-up monster on the field; it gains ATK equal to the total Link Rating of the monsters banished to activate this card x 300, until the end of this turn. If you control a Link-3 or higher \"Marincess\" monster, you can activate this card from your hand.",
+    "obtain": [
+      {
+        "kind": "set",
+        "name": "Princess of Aqua",
+        "boxType": "Mini Box",
+        "amount": 10,
+        "url": "https://www.duellinksmeta.com/articles/sets/princess-of-aqua/"
+      }
+    ]
+  },
+  "Marincess Coral Triangle": {
+    "name": "Marincess Coral Triangle",
+    "pt": "Marincesa Triângulo de Coral",
+    "image": "img/cards/marincess-coral-triangle.jpg",
+    "type": "Monster",
+    "race": "Cyberse",
+    "attribute": "WATER",
+    "level": null,
+    "atk": 1500,
+    "def": null,
+    "monsterType": [
+      "Link",
+      "Effect"
+    ],
+    "text": "2+ \"Marincess\" monsters\nYou can send 1 WATER monster from your hand to your GY; add 1 \"Marincess\" Trap from your Deck to your hand. If only your opponent controls a monster: You can banish this card from your GY; Special Summon WATER Link Monsters from your GY whose combined Link Ratings equal exactly 3. You can only use each effect of \"Marincess Coral Triangle\" once per turn. You cannot Special Summon monsters the turn you activate either of this card's effects, except WATER monsters.",
+    "obtain": [
+      {
+        "kind": "set",
+        "name": "Princess of Aqua",
+        "boxType": "Mini Box",
+        "amount": 6,
+        "url": "https://www.duellinksmeta.com/articles/sets/princess-of-aqua/"
+      }
+    ]
+  },
+  "Marincess Crown Tail": {
+    "name": "Marincess Crown Tail",
+    "pt": "Marincesa Cauda de Coroa",
+    "image": "img/cards/marincess-crown-tail.jpg",
+    "type": "Monster",
+    "race": "Cyberse",
+    "attribute": "WATER",
+    "level": 5,
+    "atk": 600,
+    "def": 2300,
+    "monsterType": [
+      "Effect"
+    ],
+    "text": "During damage calculation, if a monster battles another monster (Quick Effect): You can send 1 other \"Marincess\" monster from your hand to the GY; Special Summon this card from your hand, and if you do, the damage you take from that battle is halved. At the start of the Damage Step, if an opponent's monster attacks: You can banish this card from your GY; this turn, you take no battle damage that is less than or equal to the total Link Rating of the \"Marincess\" Link Monsters in your GY x 1000. You can only use each effect of \"Marincess Crown Tail\" once per turn.",
+    "obtain": [
+      {
+        "kind": "other",
+        "name": "Ranked Duels Ticket",
+        "url": null
+      }
+    ]
+  },
+  "Marincess Crystal Heart": {
+    "name": "Marincess Crystal Heart",
+    "pt": "Marincesa Coração de Cristal",
+    "image": "img/cards/marincess-crystal-heart.jpg",
+    "type": "Monster",
+    "race": "Cyberse",
+    "attribute": "WATER",
+    "level": null,
+    "atk": 0,
+    "def": null,
+    "monsterType": [
+      "Link",
+      "Effect"
+    ],
+    "text": "2 WATER monsters\nUnaffected by your opponent's monster effects while this card is in the Extra Monster Zone. During the Damage Step, if this card battles an opponent's monster, that opponent's monster is unaffected by card effects, except its own. When this card, or your \"Marincess\" Link Monster this card points to, is targeted for an attack: You can send 1 \"Marincess\" monster from your hand to the GY; for that battle, your monster cannot be destroyed by battle, also you take no battle damage.",
+    "obtain": [
+      {
+        "kind": "set",
+        "name": "Princess of Aqua",
+        "boxType": "Mini Box",
+        "amount": 10,
+        "url": "https://www.duellinksmeta.com/articles/sets/princess-of-aqua/"
+      }
+    ]
+  },
+  "Marincess Dive": {
+    "name": "Marincess Dive",
+    "pt": "Mergulho Marincesa",
+    "image": "img/cards/marincess-dive.jpg",
+    "type": "Spell",
+    "race": "Normal",
+    "attribute": null,
+    "level": null,
+    "atk": null,
+    "def": null,
+    "monsterType": [],
+    "text": "Activate 1 of the following effects. For the rest of this turn after this card resolves, you cannot Special Summon monsters, except WATER monsters.\n● Target 1 non-Link \"Marincess\" monster in your GY; Special Summon it.\n● If \"Marincess Battle Ocean\" is in your Field Zone: Special Summon 1 \"Marincess\" monster from your Deck.\nYou can only activate 1 \"Marincess Dive\" per turn.",
+    "obtain": [
+      {
+        "kind": "set",
+        "name": "Princess of Aqua",
+        "boxType": "Mini Box",
+        "amount": 1,
+        "url": "https://www.duellinksmeta.com/articles/sets/princess-of-aqua/"
+      }
+    ]
+  },
+  "Marincess Mandarin": {
+    "name": "Marincess Mandarin",
+    "pt": "Marincesa Mandarim",
+    "image": "img/cards/marincess-mandarin.jpg",
+    "type": "Monster",
+    "race": "Cyberse",
+    "attribute": "WATER",
+    "level": 1,
+    "atk": 100,
+    "def": 100,
+    "monsterType": [
+      "Effect"
+    ],
+    "text": "If you control 2 or more \"Marincess\" monsters, while this card is in your hand or GY: You can target 1 WATER Link Monster you control; Special Summon this card to your zone that monster points to, but banish it when it leaves the field. You can only use this effect of \"Marincess Mandarin\" once per turn.",
+    "obtain": [
+      {
+        "kind": "other",
+        "name": "Card Trader",
+        "url": null
+      }
+    ]
+  },
+  "Marincess Pascalus": {
+    "name": "Marincess Pascalus",
+    "pt": "Marincesa Pascalus",
+    "image": "img/cards/marincess-pascalus.jpg",
+    "type": "Monster",
+    "race": "Cyberse",
+    "attribute": "WATER",
+    "level": 4,
+    "atk": 1200,
+    "def": 2000,
+    "monsterType": [
+      "Effect"
+    ],
+    "text": "If this card is Normal or Special Summoned: You can Special Summon 1 \"Marincess\" monster from your hand in Defense Position, except \"Marincess Pascalus\". During your Main Phase, except the turn this card was sent to the GY: You can banish this card from your GY, then target 1 \"Marincess\" Spell/Trap in your GY; add it to your hand. You can only use each effect of \"Marincess Pascalus\" once per turn.",
+    "obtain": [
+      {
+        "kind": "set",
+        "name": "Princess of Aqua",
+        "boxType": "Mini Box",
+        "amount": 10,
+        "url": "https://www.duellinksmeta.com/articles/sets/princess-of-aqua/"
+      }
+    ]
+  },
+  "Marincess Sea Angel": {
+    "name": "Marincess Sea Angel",
+    "pt": "Marincesa Anjo Marinho",
+    "image": "img/cards/marincess-sea-angel.jpg",
+    "type": "Monster",
+    "race": "Cyberse",
+    "attribute": "WATER",
+    "level": null,
+    "atk": 1000,
+    "def": null,
+    "monsterType": [
+      "Link",
+      "Effect"
+    ],
+    "text": "1 Level 4 or lower \"Marincess\" monster\r\nIf this card is Link Summoned: You can add 1 \"Marincess\" Spell from your Deck to your hand. You can only Link Summon \"Marincess Sea Angel\" once per turn.",
+    "obtain": [
+      {
+        "kind": "set",
+        "name": "Princess of Aqua",
+        "boxType": "Mini Box",
+        "amount": 10,
+        "url": "https://www.duellinksmeta.com/articles/sets/princess-of-aqua/"
+      }
+    ]
+  },
+  "Marincess Sea Horse": {
+    "name": "Marincess Sea Horse",
+    "pt": "Marincesa Cavalo Marinho",
+    "image": "img/cards/marincess-sea-horse.jpg",
+    "type": "Monster",
+    "race": "Cyberse",
+    "attribute": "WATER",
+    "level": 3,
+    "atk": 1400,
+    "def": 1000,
+    "monsterType": [
+      "Effect"
+    ],
+    "text": "You can Special Summon this card (from your hand) to your zone a \"Marincess\" Link Monster points to. You can only Special Summon \"Marincess Sea Horse\" once per turn this way. During your Main Phase, except the turn this card was sent to the GY: You can banish this card from your GY; Special Summon 1 WATER monster from your hand to your zone a \"Marincess\" Link Monster points to. You can only use this effect of \"Marincess Sea Horse\" once per turn.",
+    "obtain": [
+      {
+        "kind": "set",
+        "name": "Stage of Trickstar",
+        "boxType": "Mini Box",
+        "amount": 9,
+        "url": "https://www.duellinksmeta.com/articles/sets/stage-of-trickstar/"
+      },
+      {
+        "kind": "set",
+        "name": "Princess of Aqua",
+        "boxType": "Mini Box",
+        "amount": 9,
+        "url": "https://www.duellinksmeta.com/articles/sets/princess-of-aqua/"
+      }
+    ]
+  },
+  "Marincess Sleepy Maiden": {
+    "name": "Marincess Sleepy Maiden",
+    "pt": "Marincesa Donzela Sonolenta",
+    "image": "img/cards/marincess-sleepy-maiden.jpg",
+    "type": "Monster",
+    "race": "Cyberse",
+    "attribute": "WATER",
+    "level": 5,
+    "atk": 500,
+    "def": 2500,
+    "monsterType": [
+      "Effect"
+    ],
+    "text": "You can target 1 \"Marincess\" card you control; Special Summon this card from your hand, and if you do, it gains this effect.\n● While this card is in the Monster Zone, the targeted card cannot be destroyed by your opponent's card effects.\nYou can banish this card from your GY, then target 1 \"Marincess\" Link Monster you control; equip it with 1 \"Marincess\" Link Monster from your GY. You can only use each effect of \"Marincess Sleepy Maiden\" once per turn.",
+    "obtain": [
+      {
+        "kind": "other",
+        "name": "Infiltrate! Treasure Hunter Girls",
+        "url": null
+      }
+    ]
+  },
+  "Marincess Springirl": {
+    "name": "Marincess Springirl",
+    "pt": "Marincesa Primagarota",
+    "image": "img/cards/marincess-springirl.jpg",
+    "type": "Monster",
+    "race": "Cyberse",
+    "attribute": "WATER",
+    "level": 4,
+    "atk": 1200,
+    "def": 1000,
+    "monsterType": [
+      "Effect"
+    ],
+    "text": "You can banish 1 \"Marincess\" monster from your GY; Special Summon this card from your hand. If this card is sent to the GY as material for the Link Summon of a WATER monster: You can send cards from the top of your Deck to the GY, equal to the number of \"Marincess\" monsters you control, then, if a \"Marincess\" card(s) was sent to the GY by this effect, inflict 200 damage to your opponent for each \"Marincess\" card sent. You can only use each effect of \"Marincess Springirl\" once per turn.",
+    "obtain": [
+      {
+        "kind": "set",
+        "name": "Princess of Aqua",
+        "boxType": "Mini Box",
+        "amount": 1,
+        "url": "https://www.duellinksmeta.com/articles/sets/princess-of-aqua/"
+      }
+    ]
+  },
+  "Marincess Wave": {
+    "name": "Marincess Wave",
+    "pt": "Onda Marincesa",
+    "image": "img/cards/marincess-wave.jpg",
+    "type": "Trap",
+    "race": "Normal",
+    "attribute": null,
+    "level": null,
+    "atk": null,
+    "def": null,
+    "monsterType": [],
+    "text": "If you control a \"Marincess\" Link Monster: Target 1 face-up monster your opponent controls; negate that face-up monster's effects until the end of this turn, then, if you control a Link-2 or higher \"Marincess\" monster, all face-up monsters you currently control are unaffected by your opponent's card effects until the end of this turn. If you control a Link-3 or higher \"Marincess\" monster, you can activate this card from your hand.",
+    "obtain": [
+      {
+        "kind": "set",
+        "name": "Princess of Aqua",
+        "boxType": "Mini Box",
+        "amount": 6,
+        "url": "https://www.duellinksmeta.com/articles/sets/princess-of-aqua/"
+      }
+    ]
+  },
+  "Marincess Wonder Heart": {
+    "name": "Marincess Wonder Heart",
+    "pt": "Marincesa Coração Maravilhoso",
+    "image": "img/cards/marincess-wonder-heart.jpg",
+    "type": "Monster",
+    "race": "Cyberse",
+    "attribute": "WATER",
+    "level": null,
+    "atk": 2400,
+    "def": null,
+    "monsterType": [
+      "Link",
+      "Effect"
+    ],
+    "text": "2+ WATER monsters\r\nOnce per battle, during damage calculation, if this card battles a monster (Quick Effect): You can Special Summon 1 of your \"Marincess\" Monster Cards equipped to this card, also this card cannot be destroyed by that battle, and you take no battle damage from that battle. Equip that Special Summoned monster to this card during the End Phase. If this card in its owner's possession is destroyed by an opponent's card: You can Special Summon 1 Link-3 or lower \"Marincess\" monster from your GY.",
+    "obtain": [
+      {
+        "kind": "set",
+        "name": "Princess of Aqua",
+        "boxType": "Mini Box",
+        "amount": 6,
+        "url": "https://www.duellinksmeta.com/articles/sets/princess-of-aqua/"
+      }
+    ]
+  },
+  "Salvage": {
+    "name": "Salvage",
+    "pt": "Salvamento",
+    "image": "img/cards/salvage.jpg",
+    "type": "Spell",
+    "race": "Normal",
+    "attribute": null,
+    "level": null,
+    "atk": null,
+    "def": null,
+    "monsterType": [],
+    "text": "Target 2 WATER monsters with 1500 or less ATK in your Graveyard; add those targets to your hand.",
+    "obtain": [
+      {
+        "kind": "set",
+        "name": "Abyss Encounters",
+        "boxType": "Main Box",
+        "amount": 1,
+        "url": "https://www.duellinksmeta.com/articles/sets/abyss-encounters/"
+      },
+      {
+        "kind": "set",
+        "name": "Selection Box Vol.02",
+        "boxType": "Selection Box",
+        "amount": 1,
+        "url": "https://www.duellinksmeta.com/articles/sets/selection-box-vol-02/"
+      },
+      {
+        "kind": "other",
+        "name": "Character Deck Respect Orb Exchange",
+        "url": null
+      }
+    ]
+  },
+  "Shooting Star Bow - Ceal": {
+    "name": "Shooting Star Bow - Ceal",
+    "pt": "Arco Lança Estrelas - Ceal",
+    "image": "img/cards/shooting-star-bow-ceal.jpg",
+    "type": "Spell",
+    "race": "Equip",
+    "attribute": null,
+    "level": null,
+    "atk": null,
+    "def": null,
+    "monsterType": [],
+    "text": "The equipped monster loses 1000 ATK, but it can attack your opponent directly.",
+    "obtain": [
+      {
+        "kind": "set",
+        "name": "Neo-Impact",
+        "boxType": "Main Box",
+        "amount": 2,
+        "url": "https://www.duellinksmeta.com/articles/sets/neo-impact/"
+      }
+    ]
+  },
+  "Silent Sea Nettle": {
+    "name": "Silent Sea Nettle",
+    "pt": "Urtiga Marinha Silenciosa",
+    "image": "img/cards/silent-sea-nettle.jpg",
+    "type": "Monster",
+    "race": "Aqua",
+    "attribute": "WATER",
+    "level": 4,
+    "atk": 800,
+    "def": 1300,
+    "monsterType": [
+      "Effect"
+    ],
+    "text": "If you control a WATER monster: You can Special Summon this card from your hand. You cannot Special Summon monsters, except WATER monsters, the turn you activate this effect. You can banish this card from your GY, then target up to 3 WATER monsters in your GY; shuffle them into the Deck. You can only use each effect of \"Silent Sea Nettle\" once per turn.",
+    "obtain": [
+      {
+        "kind": "other",
+        "name": "Card Trader",
+        "url": null
+      }
+    ]
+  },
+  "Spiritualism": {
+    "name": "Spiritualism",
+    "pt": "Espiritualismo",
+    "image": "img/cards/spiritualism.jpg",
+    "type": "Spell",
+    "race": "Normal",
+    "attribute": null,
+    "level": null,
+    "atk": null,
+    "def": null,
+    "monsterType": [],
+    "text": "Return 1 Spell/Trap Card your opponent controls to the hand. This card's activation and effect cannot be negated.",
+    "obtain": [
+      {
+        "kind": "other",
+        "name": "Card Trader",
+        "url": null
+      },
+      {
+        "kind": "other",
+        "name": "Acquirable with Tickets",
+        "url": null
+      }
+    ]
+  },
+  "Triple Tactics Thrust": {
+    "name": "Triple Tactics Thrust",
+    "pt": null,
+    "image": "img/cards/triple-tactics-thrust.jpg",
+    "type": "Spell",
+    "race": "Normal",
+    "attribute": null,
+    "level": null,
+    "atk": null,
+    "def": null,
+    "monsterType": [],
+    "text": "If your opponent has activated a monster effect during this turn: Set 1 Normal Spell/Trap from your Deck, except \"Triple Tactics Thrust\", or if your opponent controls a monster, you can add it to your hand instead. That Set card cannot be activated this turn. You can only activate 1 \"Triple Tactics Thrust\" per turn.",
+    "obtain": [
+      {
+        "kind": "set",
+        "name": "Shadow Eyes",
+        "boxType": "Main Box",
+        "amount": 1,
+        "url": "https://www.duellinksmeta.com/articles/sets/shadow-eyes/"
+      }
+    ]
+  },
   "Centur-Ion Phalanx": {
     "name": "Centur-Ion Phalanx",
     "pt": null,
@@ -5678,31 +6259,6 @@
         "boxType": "Selection Box Super Mini",
         "amount": 1,
         "url": "https://www.duellinksmeta.com/articles/sets/selection-box-super-mini-vol-02/"
-      }
-    ]
-  },
-  "Ghost Belle & Haunted Mansion": {
-    "name": "Ghost Belle & Haunted Mansion",
-    "pt": "Fantasma Belle & Mansão Assombrada",
-    "image": "img/cards/ghost-belle-haunted-mansion.jpg",
-    "type": "Monster",
-    "race": "Zombie",
-    "attribute": "EARTH",
-    "level": 3,
-    "atk": 0,
-    "def": 1800,
-    "monsterType": [
-      "Effect",
-      "Tuner"
-    ],
-    "text": "When a card or effect is activated that includes any of these effects (Quick Effect): You can discard this card; negate that activation.\r\n● Add a card(s) from the GY to the hand, Deck, and/or Extra Deck.\r\n● Special Summon a Monster Card(s) from the GY.\r\n● Banish a card(s) from the GY.\r\nYou can only use this effect of \"Ghost Belle & Haunted Mansion\" once per turn.",
-    "obtain": [
-      {
-        "kind": "set",
-        "name": "Selection Box Vol.09",
-        "boxType": "Selection Box",
-        "amount": 1,
-        "url": "https://www.duellinksmeta.com/articles/sets/selection-box-vol-09/"
       }
     ]
   },
@@ -6233,38 +6789,6 @@
         "boxType": "Main Box",
         "amount": 2,
         "url": "https://www.duellinksmeta.com/articles/sets/savage-shot/"
-      }
-    ]
-  },
-  "Abyss Dweller": {
-    "name": "Abyss Dweller",
-    "pt": "Habitante do Abismo",
-    "image": "img/cards/abyss-dweller.jpg",
-    "type": "Monster",
-    "race": "Sea Serpent",
-    "attribute": "WATER",
-    "level": 4,
-    "atk": 1700,
-    "def": 1400,
-    "monsterType": [
-      "Xyz",
-      "Effect"
-    ],
-    "text": "2 Level 4 monsters\nWhile this card has a material attached that was originally WATER, all WATER monsters you control gain 500 ATK. Once per turn (Quick Effect): You can detach 1 material from this card; your opponent cannot activate any card effects in their GY this turn.",
-    "obtain": [
-      {
-        "kind": "set",
-        "name": "Photon of Galaxy",
-        "boxType": "Mini Box",
-        "amount": 1,
-        "url": "https://www.duellinksmeta.com/articles/sets/photon-of-galaxy/"
-      },
-      {
-        "kind": "set",
-        "name": "Selection Box Mini Vol.03",
-        "boxType": "Selection Box Mini",
-        "amount": 1,
-        "url": "https://www.duellinksmeta.com/articles/sets/selection-box-mini-vol-03/"
       }
     ]
   },
@@ -8834,31 +9358,6 @@
       }
     ]
   },
-  "Spiritualism": {
-    "name": "Spiritualism",
-    "pt": "Espiritualismo",
-    "image": "img/cards/spiritualism.jpg",
-    "type": "Spell",
-    "race": "Normal",
-    "attribute": null,
-    "level": null,
-    "atk": null,
-    "def": null,
-    "monsterType": [],
-    "text": "Return 1 Spell/Trap Card your opponent controls to the hand. This card's activation and effect cannot be negated.",
-    "obtain": [
-      {
-        "kind": "other",
-        "name": "Card Trader",
-        "url": null
-      },
-      {
-        "kind": "other",
-        "name": "Acquirable with Tickets",
-        "url": null
-      }
-    ]
-  },
   "Starving Venom Fusion Dragon": {
     "name": "Starving Venom Fusion Dragon",
     "pt": "Dragão Fusão de Peçonha Insaciável",
@@ -9277,6 +9776,38 @@
       }
     ]
   },
+  "Abyss Dweller": {
+    "name": "Abyss Dweller",
+    "pt": "Habitante do Abismo",
+    "image": "img/cards/abyss-dweller.jpg",
+    "type": "Monster",
+    "race": "Sea Serpent",
+    "attribute": "WATER",
+    "level": 4,
+    "atk": 1700,
+    "def": 1400,
+    "monsterType": [
+      "Xyz",
+      "Effect"
+    ],
+    "text": "2 Level 4 monsters\nWhile this card has a material attached that was originally WATER, all WATER monsters you control gain 500 ATK. Once per turn (Quick Effect): You can detach 1 material from this card; your opponent cannot activate any card effects in their GY this turn.",
+    "obtain": [
+      {
+        "kind": "set",
+        "name": "Photon of Galaxy",
+        "boxType": "Mini Box",
+        "amount": 1,
+        "url": "https://www.duellinksmeta.com/articles/sets/photon-of-galaxy/"
+      },
+      {
+        "kind": "set",
+        "name": "Selection Box Mini Vol.03",
+        "boxType": "Selection Box Mini",
+        "amount": 1,
+        "url": "https://www.duellinksmeta.com/articles/sets/selection-box-mini-vol-03/"
+      }
+    ]
+  },
   "Angello Vaalmonica": {
     "name": "Angello Vaalmonica",
     "pt": null,
@@ -9507,28 +10038,6 @@
         "boxType": "Mini Box",
         "amount": 1,
         "url": "https://www.duellinksmeta.com/articles/sets/president-of-machinex/"
-      }
-    ]
-  },
-  "Triple Tactics Thrust": {
-    "name": "Triple Tactics Thrust",
-    "pt": null,
-    "image": "img/cards/triple-tactics-thrust.jpg",
-    "type": "Spell",
-    "race": "Normal",
-    "attribute": null,
-    "level": null,
-    "atk": null,
-    "def": null,
-    "monsterType": [],
-    "text": "If your opponent has activated a monster effect during this turn: Set 1 Normal Spell/Trap from your Deck, except \"Triple Tactics Thrust\", or if your opponent controls a monster, you can add it to your hand instead. That Set card cannot be activated this turn. You can only activate 1 \"Triple Tactics Thrust\" per turn.",
-    "obtain": [
-      {
-        "kind": "set",
-        "name": "Shadow Eyes",
-        "boxType": "Main Box",
-        "amount": 1,
-        "url": "https://www.duellinksmeta.com/articles/sets/shadow-eyes/"
       }
     ]
   },

@@ -2565,7 +2565,7 @@
     "deck": "Dark Magician",
     "format": "speed",
     "status": "verified",
-    "updated": "2026-10-14",
+    "updated": "2026-12-18",
     "featuredCard": "Dark Magician",
     "skill": {
       "name": "The Eye of the United Dragon",
@@ -2593,7 +2593,7 @@
         "url": "https://www.youtube.com/watch?v=xNSpbDRTX5g"
       }
     ],
-    "gamePlan": "Everything starts from Timaeus the United Dragon: if you hold it (or Illusion of Chaos or Preparation of Rites to fetch it) the skill turns the hand into a full combo, which the creator calls a one-card combo. Play Magician's Rod, use Illusion Magic to bring Dark Magician cards to your hand, fuse the Dragon Knight, use the skill's second effect for The Dark Magicians, and keep the extra cards for later. You finish with a monster that negates, one that flips opposing monsters face-down, two Magician Navigations in the Graveyard that negate Spells and Traps, and The Gaze of Timaeus ready to bring Red-Eyes Dark Dragoon in on the opponent's turn. If you miss Dark Magical Curtain, play extra Magician's Rod and Preparation of Rites; with only one Curtain you are still fine, because the combo searches it.",
+    "gamePlan": "BANLIST WARNING: the video's list below is not legal as it is. Now: Photon Jumper and Number 90: Galaxy-Eyes Photon Lord are both on the Limit 1 list, so you can play only one of them (the full combo uses Number 90). From January 8, 2027: Soul Servant goes to the Limit 2 list, so play at most 2 copies, not 3. Both play lines still work with 2. Duel Links limits are shared: \"Limit 2\" means 2 cards in total from the whole Limit 2 list, not 2 of each. The creator has not suggested a replacement for the cards you take out. Everything starts from Timaeus the United Dragon: if you hold it (or Illusion of Chaos or Preparation of Rites to fetch it) the skill turns the hand into a full combo, which the creator calls a one-card combo. Play Magician's Rod, use Illusion Magic to bring Dark Magician cards to your hand, fuse the Dragon Knight, use the skill's second effect for The Dark Magicians, and keep the extra cards for later. You finish with a monster that negates, one that flips opposing monsters face-down, two Magician Navigations in the Graveyard that negate Spells and Traps, and The Gaze of Timaeus ready to bring Red-Eyes Dark Dragoon in on the opponent's turn. If you miss Dark Magical Curtain, play extra Magician's Rod and Preparation of Rites; with only one Curtain you are still fine, because the combo searches it.",
     "strengths": [
       "A one-card combo: with Timaeus (or a way to get it) in hand the skill builds the rest.",
       "Soul Servant, Dark Magical Circle and Illusion of Chaos let you put cards back in your deck, so the combo is hard to brick.",
@@ -2633,7 +2633,7 @@
         "name": "Soul Servant",
         "role": "extender",
         "copies": 3,
-        "note": "Puts a Dark Magician card on top of your deck, and later draws cards from the Graveyard."
+        "note": "Puts a Dark Magician card on top of your deck, and later draws cards from the Graveyard. From January 8, 2027 you can play at most 2 (Limit 2). The video plays 3; the play lines use no more than 2."
       },
       {
         "name": "Summoner Monk",
@@ -2721,7 +2721,7 @@
         "name": "Photon Jumper",
         "role": "hand-trap",
         "copies": 1,
-        "note": "When the opponent attacks it comes out of your hand and protects you; it also adds a Photon Spell/Trap."
+        "note": "When the opponent attacks it comes out of your hand and protects you; it also adds a Photon Spell/Trap. Limit 1 now, like Number 90: Galaxy-Eyes Photon Lord, so you can play only one of the two. The play lines never need Photon Jumper."
       },
       {
         "name": "Dark Magician the Dragon Knight",
@@ -2745,7 +2745,7 @@
         "name": "Number 90: Galaxy-Eyes Photon Lord",
         "role": "removal",
         "copies": 1,
-        "note": "Xyz monster (Level 8) that negates an opponent's monster effect."
+        "note": "Xyz monster (Level 8) that negates an opponent's monster effect. Limit 1 now, like Photon Jumper, so you can play only one of the two. The full combo uses this one."
       },
       {
         "name": "Evilswarm Nightmare",
@@ -3754,7 +3754,7 @@
     "metaDeck": "HEROs",
     "format": "speed",
     "status": "verified",
-    "updated": "2026-10-20",
+    "updated": "2026-12-18",
     "featuredCard": "Elemental HERO Thunder Giant - Voltic Thunder",
     "skill": {
       "name": "Miracle Neos Contact",
@@ -3772,7 +3772,7 @@
         "url": "https://www.youtube.com/watch?v=iFcRYuhRFCw"
       }
     ],
-    "gamePlan": "This is the Elemental HERO deck updated with the new Elemental HERO Thunder Giant - Voltic Thunder, a fusion made from any 2 HERO with different Attributes that destroys every other card on the field when the opponent has more cards than you. Reveal Spirit of Neos or Miracle Ejector for the skill, take Polymerization, search with E - Emergency Call and Stratos, and fuse Voltic Thunder to wipe the board (a turn two the deck did not have before). Super Polymerization (which the skill lets you use the turn it is Set) protects the play. The old plan is still there: Favorite Contact and Neos fusions (Aqua Neos, Marine Neos) destroy cards in the opponent's hand. The creator reached Legend 5 with 14 wins in a row.",
+    "gamePlan": "BANLIST WARNING: from January 8, 2027 the video's list below is not legal. Neo-Spacian Aqua Dolphin, Elemental HERO Aqua Neos, Elemental HERO Marine Neos and Neo-Spacian Marine Dolphin go to the Limit 2 list, so you can play only 2 of these cards in total (the list has 5). Duel Links limits are shared: \"Limit 2\" means 2 cards in total from the whole Limit 2 list, not 2 of each. To keep the Aqua Neos play line, those 2 are one Aqua Dolphin and one Aqua Neos, which drops Marine Neos and Marine Dolphin. The Voltic Thunder line uses none of the four. The creator has not suggested replacements. This is the Elemental HERO deck updated with the new Elemental HERO Thunder Giant - Voltic Thunder, a fusion made from any 2 HERO with different Attributes that destroys every other card on the field when the opponent has more cards than you. Reveal Spirit of Neos or Miracle Ejector for the skill, take Polymerization, search with E - Emergency Call and Stratos, and fuse Voltic Thunder to wipe the board (a turn two the deck did not have before). Super Polymerization (which the skill lets you use the turn it is Set) protects the play. The old plan is still there: Favorite Contact and Neos fusions (Aqua Neos, Marine Neos) destroy cards in the opponent's hand. The creator reached Legend 5 with 14 wins in a row.",
     "strengths": [
       "Thunder Giant - Voltic Thunder is easy to make (any 2 HERO with different Attributes) and clears the opponent's whole board, which fixes the deck's old weak turn two.",
       "The skill gives Polymerization and sets Super Polymerization, which cannot be responded to and can be used the turn it is Set.",
@@ -3820,7 +3820,7 @@
         "name": "Neo-Spacian Aqua Dolphin",
         "role": "extender",
         "copies": 2,
-        "note": "Neo-Spacian that can discard a card to look at the opponent's hand and destroy a monster (500 damage), and the material for Aqua Neos. The creator uses 2 so Miracle Ejector can send one to the Graveyard and Favorite Contact can still use it."
+        "note": "Neo-Spacian that can discard a card to look at the opponent's hand and destroy a monster (500 damage), and the material for Aqua Neos. The creator uses 2 so Miracle Ejector can send one to the Graveyard and Favorite Contact can still use it. From January 8, 2027 it shares a Limit 2 with Aqua Neos, Marine Neos and Marine Dolphin: with Aqua Neos in the deck you can play only 1 Dolphin, and if you draw it, Miracle Ejector has no copy left in the deck to send."
       },
       {
         "name": "Elemental HERO Liquid Soldier",
@@ -3922,19 +3922,19 @@
         "name": "Elemental HERO Aqua Neos",
         "role": "removal",
         "copies": 1,
-        "note": "Neos plus Aqua Dolphin, shuffling them back. Once per turn it discards a card to destroy a random card in the opponent's hand; it returns to the Extra Deck in the End Phase unless Favorite Contact shuffled Neos. One of the three hand-destruction fusions."
+        "note": "Neos plus Aqua Dolphin, shuffling them back. Once per turn it discards a card to destroy a random card in the opponent's hand; it returns to the Extra Deck in the End Phase unless Favorite Contact shuffled Neos. One of the three hand-destruction fusions. From January 8, 2027 it counts toward the shared Limit 2 (only 2 cards in total among the two Dolphins, Aqua Neos and Marine Neos)."
       },
       {
         "name": "Elemental HERO Marine Neos",
         "role": "removal",
         "copies": 1,
-        "note": "Neos plus Neo-Spacian Marine Dolphin. Once per turn it destroys a random card in the opponent's hand. One of the three hand-destruction fusions."
+        "note": "Neos plus Neo-Spacian Marine Dolphin. Once per turn it destroys a random card in the opponent's hand. One of the three hand-destruction fusions. From January 8, 2027 it counts toward the shared Limit 2 (only 2 cards in total among the two Dolphins, Aqua Neos and Marine Neos)."
       },
       {
         "name": "Neo-Spacian Marine Dolphin",
         "role": "removal",
         "copies": 1,
-        "note": "Neo-Spacian that can discard a card to look at the opponent's hand and destroy a monster (500 damage). It can only be Special Summoned with \"NEX\"; part of the hand-destruction plan."
+        "note": "Neo-Spacian that can discard a card to look at the opponent's hand and destroy a monster (500 damage). It can only be Special Summoned with \"NEX\"; part of the hand-destruction plan. From January 8, 2027 it counts toward the shared Limit 2 (only 2 cards in total among the two Dolphins, Aqua Neos and Marine Neos)."
       }
     ],
     "synergies": [
@@ -4371,7 +4371,7 @@
         ],
         "chainNotes": "The creator says the deck used to be built for a turn one that clears the opponent's hand (which he calls oppressive), with three hand-destruction fusions: Neo-Spacian Marine Dolphin (look at the hand and destroy a monster), Elemental HERO Marine Neos and Elemental HERO Aqua Neos (destroy a random card each turn). Now Thunder Giant - Voltic Thunder gives the deck a turn two as well.",
         "endBoard": "Miracle Ejector and Elemental HERO Aqua Neos on the field, Favorite Contact in the Graveyard, and Stratos and Polymerization in your hand; the opponent has one random card less in hand.",
-        "weakSpots": "The line spends your Neos copy and the Dolphin, and the monsters it makes are not a long-term board. A hand trap on Miracle Ejector or a negate on Favorite Contact stops it. Do not Special Summon Neos-based monsters from the Extra Deck without Neos on your side or in your Graveyard."
+        "weakSpots": "The line spends your Neos copy and the Dolphin, and the monsters it makes are not a long-term board. A hand trap on Miracle Ejector or a negate on Favorite Contact stops it. Do not Special Summon Neos-based monsters from the Extra Deck without Neos on your side or in your Graveyard. From January 8, 2027 you can play only one Aqua Dolphin next to Aqua Neos, so drawing the Dolphin stops Miracle Ejector from sending it (our reading of the card text)."
       }
     ],
     "videoList": {
@@ -8025,7 +8025,7 @@
     "deck": "Magician of Black Chaos",
     "format": "rush",
     "status": "verified",
-    "updated": "2026-12-04",
+    "updated": "2026-12-18",
     "featuredCard": "Magician of Black Chaos",
     "metaDeck": "Magician of Chaos: Rush!",
     "skill": {
@@ -8048,7 +8048,7 @@
         "url": "https://www.youtube.com/watch?v=G_bPwRZCXMw"
       }
     ],
-    "gamePlan": "In Rush Duel your Ritual monsters wait in the Extra Deck, and only the two Ritual Spells sit in the main deck. Fill the field (and, for Black Magic Ritual, your hand) with Level 4 monsters, play a Ritual Spell, and send monsters whose Levels add up to 8 (Magician of Black Chaos) or 7 (Ceremonial Sorcerer or Knight) to the Graveyard. Chaos Winged Dragon and Griffore set used Ritual Spells back from the Graveyard, so you can summon again and again. With Magician of Black Chaos on the field, each Ceremonial Sorcerer destroys one of the opponent's cards, and Ceremonial Knight makes all your monsters stronger. The deck often wins on its second turn by clearing the board and attacking with three big monsters.",
+    "gamePlan": "BANLIST WARNING: from January 8, 2027 the video's list below is not legal. Beaver Warrior on the March and Griffore the Beckoner of Light go to the Rush Limit 3 list, so together they can be 3 cards at most (for example 2 of one and 1 of the other), not 6. Duel Links limits are shared: \"Limit 3\" means 3 cards in total from the whole Limit 3 list. The play lines can still happen, but the deck will be much less consistent: 10 cards instead of 13 can start the skill. The creator has not suggested replacements. In Rush Duel your Ritual monsters wait in the Extra Deck, and only the two Ritual Spells sit in the main deck. Fill the field (and, for Black Magic Ritual, your hand) with Level 4 monsters, play a Ritual Spell, and send monsters whose Levels add up to 8 (Magician of Black Chaos) or 7 (Ceremonial Sorcerer or Knight) to the Graveyard. Chaos Winged Dragon and Griffore set used Ritual Spells back from the Graveyard, so you can summon again and again. With Magician of Black Chaos on the field, each Ceremonial Sorcerer destroys one of the opponent's cards, and Ceremonial Knight makes all your monsters stronger. The deck often wins on its second turn by clearing the board and attacking with three big monsters.",
     "strengths": [
       "Its skill searches 2 cards and 13 cards in the deck can start it.",
       "Chaos Winged Dragon, Beaver Warrior on the March and Griffore keep giving back Ritual Spells, so the deck rarely runs out of plays.",
@@ -8072,13 +8072,13 @@
         "name": "Beaver Warrior on the March",
         "role": "starter",
         "copies": 3,
-        "note": "Only when Normal Summoned: send the top 2 cards of your deck to the Graveyard, then you can Special Summon a 1200/1500 or 1400/1200 monster from your Graveyard in Defense Position. Bringing back Chaos Winged Dragon or Griffore gives you their effect too. Shown to start the skill (1200/1500)."
+        "note": "Only when Normal Summoned: send the top 2 cards of your deck to the Graveyard, then you can Special Summon a 1200/1500 or 1400/1200 monster from your Graveyard in Defense Position. Bringing back Chaos Winged Dragon or Griffore gives you their effect too. Shown to start the skill (1200/1500). From January 8, 2027 it shares a Limit 3 with Griffore (3 cards in total)."
       },
       {
         "name": "Griffore the Beckoner of Light",
         "role": "extender",
         "copies": 3,
-        "note": "Show a Ritual monster from your Extra Deck to set its Ritual Spell from your Graveyard to your Spell & Trap Zone. This is how you reuse Ceremonial Gate (Chaos Winged Dragon only brings back Black Magic Ritual). Shown to start the skill (1200/1500)."
+        "note": "Show a Ritual monster from your Extra Deck to set its Ritual Spell from your Graveyard to your Spell & Trap Zone. This is how you reuse Ceremonial Gate (Chaos Winged Dragon only brings back Black Magic Ritual). Shown to start the skill (1200/1500). From January 8, 2027 it shares a Limit 3 with Beaver Warrior (3 cards in total)."
       },
       {
         "name": "Balloon Butier",
@@ -8814,7 +8814,7 @@
         ],
         "chainNotes": "The opponent had no answer in hand, so the whole line went through. Rush cards are worded so you can follow along: each summon is a separate Normal Summon, and each Ritual Spell needs exactly enough Levels (you cannot send extra monsters).",
         "endBoard": "Two Magician of Black Chaos and Ceremonial Knight on the field, Shiny Shady set. The opponent lost.",
-        "weakSpots": "This line needs both Ceremonial Gates to survive the opponent's turn. If they are gone, Griffore can set a Ceremonial Gate back from the Graveyard, but only one that is already there."
+        "weakSpots": "This line needs both Ceremonial Gates to survive the opponent's turn. If they are gone, Griffore can set a Ceremonial Gate back from the Graveyard, but only one that is already there. The replay held 2 Beaver Warriors and sent a third from the deck; only one is needed for the plays. From January 8, 2027 Beaver and Griffore together are limited to 3."
       },
       {
         "id": "second-turn2",
@@ -9132,9 +9132,1341 @@
         ],
         "chainNotes": "The opponent's Trap Hole was used on Balloon Butier, so it was gone before Chaos Winged Dragon arrived. On their next turn the opponent turned Ceremonial Sorcerer face down and destroyed Magician of Black Chaos, so this line wins the race but does not end the duel on its own.",
         "endBoard": "Magician of Black Chaos and Ceremonial Sorcerer on the field, two Shiny Shady set, the opponent at 900 LP with an empty field.",
-        "weakSpots": "Shiny Shady from the opponent turns your monsters face down, and this deck cannot Tribute Summon to clear them: only Black Magic Ritual can use a face-down monster as material."
+        "weakSpots": "Shiny Shady from the opponent turns your monsters face down, and this deck cannot Tribute Summon to clear them: only Black Magic Ritual can use a face-down monster as material. The replay sent a second Griffore from the deck. With fewer copies from January 8, 2027 that is less likely; Beaver Warrior can bring back the Griffore already in your Graveyard instead (our reading of the card text)."
       }
     ]
+  },
+  "marincess": {
+    "deck": "Marincess",
+    "format": "speed",
+    "status": "verified",
+    "updated": "2026-12-18",
+    "featuredCard": "Marincess Great Bubble Reef",
+    "skill": {
+      "name": "Deep Blue of the Mother Ocean",
+      "enablerCards": [
+        "Marincess Battle Ocean",
+        "Marincess Pascalus",
+        "Marincess Blue Tang",
+        "Marincess Basilalima",
+        "Marincess Springirl"
+      ],
+      "trigger": "Effect 2 and effect 3 can each be used once per duel. Effect 3 needs the opponent to control a monster, or you to control a Link-4.",
+      "enabler": "Effect 2: reveal a Level 4 Marincess or a Marincess Spell, add 2 Marincess monsters, then send 1 card from your hand to the Graveyard or shuffle it back. Effect 3: add a Marincess Spell/Trap and place Marincess Wonder Heart in your Extra Monster Zone. Your Deck needs 10 or more Marincess cards.",
+      "adds": []
+    },
+    "sideSkills": [],
+    "sources": [
+      {
+        "title": "NEW (and CHEAP) MARINCESS Deck! NEW Blue Maiden Alt. Style! UNAFFECTED and +4000ATK! [Duel Links]",
+        "creator": "Playmaker Yu-Gi-Oh!",
+        "language": "English",
+        "url": "https://www.youtube.com/watch?v=UGvZLFVFSvg"
+      }
+    ],
+    "gamePlan": "Marincess is a WATER deck about Link Summoning (stacking small monsters into bigger Link monsters in the Extra Deck). Each small Link pays you back with a card, so you climb from one monster to another without running out. Three ideas explain every sequence. 1) Protection: put Crystal Heart under your last big Link while Battle Ocean is out, and that monster ignores the opponent's card effects. 2) Negation: end with Marincess Wave in your hand (usable there once you have a Link-3 or higher) and Aqua Argonaut holding an equipped card. 3) Attack: Battle Ocean gives +200, each equipped Marincess +600, and Great Bubble Reef gains 600 more for every monster banished that turn, which is why the deck banishes its own cards. Going first, build the protected board. Going second, use the skill's third effect and finish with Cascade. The video has no commentary: these reasons are our reading of the replays and the card text.",
+    "strengths": [
+      "A great deal of free material: searches, revivals and the skill keep the Link chain going from a small hand.",
+      "Negates that do not need to be set first: Wave works from your hand.",
+      "Very high ATK from simple sums, so one attack often ends the duel."
+    ],
+    "weaknesses": [
+      "Our reading: the first summons are the fragile part, before Wave is usable.",
+      "The deck locks you into WATER monsters, so it cannot borrow other monsters.",
+      "The big ATK boosts from banishing last only until the end of the turn."
+    ],
+    "cards": [
+      {
+        "name": "Marincess Pascalus",
+        "role": "starter",
+        "copies": 3,
+        "note": "Your best Normal Summon: brings a second Marincess from your hand. From the Graveyard it can get a Marincess Spell or Trap back."
+      },
+      {
+        "name": "Marincess Blue Tang",
+        "role": "starter",
+        "copies": 1,
+        "note": "Sends a Marincess to the Graveyard when summoned (Mandarin), and looks for a card when used as Link material."
+      },
+      {
+        "name": "Marincess Mandarin",
+        "role": "extender",
+        "copies": 3,
+        "note": "Summons itself from hand or Graveyard when you control 2 Marincess. A free extra material."
+      },
+      {
+        "name": "Marincess Sleepy Maiden",
+        "role": "extender",
+        "copies": 2,
+        "note": "Summons itself from your hand; from the Graveyard it equips a Link monster to another, which arms Argonaut."
+      },
+      {
+        "name": "Marincess Springirl",
+        "role": "extender",
+        "copies": 1,
+        "note": "Summons itself by banishing a Marincess; deals a little damage when used as material."
+      },
+      {
+        "name": "Marincess Sea Horse",
+        "role": "extender",
+        "copies": 1,
+        "note": "Summons itself to a zone your Marincess Link points to."
+      },
+      {
+        "name": "Marincess Basilalima",
+        "role": "extender",
+        "copies": 2,
+        "note": "WATER fodder for Reef and Triangle that still helps from the Graveyard."
+      },
+      {
+        "name": "Marincess Dive",
+        "role": "extender",
+        "copies": 1,
+        "note": "With Battle Ocean out, summons any Marincess from your Deck."
+      },
+      {
+        "name": "Marincess Battle Ocean",
+        "role": "starter",
+        "copies": 2,
+        "note": "The deck's engine for ATK and protection. Also the card you can reveal for the skill and keep."
+      },
+      {
+        "name": "Marincess Wave",
+        "role": "removal",
+        "copies": 3,
+        "note": "Negates a monster and protects your board. From your hand with a Link-3 or higher."
+      },
+      {
+        "name": "Marincess Cascade",
+        "role": "payoff",
+        "copies": 1,
+        "note": "The finisher: banish your Links to pump one monster. From your hand with a Link-3 or higher."
+      },
+      {
+        "name": "Artifact Lancea",
+        "role": "hand-trap",
+        "copies": 3,
+        "note": "On the opponent's turn, stops both players from banishing cards."
+      },
+      {
+        "name": "Droll & Lock Bird",
+        "role": "hand-trap",
+        "copies": 3,
+        "note": "Stops further searches after the opponent adds a card."
+      },
+      {
+        "name": "D.D. Crow",
+        "role": "hand-trap",
+        "copies": 3,
+        "note": "Banishes a card from their Graveyard."
+      },
+      {
+        "name": "Mulcharmy Purulia",
+        "role": "hand-trap",
+        "copies": 1,
+        "note": "Discard it while you control no cards: you draw each time the opponent summons from their hand that turn. Best when you are going second."
+      },
+      {
+        "name": "Marincess Blue Slug",
+        "role": "extender",
+        "copies": 1,
+        "note": "Link-1 that gets a Marincess back from the Graveyard."
+      },
+      {
+        "name": "Marincess Sea Angel",
+        "role": "extender",
+        "copies": 1,
+        "note": "Link-1 that searches a Marincess Spell (Dive or Battle Ocean)."
+      },
+      {
+        "name": "Marincess Crystal Heart",
+        "role": "payoff",
+        "copies": 1,
+        "note": "Link-2 that gives your final monster its protection through Battle Ocean."
+      },
+      {
+        "name": "Marincess Coral Anemone",
+        "role": "extender",
+        "copies": 2,
+        "note": "Link-2 that revives a small WATER monster, and gets a card back when it goes to the Graveyard."
+      },
+      {
+        "name": "Marincess Coral Triangle",
+        "role": "extender",
+        "copies": 1,
+        "note": "Link-3 that searches a Marincess Trap."
+      },
+      {
+        "name": "Marincess Great Bubble Reef",
+        "role": "payoff",
+        "copies": 1,
+        "note": "Link-4 boss: draws in each Standby Phase and grows with every banish."
+      },
+      {
+        "name": "Marincess Aqua Argonaut",
+        "role": "payoff",
+        "copies": 1,
+        "note": "Link-4 that negates a Spell or Trap on the opponent's turn using a card equipped to it."
+      },
+      {
+        "name": "Marincess Wonder Heart",
+        "role": "payoff",
+        "copies": 1,
+        "note": "Comes free from the skill; a Link-4 that switches on your hand traps early."
+      }
+    ],
+    "synergies": [
+      {
+        "card": "Marincess Battle Ocean",
+        "partners": [
+          {
+            "name": "Marincess Crystal Heart",
+            "reason": "A Link made with Crystal Heart as material, in the Extra Monster Zone, is unaffected by the opponent's card effects.",
+            "link": "protects"
+          },
+          {
+            "name": "Marincess Great Bubble Reef",
+            "reason": "Equips Link monsters from your Graveyard to it, +600 ATK each.",
+            "link": "equips"
+          }
+        ]
+      },
+      {
+        "card": "Marincess Great Bubble Reef",
+        "partners": [
+          {
+            "name": "Marincess Springirl",
+            "reason": "Springirl banishes a Marincess to appear: Reef gains 600 ATK and can bring the banished card back.",
+            "link": "banish to grow"
+          },
+          {
+            "name": "Marincess Cascade",
+            "reason": "Cascade banishes a Link: Reef gains ATK twice over.",
+            "link": "finisher"
+          }
+        ]
+      },
+      {
+        "card": "Marincess Aqua Argonaut",
+        "partners": [
+          {
+            "name": "Marincess Sleepy Maiden",
+            "reason": "Maiden equips a Link to Argonaut from the Graveyard, which gives it something to summon for its negate.",
+            "link": "arms the negate"
+          }
+        ]
+      },
+      {
+        "card": "Marincess Pascalus",
+        "partners": [
+          {
+            "name": "Marincess Blue Tang",
+            "reason": "Pascalus summons Blue Tang, and Blue Tang fills the Graveyard.",
+            "link": "summons"
+          }
+        ]
+      },
+      {
+        "card": "Marincess Blue Tang",
+        "partners": [
+          {
+            "name": "Marincess Mandarin",
+            "reason": "Blue Tang sends Mandarin, which then summons itself.",
+            "link": "sends to the Graveyard"
+          }
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "id": "turn-1-full-board",
+        "choice": "Going first",
+        "title": "Going first: build Great Bubble Reef and Aqua Argonaut, keeping the negates in your hand",
+        "hand": [
+          "Marincess Springirl",
+          "Marincess Basilalima",
+          "Marincess Battle Ocean",
+          "Artifact Lancea"
+        ],
+        "requires": {
+          "turn": "first",
+          "hand": [
+            "Marincess Battle Ocean",
+            "Marincess Springirl"
+          ]
+        },
+        "skillPlan": {
+          "uses": true,
+          "note": "Effect 2 of the skill: reveal a Level 4 Marincess or a Marincess Spell (here Battle Ocean, so you keep it), add 2 Marincess monsters, then get rid of 1 card (here Basilalima, which also works from the Graveyard)."
+        },
+        "start": {
+          "hand": [
+            "Marincess Springirl",
+            "Marincess Basilalima",
+            "Marincess Battle Ocean",
+            "Artifact Lancea"
+          ],
+          "note": "His opening hand against the Infernity player. Going first you do not draw."
+        },
+        "steps": [
+          {
+            "type": "skill",
+            "skill": "Deep Blue of the Mother Ocean",
+            "when": "First thing in your turn (effect 2)",
+            "needs": "Reveal Marincess Battle Ocean; then 1 card leaves your hand: Basilalima.",
+            "gives": "Add Marincess Blue Tang and Marincess Pascalus.",
+            "used": true,
+            "reason": "Why: these two are your whole engine. Pascalus puts a second monster on the field for free, and Blue Tang fills the Graveyard.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=UGvZLFVFSvg",
+              "timestamp": "4:47"
+            },
+            "moves": [
+              {
+                "card": "Marincess Blue Tang",
+                "from": "deck",
+                "to": "hand"
+              },
+              {
+                "card": "Marincess Pascalus",
+                "from": "deck",
+                "to": "hand"
+              },
+              {
+                "card": "Marincess Basilalima",
+                "from": "hand",
+                "to": "graveyard"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Marincess Pascalus",
+            "action": "normal-summon",
+            "reason": "Why Pascalus first: when it is summoned it brings another Marincess out of your hand, so your one Normal Summon gives two monsters.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=UGvZLFVFSvg",
+              "timestamp": "4:52"
+            },
+            "moves": [
+              {
+                "card": "Marincess Pascalus",
+                "from": "hand",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Marincess Pascalus",
+            "action": "activate",
+            "reason": "Special Summon Blue Tang from your hand in Defense Position.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=UGvZLFVFSvg",
+              "timestamp": "4:53"
+            },
+            "moves": [
+              {
+                "card": "Marincess Blue Tang",
+                "from": "hand",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Marincess Blue Tang",
+            "action": "activate",
+            "reason": "Send Mandarin from your Deck to the Graveyard. Why Mandarin: it can summon itself from the Graveyard later, so this is a free extra monster.",
+            "confidence": "medium",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=UGvZLFVFSvg",
+              "timestamp": "4:54"
+            },
+            "moves": [
+              {
+                "card": "Marincess Mandarin",
+                "from": "deck",
+                "to": "graveyard"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Marincess Blue Slug",
+            "action": "special-summon",
+            "reason": "Link Summon Blue Slug with Pascalus. Why: it turns one monster into a card from your Graveyard, and it moves a Link into the Extra Monster Zone so Mandarin has somewhere to go.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=UGvZLFVFSvg",
+              "timestamp": "4:55"
+            },
+            "moves": [
+              {
+                "card": "Marincess Pascalus",
+                "from": "monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Marincess Blue Slug",
+                "from": "extra-deck",
+                "to": "extra-monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Marincess Blue Slug",
+            "action": "activate",
+            "reason": "Take Basilalima back. Why: you will need WATER monsters in your hand later, to pay for Great Bubble Reef and Coral Triangle.",
+            "confidence": "medium",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=UGvZLFVFSvg",
+              "timestamp": "4:58"
+            },
+            "moves": [
+              {
+                "card": "Marincess Basilalima",
+                "from": "graveyard",
+                "to": "hand"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Marincess Mandarin",
+            "action": "special-summon",
+            "reason": "You control 2 Marincess monsters, so Mandarin summons itself to the zone your Link monster points to. It is banished when it leaves the field.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=UGvZLFVFSvg",
+              "timestamp": "5:00"
+            },
+            "moves": [
+              {
+                "card": "Marincess Mandarin",
+                "from": "graveyard",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Marincess Crystal Heart",
+            "action": "special-summon",
+            "reason": "Link Summon Crystal Heart with Blue Slug and Mandarin. Why this card matters most: a monster in the Extra Monster Zone made with Crystal Heart as material cannot be affected by the opponent's card effects while Battle Ocean is out. You use it for that at step 13.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=UGvZLFVFSvg",
+              "timestamp": "5:03"
+            },
+            "moves": [
+              {
+                "card": "Marincess Blue Slug",
+                "from": "extra-monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Marincess Mandarin",
+                "from": "monster-zone",
+                "to": "banished"
+              },
+              {
+                "card": "Marincess Crystal Heart",
+                "from": "extra-deck",
+                "to": "extra-monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Marincess Sea Angel",
+            "action": "special-summon",
+            "reason": "Link Blue Tang into Sea Angel. Why: two searches at once. Sea Angel adds a Marincess Spell (Dive), and Blue Tang, used as material, looks at your top 3 cards and can add a Marincess (he got Wave).",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=UGvZLFVFSvg",
+              "timestamp": "5:06"
+            },
+            "moves": [
+              {
+                "card": "Marincess Blue Tang",
+                "from": "monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Marincess Sea Angel",
+                "from": "extra-deck",
+                "to": "monster-zone"
+              },
+              {
+                "card": "Marincess Dive",
+                "from": "deck",
+                "to": "hand"
+              },
+              {
+                "card": "Marincess Wave",
+                "from": "deck",
+                "to": "hand"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Marincess Coral Anemone",
+            "action": "special-summon",
+            "reason": "Link Crystal Heart and Sea Angel into Coral Anemone.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=UGvZLFVFSvg",
+              "timestamp": "5:14"
+            },
+            "moves": [
+              {
+                "card": "Marincess Crystal Heart",
+                "from": "extra-monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Marincess Sea Angel",
+                "from": "monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Marincess Coral Anemone",
+                "from": "extra-deck",
+                "to": "extra-monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Marincess Coral Anemone",
+            "action": "activate",
+            "reason": "Revive Crystal Heart (it has 0 ATK, and Anemone can revive WATER monsters with 1500 or less). Why: you get your Crystal Heart back to use as material again.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=UGvZLFVFSvg",
+              "timestamp": "5:16"
+            },
+            "moves": [
+              {
+                "card": "Marincess Crystal Heart",
+                "from": "graveyard",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Marincess Battle Ocean",
+            "action": "activate",
+            "reason": "Activate it now, just before the big Link Summon. Why: it only equips Link monsters when a Marincess is Link Summoned while it is already on the field.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=UGvZLFVFSvg",
+              "timestamp": "5:19"
+            },
+            "moves": [
+              {
+                "card": "Marincess Battle Ocean",
+                "from": "hand",
+                "to": "spell-trap-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Marincess Great Bubble Reef",
+            "action": "special-summon",
+            "reason": "Link Anemone and Crystal Heart into Great Bubble Reef. Why: because Crystal Heart is a material, Reef is now unaffected by the opponent's card effects. Battle Ocean equips Blue Slug to it (+600 ATK), and Anemone, sent to the Graveyard, takes Blue Tang back to your hand.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=UGvZLFVFSvg",
+              "timestamp": "5:20"
+            },
+            "moves": [
+              {
+                "card": "Marincess Coral Anemone",
+                "from": "extra-monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Marincess Crystal Heart",
+                "from": "monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Marincess Great Bubble Reef",
+                "from": "extra-deck",
+                "to": "extra-monster-zone"
+              },
+              {
+                "card": "Marincess Blue Slug",
+                "from": "graveyard",
+                "to": "spell-trap-zone"
+              },
+              {
+                "card": "Marincess Blue Tang",
+                "from": "graveyard",
+                "to": "hand"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Marincess Springirl",
+            "action": "special-summon",
+            "reason": "Banish Crystal Heart from your Graveyard to summon Springirl. Why: banishing is a bonus here, because Reef gains 600 ATK each time a monster is banished face-up, until the end of the turn.",
+            "confidence": "medium",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=UGvZLFVFSvg",
+              "timestamp": "5:27"
+            },
+            "moves": [
+              {
+                "card": "Marincess Crystal Heart",
+                "from": "graveyard",
+                "to": "banished"
+              },
+              {
+                "card": "Marincess Springirl",
+                "from": "hand",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Marincess Great Bubble Reef",
+            "action": "activate",
+            "reason": "Send Basilalima from your hand to the Graveyard to bring the banished Crystal Heart back. Why: now you have the two materials for another Link.",
+            "confidence": "medium",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=UGvZLFVFSvg",
+              "timestamp": "5:29"
+            },
+            "moves": [
+              {
+                "card": "Marincess Basilalima",
+                "from": "hand",
+                "to": "graveyard"
+              },
+              {
+                "card": "Marincess Crystal Heart",
+                "from": "banished",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Marincess Coral Triangle",
+            "action": "special-summon",
+            "reason": "Link Springirl and Crystal Heart into Coral Triangle. Springirl, used as material, sends cards from the top of your Deck and deals a little damage for the Marincess cards it sends.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=UGvZLFVFSvg",
+              "timestamp": "5:32"
+            },
+            "moves": [
+              {
+                "card": "Marincess Springirl",
+                "from": "monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Marincess Crystal Heart",
+                "from": "monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Marincess Coral Triangle",
+                "from": "extra-deck",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Marincess Coral Triangle",
+            "action": "activate",
+            "reason": "Send Blue Tang from your hand to add a Marincess Trap: another Wave. Why: Wave is your negate, and with a Link-3 or higher you can use it straight from your hand.",
+            "confidence": "medium",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=UGvZLFVFSvg",
+              "timestamp": "5:35"
+            },
+            "moves": [
+              {
+                "card": "Marincess Blue Tang",
+                "from": "hand",
+                "to": "graveyard"
+              },
+              {
+                "card": "Marincess Wave",
+                "from": "deck",
+                "to": "hand"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Marincess Dive",
+            "action": "activate",
+            "reason": "With Battle Ocean out, Dive summons any Marincess from your Deck: Sleepy Maiden. After Dive you can only Special Summon WATER monsters, which is all you play.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=UGvZLFVFSvg",
+              "timestamp": "5:37"
+            },
+            "moves": [
+              {
+                "card": "Marincess Dive",
+                "from": "hand",
+                "to": "graveyard"
+              },
+              {
+                "card": "Marincess Sleepy Maiden",
+                "from": "deck",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Marincess Aqua Argonaut",
+            "action": "special-summon",
+            "reason": "Link Coral Triangle (3) and Sleepy Maiden (1) into Aqua Argonaut. Why: it is your second negate, this time against a Spell or Trap.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=UGvZLFVFSvg",
+              "timestamp": "5:39"
+            },
+            "moves": [
+              {
+                "card": "Marincess Coral Triangle",
+                "from": "monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Marincess Sleepy Maiden",
+                "from": "monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Marincess Aqua Argonaut",
+                "from": "extra-deck",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Marincess Sleepy Maiden",
+            "action": "activate",
+            "reason": "Banish Sleepy Maiden from your Graveyard to equip Coral Anemone to Argonaut. Why: Argonaut can only negate by summoning a card equipped to it, so without this step it has no negate. The equip also gives +600 ATK.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=UGvZLFVFSvg",
+              "timestamp": "5:40"
+            },
+            "moves": [
+              {
+                "card": "Marincess Sleepy Maiden",
+                "from": "graveyard",
+                "to": "banished"
+              },
+              {
+                "card": "Marincess Coral Anemone",
+                "from": "graveyard",
+                "to": "spell-trap-zone"
+              }
+            ]
+          }
+        ],
+        "chainNotes": "On the opponent's turn he used these in the video: in the Standby Phase Great Bubble Reef banishes a WATER monster to draw a card, and Argonaut summons the equipped Anemone to negate a Spell or Trap effect. Wave negates a face-up monster from your hand, and makes your monsters unaffected by their effects for that turn. Artifact Lancea, if you still hold it, stops all banishing for a turn.",
+        "endBoard": "Great Bubble Reef (4000 ATK this turn, unaffected by the opponent's card effects) and Aqua Argonaut (3100 ATK, holding Coral Anemone), with Battle Ocean, 2 Marincess Wave and Artifact Lancea ready.",
+        "weakSpots": "Our reading, not the creator's: the early steps are the soft ones. A negate on Pascalus or Blue Tang, or banishing Mandarin from the Graveyard, leaves you a monster short. Keep going with the smaller Links and keep Wave for the key card."
+      },
+      {
+        "id": "turn-2-labrynth-otk",
+        "choice": "Going second",
+        "title": "Going second: protect the combo with Wave, then make one huge attack",
+        "hand": [
+          "Marincess Sleepy Maiden",
+          "Marincess Sea Horse"
+        ],
+        "requires": {
+          "turn": "second",
+          "hand": [
+            "Marincess Sea Horse",
+            "Marincess Sleepy Maiden"
+          ]
+        },
+        "skillPlan": {
+          "uses": true,
+          "note": "Both effects in the same turn. Effect 3 first (the opponent has monsters): add a Marincess Spell/Trap and put Wonder Heart on the field. Effect 2 later: reveal Blue Tang, add 2 Marincess and send 1."
+        },
+        "start": {
+          "hand": [
+            "Marincess Sleepy Maiden",
+            "Marincess Sea Horse"
+          ],
+          "graveyard": [
+            "D.D. Crow",
+            "D.D. Crow",
+            "Marincess Blue Tang"
+          ],
+          "note": "Turn 2 against Labrynth. The opponent has Arianna the Labrynth Servant (1600 ATK) and Lovely Labrynth of the Silver Castle (2900 ATK). He already used 2 D.D. Crow on their turn. Only your side is shown on this table."
+        },
+        "steps": [
+          {
+            "type": "skill",
+            "skill": "Deep Blue of the Mother Ocean",
+            "when": "Start of your turn (effect 3)",
+            "needs": "The opponent controls a monster.",
+            "gives": "Add Marincess Wave and place Marincess Wonder Heart in your Extra Monster Zone.",
+            "used": true,
+            "reason": "Why first: a free Link-4 means Wave works from your hand right away, so your combo is protected before it starts.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=UGvZLFVFSvg",
+              "timestamp": "7:50"
+            },
+            "moves": [
+              {
+                "card": "Marincess Wave",
+                "from": "deck",
+                "to": "hand"
+              },
+              {
+                "card": "Marincess Wonder Heart",
+                "from": "extra-deck",
+                "to": "extra-monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Marincess Blue Slug",
+            "action": "special-summon",
+            "reason": "Link Sea Horse into Blue Slug.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=UGvZLFVFSvg",
+              "timestamp": "7:54"
+            },
+            "moves": [
+              {
+                "card": "Marincess Sea Horse",
+                "from": "hand",
+                "to": "graveyard"
+              },
+              {
+                "card": "Marincess Blue Slug",
+                "from": "extra-deck",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Marincess Blue Slug",
+            "action": "activate",
+            "reason": "Take Blue Tang back. The opponent answers with Effect Veiler to negate it.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=UGvZLFVFSvg",
+              "timestamp": "7:57"
+            },
+            "moves": [
+              {
+                "card": "Marincess Blue Tang",
+                "from": "graveyard",
+                "to": "hand"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Marincess Wave",
+            "action": "chain",
+            "reason": "Chain Wave from your hand. Why: it negates their face-up monster and, because you have a Link-2 or higher, your monsters cannot be affected, so Veiler does nothing and Blue Slug still works.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=UGvZLFVFSvg",
+              "timestamp": "7:59"
+            },
+            "moves": [
+              {
+                "card": "Marincess Wave",
+                "from": "hand",
+                "to": "graveyard"
+              }
+            ]
+          },
+          {
+            "type": "skill",
+            "skill": "Deep Blue of the Mother Ocean",
+            "when": "Effect 2, same turn",
+            "needs": "Reveal Marincess Blue Tang; 1 card leaves your hand: Mandarin.",
+            "gives": "Add Marincess Pascalus and Marincess Mandarin, then send Mandarin to the Graveyard.",
+            "used": true,
+            "reason": "Why send Mandarin: it works from the Graveyard.",
+            "confidence": "medium",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=UGvZLFVFSvg",
+              "timestamp": "8:03"
+            },
+            "moves": [
+              {
+                "card": "Marincess Pascalus",
+                "from": "deck",
+                "to": "hand"
+              },
+              {
+                "card": "Marincess Mandarin",
+                "from": "deck",
+                "to": "hand"
+              },
+              {
+                "card": "Marincess Mandarin",
+                "from": "hand",
+                "to": "graveyard"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Marincess Pascalus",
+            "action": "normal-summon",
+            "reason": "Their card stops Pascalus from bringing out Blue Tang (we could not tell which card). That is fine: Pascalus is still a material.",
+            "confidence": "medium",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=UGvZLFVFSvg",
+              "timestamp": "8:10"
+            },
+            "moves": [
+              {
+                "card": "Marincess Pascalus",
+                "from": "hand",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Marincess Coral Anemone",
+            "action": "special-summon",
+            "reason": "Link Blue Slug and Pascalus into Coral Anemone.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=UGvZLFVFSvg",
+              "timestamp": "8:15"
+            },
+            "moves": [
+              {
+                "card": "Marincess Blue Slug",
+                "from": "monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Marincess Pascalus",
+                "from": "monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Marincess Coral Anemone",
+                "from": "extra-deck",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Marincess Mandarin",
+            "action": "special-summon",
+            "reason": "Mandarin summons itself from the Graveyard to the zone Anemone points to.",
+            "confidence": "medium",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=UGvZLFVFSvg",
+              "timestamp": "8:22"
+            },
+            "moves": [
+              {
+                "card": "Marincess Mandarin",
+                "from": "graveyard",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Marincess Sea Angel",
+            "action": "special-summon",
+            "reason": "Link Mandarin into Sea Angel and add Battle Ocean from your Deck.",
+            "confidence": "medium",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=UGvZLFVFSvg",
+              "timestamp": "8:25"
+            },
+            "moves": [
+              {
+                "card": "Marincess Mandarin",
+                "from": "monster-zone",
+                "to": "banished"
+              },
+              {
+                "card": "Marincess Sea Angel",
+                "from": "extra-deck",
+                "to": "monster-zone"
+              },
+              {
+                "card": "Marincess Battle Ocean",
+                "from": "deck",
+                "to": "hand"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Marincess Battle Ocean",
+            "action": "activate",
+            "reason": "Battle Ocean goes down before the big Link Summons.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=UGvZLFVFSvg",
+              "timestamp": "8:28"
+            },
+            "moves": [
+              {
+                "card": "Marincess Battle Ocean",
+                "from": "hand",
+                "to": "spell-trap-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Marincess Crystal Heart",
+            "action": "special-summon",
+            "reason": "Link Sea Angel and Wonder Heart into Crystal Heart. Why give up Wonder Heart: it frees the Extra Monster Zone for your Link chain.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=UGvZLFVFSvg",
+              "timestamp": "8:31"
+            },
+            "moves": [
+              {
+                "card": "Marincess Sea Angel",
+                "from": "monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Marincess Wonder Heart",
+                "from": "extra-monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Marincess Crystal Heart",
+                "from": "extra-deck",
+                "to": "extra-monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Marincess Sleepy Maiden",
+            "action": "special-summon",
+            "reason": "Sleepy Maiden summons itself from your hand by choosing a Marincess card you control; that card cannot be destroyed by their effects.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=UGvZLFVFSvg",
+              "timestamp": "8:33"
+            },
+            "moves": [
+              {
+                "card": "Marincess Sleepy Maiden",
+                "from": "hand",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Marincess Coral Triangle",
+            "action": "special-summon",
+            "reason": "Link Crystal Heart and Sleepy Maiden into Coral Triangle.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=UGvZLFVFSvg",
+              "timestamp": "8:35"
+            },
+            "moves": [
+              {
+                "card": "Marincess Crystal Heart",
+                "from": "extra-monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Marincess Sleepy Maiden",
+                "from": "monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Marincess Coral Triangle",
+                "from": "extra-deck",
+                "to": "extra-monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Marincess Coral Triangle",
+            "action": "activate",
+            "reason": "Send Blue Tang from your hand to add Marincess Cascade. Why Cascade and not another Wave: you now have enough to win this turn.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=UGvZLFVFSvg",
+              "timestamp": "8:38"
+            },
+            "moves": [
+              {
+                "card": "Marincess Blue Tang",
+                "from": "hand",
+                "to": "graveyard"
+              },
+              {
+                "card": "Marincess Cascade",
+                "from": "deck",
+                "to": "hand"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Marincess Coral Anemone",
+            "action": "activate",
+            "reason": "Revive Blue Tang (1500 ATK) from the Graveyard. Why: the card you just paid with comes back as material.",
+            "confidence": "medium",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=UGvZLFVFSvg",
+              "timestamp": "8:41"
+            },
+            "moves": [
+              {
+                "card": "Marincess Blue Tang",
+                "from": "graveyard",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Marincess Great Bubble Reef",
+            "action": "special-summon",
+            "reason": "Link Coral Triangle (3) and Blue Tang (1) into Great Bubble Reef. Battle Ocean equips two Link monsters to it: 4000 ATK.",
+            "confidence": "medium",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=UGvZLFVFSvg",
+              "timestamp": "8:47"
+            },
+            "moves": [
+              {
+                "card": "Marincess Coral Triangle",
+                "from": "extra-monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Marincess Blue Tang",
+                "from": "monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Marincess Great Bubble Reef",
+                "from": "extra-deck",
+                "to": "extra-monster-zone"
+              },
+              {
+                "card": "Marincess Blue Slug",
+                "from": "graveyard",
+                "to": "spell-trap-zone"
+              },
+              {
+                "card": "Marincess Coral Triangle",
+                "from": "graveyard",
+                "to": "spell-trap-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Marincess Cascade",
+            "action": "activate",
+            "reason": "From your hand: banish Coral Anemone and give Reef 300 ATK for each of its 2 Link Rating (+600). Reef also gains 600 because a monster was banished: 5200.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=UGvZLFVFSvg",
+              "timestamp": "8:56"
+            },
+            "moves": [
+              {
+                "card": "Marincess Cascade",
+                "from": "hand",
+                "to": "graveyard"
+              },
+              {
+                "card": "Marincess Coral Anemone",
+                "from": "monster-zone",
+                "to": "banished"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Marincess Sleepy Maiden",
+            "action": "activate",
+            "reason": "Banish Sleepy Maiden to equip Sea Angel to Reef. That is +600 for the equip and +600 more for the banish: 6400.",
+            "confidence": "medium",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=UGvZLFVFSvg",
+              "timestamp": "8:59"
+            },
+            "moves": [
+              {
+                "card": "Marincess Sleepy Maiden",
+                "from": "graveyard",
+                "to": "banished"
+              },
+              {
+                "card": "Marincess Sea Angel",
+                "from": "graveyard",
+                "to": "spell-trap-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Marincess Great Bubble Reef",
+            "action": "attack",
+            "reason": "Attack Arianna (1600 ATK). The difference is 4800, more than their 4000 LP, so you win.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=UGvZLFVFSvg",
+              "timestamp": "9:02"
+            },
+            "moves": []
+          }
+        ],
+        "chainNotes": "The opponent interrupts several times (Effect Veiler and Labrynth cards). Wave is the answer to the first one; after that he has more Link material than they have answers.",
+        "endBoard": "Great Bubble Reef at 6400 ATK, enough to win through a 1600 ATK monster.",
+        "weakSpots": "Our reading, not the creator's: the finish needs one attack to go through. If their board can stop attacks, build the going-first board instead and hold your Waves."
+      }
+    ],
+    "videoList": {
+      "creator": "Playmaker Yu-Gi-Oh!",
+      "url": "https://www.youtube.com/watch?v=UGvZLFVFSvg",
+      "main": [
+        {
+          "name": "Artifact Lancea",
+          "count": 3
+        },
+        {
+          "name": "Marincess Mandarin",
+          "count": 3
+        },
+        {
+          "name": "Droll & Lock Bird",
+          "count": 3
+        },
+        {
+          "name": "D.D. Crow",
+          "count": 3
+        },
+        {
+          "name": "Mulcharmy Purulia",
+          "count": 1
+        },
+        {
+          "name": "Marincess Sleepy Maiden",
+          "count": 2
+        },
+        {
+          "name": "Marincess Blue Tang",
+          "count": 1
+        },
+        {
+          "name": "Marincess Springirl",
+          "count": 1
+        },
+        {
+          "name": "Marincess Basilalima",
+          "count": 2
+        },
+        {
+          "name": "Marincess Pascalus",
+          "count": 3
+        },
+        {
+          "name": "Marincess Sea Horse",
+          "count": 1
+        },
+        {
+          "name": "Marincess Dive",
+          "count": 1
+        },
+        {
+          "name": "Marincess Battle Ocean",
+          "count": 2
+        },
+        {
+          "name": "Marincess Wave",
+          "count": 3
+        },
+        {
+          "name": "Marincess Cascade",
+          "count": 1
+        }
+      ],
+      "extra": [
+        {
+          "name": "Marincess Aqua Argonaut",
+          "count": 1
+        },
+        {
+          "name": "Marincess Great Bubble Reef",
+          "count": 1
+        },
+        {
+          "name": "Marincess Coral Anemone",
+          "count": 2
+        },
+        {
+          "name": "Marincess Wonder Heart",
+          "count": 1
+        },
+        {
+          "name": "Marincess Coral Triangle",
+          "count": 1
+        },
+        {
+          "name": "Marincess Blue Slug",
+          "count": 1
+        },
+        {
+          "name": "Marincess Crystal Heart",
+          "count": 1
+        },
+        {
+          "name": "Marincess Sea Angel",
+          "count": 1
+        }
+      ]
+    }
   },
   "mathmech": {
     "deck": "Mathmech",
@@ -12442,7 +13774,7 @@
     "deck": "Memento",
     "format": "speed",
     "status": "verified",
-    "updated": "2026-10-14",
+    "updated": "2026-12-18",
     "featuredCard": "Mementoal Tecuhtlica - Combined Creation",
     "skill": {
       "name": "Precious Cards of the Dark",
@@ -12460,10 +13792,10 @@
         "url": "https://www.youtube.com/watch?v=NaqoaI6xJ9Q"
       }
     ],
-    "gamePlan": "Memento is a combo deck: almost every card destroys or sends another, and each destruction triggers more effects. The goal is a field that is hard to break and a Mementoal Tecuhtlica - Combined Creation (5000 ATK) that you can bring back every turn. Start with a starter (Mementotlan Angwitch, Mementotlan Dark Blade or Mementotlan Tatsunootoshigo), use Mementotlan Fusion to make Mementomictlan Tecuhtlica - Creation King, destroy it for its effects, and finish with Combined Creation, Lyrilusc - Assembled Nightingale (a protective Xyz monster) and I:P Masquerena (a Link monster that turns into your negate on the opponent's turn). The creator says the deck has many lines and this video shows only the simplest; learn this one first, then add others from other creators. Do not pick up the deck and expect to master it quickly: the creator practised for more than 4 hours and still did not learn every play.",
+    "gamePlan": "BANLIST WARNING: the video's list below is not legal. Now: Lyrilusc - Assembled Nightingale and Mementoal Tecuhtlica - Combined Creation are both on the Limit 1 list, so you cannot play both; this guide keeps Combined Creation and no longer makes Nightingale. From January 8, 2027: Nightingale is Forbidden; Mementotlan Dark Blade and Mementotlan Ghattic share a Limit 2 (2 cards in total, the list has 3); Mementotlan Fusion and Mementotlan Bone Party share a Limit 3 (3 cards in total, the list has 6). Duel Links limits are shared: \"Limit 2\" means 2 cards in total from the whole Limit 2 list, not 2 of each. The play lines need only 1 copy of each of those four, but with fewer copies you will draw and search them less often. The creator has not suggested replacements. Memento is a combo deck: almost every card destroys or sends another, and each destruction triggers more effects. The goal is a field that is hard to break and a Mementoal Tecuhtlica - Combined Creation (5000 ATK) that you can bring back every turn. Start with a starter (Mementotlan Angwitch, Mementotlan Dark Blade or Mementotlan Tatsunootoshigo), use Mementotlan Fusion to make Mementomictlan Tecuhtlica - Creation King, destroy it for its effects, and finish with Combined Creation and I:P Masquerena (a Link monster that turns into your negate on the opponent's turn). The creator says the deck has many lines and this video shows only the simplest; learn this one first, then add others from other creators. Do not pick up the deck and expect to master it quickly: the creator practised for more than 4 hours and still did not learn every play.",
     "strengths": [
       "It fills your hand and Graveyard so fast that you can have 10 cards in hand by the end of the combo.",
-      "Almost everything protects itself: monsters come back from the Graveyard, and Lyrilusc - Assembled Nightingale makes sure you cannot lose the first turn.",
+      "Almost everything protects itself: monsters come back from the Graveyard.",
       "On the opponent's turn you have several answers at once: Forbidden Droplet, Fracture Dance, Cranium Burst and I:P Masquerena into S:P Little Knight.",
       "The creator says it has an answer to every kind of play and a clear way to win with Combined Creation attacking directly."
     ],
@@ -12482,7 +13814,7 @@
         "substitutes": [
           {
             "name": "Mementotlan Dark Blade",
-            "why": "The creator says that if you do not own 3 Angwitch you can run a third Dark Blade in its place: it does a similar job (destroy a Memento, bring a small one out) and starts the combo too. If you own only 1 Angwitch, add the extra Dark Blade and another trap or Step card; he says that is fine."
+            "why": "The creator says that if you do not own 3 Angwitch you can run a third Dark Blade in its place: it does a similar job (destroy a Memento, bring a small one out) and starts the combo too. If you own only 1 Angwitch, add the extra Dark Blade and another trap or Step card; he says that is fine. From January 8, 2027 this no longer fits: Dark Blade and Ghattic together can be 2 cards at most."
           }
         ]
       },
@@ -12496,13 +13828,13 @@
         "name": "Mementotlan Dark Blade",
         "role": "starter",
         "copies": 2,
-        "note": "Starter that destroys a Memento to bring another out; its other effect destroys a Spell or Trap."
+        "note": "Starter that destroys a Memento to bring another out; its other effect destroys a Spell or Trap. From January 8, 2027 it shares a Limit 2 with Ghattic (2 cards in total); 1 of each is enough for the play lines."
       },
       {
         "name": "Mementotlan Ghattic",
         "role": "extender",
         "copies": 1,
-        "note": "Comes out of the Graveyard when sent there by a Memento monster; returns a Memento card to your hand. The best card to put back with the skill."
+        "note": "Comes out of the Graveyard when sent there by a Memento monster; returns a Memento card to your hand. The best card to put back with the skill. From January 8, 2027 it shares a Limit 2 with Dark Blade (2 cards in total)."
       },
       {
         "name": "Mementotlan Shleepy",
@@ -12514,13 +13846,13 @@
         "name": "Mementotlan Mace",
         "role": "extender",
         "copies": 1,
-        "note": "Destroys a Memento to search any Memento card (usually Fusion or a Trap). It is also a Level 1 material for the Xyz monster."
+        "note": "Destroys a Memento to search any Memento card (usually Fusion or a Trap). It is also a Level 1 material for the Xyz monster. (Lyrilusc - Assembled Nightingale can no longer be played: see its note.)"
       },
       {
         "name": "Mementotlan Goblin",
         "role": "extender",
         "copies": 1,
-        "note": "Sends 2 Memento cards to the Graveyard, and protects your Memento from targeting when you control Combined Creation. Level 1 material for the Xyz monster."
+        "note": "Sends 2 Memento cards to the Graveyard, and protects your Memento from targeting when you control Combined Creation. Level 1 material for the Xyz monster. (Lyrilusc - Assembled Nightingale can no longer be played: see its note.)"
       },
       {
         "name": "Mementotlan Akihiron",
@@ -12538,13 +13870,13 @@
         "name": "Mementotlan Fusion",
         "role": "extender",
         "copies": 3,
-        "note": "Quick-Play Spell that Fusion Summons using monsters from hand and field; if a Memento was destroyed this turn it can also use ones in the Graveyard."
+        "note": "Quick-Play Spell that Fusion Summons using monsters from hand and field; if a Memento was destroyed this turn it can also use ones in the Graveyard. From January 8, 2027 it shares a Limit 3 with Bone Party (3 cards in total)."
       },
       {
         "name": "Mementotlan Bone Party",
         "role": "extender",
         "copies": 3,
-        "note": "Swaps a Memento in your hand or on the field for another one from your deck."
+        "note": "Swaps a Memento in your hand or on the field for another one from your deck. It is on the Limit 3 list. From January 8, 2027 Mementotlan Fusion joins that list, so both together can be 3 cards at most."
       },
       {
         "name": "Mementomictlan",
@@ -12626,13 +13958,7 @@
         "name": "Lyrilusc - Assembled Nightingale",
         "role": "removal",
         "copies": 1,
-        "note": "Rank 1 Xyz made from two Level 1 Memento monsters: it protects your Lyrilusc monsters and you from battle damage on the opponent's Draw Phase.",
-        "substitutes": [
-          {
-            "name": "Abyss Dweller",
-            "why": "Many players use Abyss Dweller instead (two Level 4 Dark Blades make it): on the opponent's turn it stops all Graveyard effects. It is harder because you need two Level 4 monsters."
-          }
-        ]
+        "note": "Do not play it. It is Limit 1 now, like Mementoal Tecuhtlica - Combined Creation, and Forbidden from January 8, 2027. The video used it to protect you on the opponent's Draw Phase. Its usual swap, Abyss Dweller, is also Limit 1, so it cannot be played with Combined Creation either."
       },
       {
         "name": "I:P Masquerena",
@@ -12754,16 +14080,6 @@
             "name": "Mementoal Tecuhtlica - Combined Creation",
             "reason": "Akihiron lets Level 9+ Memento monsters attack directly, which is how Combined Creation ends the duel.",
             "link": "lets it attack directly"
-          }
-        ]
-      },
-      {
-        "card": "Lyrilusc - Assembled Nightingale",
-        "partners": [
-          {
-            "name": "Mementotlan Goblin",
-            "reason": "Goblin and Mace are the two Level 1 monsters that Xyz Summon Lyrilusc - Assembled Nightingale.",
-            "link": "Xyz material for"
           }
         ]
       },
@@ -13258,40 +14574,10 @@
           },
           {
             "type": "card",
-            "card": "Lyrilusc - Assembled Nightingale",
-            "action": "special-summon",
-            "reason": "Goblin and Mace are two Level 1 monsters, so Xyz Summon Lyrilusc - Assembled Nightingale (Rank 1). On the opponent's draw you can detach a material to protect your Lyrilusc monsters, and you take no battle damage that turn. This is the creator's insurance against a bad turn.",
-            "confidence": "high",
-            "source": {
-              "url": "https://www.youtube.com/watch?v=NaqoaI6xJ9Q",
-              "timestamp": "48:07"
-            },
-            "moves": [
-              {
-                "card": "Lyrilusc - Assembled Nightingale",
-                "from": "extra-deck",
-                "to": "monster-zone"
-              },
-              {
-                "card": "Mementotlan Goblin",
-                "from": "monster-zone",
-                "to": "overlay",
-                "under": "Lyrilusc - Assembled Nightingale"
-              },
-              {
-                "card": "Mementotlan Mace",
-                "from": "monster-zone",
-                "to": "overlay",
-                "under": "Lyrilusc - Assembled Nightingale"
-              }
-            ]
-          },
-          {
-            "type": "card",
             "card": "Mementotlan-Horned Dragon",
             "action": "special-summon",
-            "reason": "You now have 3 or more Memento monsters with different names in the Graveyard, so Mementotlan-Horned Dragon Special Summons itself from your hand. Its destruction would also take down 2 of the opponent's cards.",
-            "confidence": "high",
+            "reason": "You now have 3 or more Memento monsters with different names in the Graveyard, so Mementotlan-Horned Dragon Special Summons itself from your hand. Its destruction would also take down 2 of the opponent's cards. (The video first made Lyrilusc - Assembled Nightingale from Goblin and Mace. That is no longer allowed with Combined Creation in the deck, so both stay on the field.)",
+            "confidence": "medium",
             "source": {
               "url": "https://www.youtube.com/watch?v=NaqoaI6xJ9Q",
               "timestamp": "48:12"
@@ -13405,8 +14691,8 @@
           }
         ],
         "chainNotes": "Keep Forbidden Droplet in hand if you have it and set the remaining Spell/Trap cards. Do not summon Combined Creation if it is in your hand together with Creation King and you have fewer than 3 different Memento monsters in the Graveyard. Mementotlan Shleepy and Mementotlan Ghattic are the cards you want to be hit by the opponent least, so the creator advises adapting if D.D. Crow lands on Ghattic.",
-        "endBoard": "Mementoal Tecuhtlica - Combined Creation (5000 ATK) and Lyrilusc - Assembled Nightingale on the field with I:P Masquerena in the Extra Monster Zone, Mementomictlan active and Cranium Burst, Fracture Dance and Mementotlan Fusion set. One Shleepy stays in your hand.",
-        "weakSpots": "D.D. Crow on Mementotlan Ghattic breaks this line (you must find another route); a negate on the Fusion Summons or on Combined Creation's Special Summon slows you; and Combined Creation is not worth negating on the opponent's turn because its effect only revives a Memento, which is why the creator says to negate his starters instead."
+        "endBoard": "Mementoal Tecuhtlica - Combined Creation (5000 ATK), Mementotlan Goblin and Mementotlan Mace on the field with I:P Masquerena in the Extra Monster Zone, Mementomictlan active and Cranium Burst, Fracture Dance and Mementotlan Fusion set. One Shleepy stays in your hand.",
+        "weakSpots": "D.D. Crow on Mementotlan Ghattic breaks this line (you must find another route); a negate on the Fusion Summons or on Combined Creation's Special Summon slows you; and Combined Creation is not worth negating on the opponent's turn because its effect only revives a Memento, which is why the creator says to negate his starters instead. Without Lyrilusc - Assembled Nightingale you no longer have its protection against battle damage."
       },
       {
         "id": "angwitch-start",
