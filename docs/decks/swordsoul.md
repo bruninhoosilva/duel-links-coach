@@ -54,7 +54,7 @@
 | Turn 1 (replay vs Dark Magician): four Synchro Monsters with Blackout Set | Build 2 | 17 | 2 of 17 |
 | Turn 2 (replay vs Horus): Lightning Storm, Baxia, then Crystal Clear Wing for the win | Build 2 | 18 | 2 of 18 |
 | Turn 1 (replay vs Horus / Zombie World): Chixiao, Chengying and Dragite with Forbidden Droplet Set | Build 3 | 14 | 0 of 14 |
-| Turn 2 (replay vs Horus): Ecclesia into Albaz into Mirrorjade, then Chixiao and Chengying | Build 3 | 12 | 4 of 12 |
+| Turn 2 (replay vs Horus): Ecclesia into Albaz into Mirrorjade, then Chixiao and Chengying | Build 3 | 12 | 3 of 12 |
 
 ## What changes between the builds
 

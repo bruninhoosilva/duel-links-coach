@@ -20899,13 +20899,19 @@
             "type": "card",
             "card": "Mirrorjade the Iceblade Dragon",
             "action": "activate",
-            "reason": "Quick Effect: send a Fusion Monster that lists Fallen of Albaz (one of Zetafit's other Fusions, the card is not readable) from the Extra Deck to the Graveyard and banish Number 90: Galaxy-Eyes Photon Lord, the card that negated your effects.",
-            "confidence": "medium",
+            "reason": "Quick Effect: send Albion the Branded Dragon from the Extra Deck to the Graveyard and banish Number 90: Galaxy-Eyes Photon Lord, the card that negated your effects.",
+            "confidence": "high",
             "source": {
               "url": "https://www.youtube.com/watch?v=GVRcdCBkqI8",
               "timestamp": "1:50"
             },
-            "moves": []
+            "moves": [
+              {
+                "card": "Albion the Branded Dragon",
+                "from": "extra-deck",
+                "to": "graveyard"
+              }
+            ]
           },
           {
             "type": "card",
