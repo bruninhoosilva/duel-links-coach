@@ -4,7 +4,7 @@ This is how all seven guides were made. The guide file `guides/<slug>.json` is t
 
 ## 0. Agree the scope with the user
 - One video = one guide. Two videos for the same deck = **two builds** in one guide (`videoLists`, see [../guide-format.md](../guide-format.md)).
-- Ask before downloading anything. State what, from where and roughly how large (see [../conventions.md](../conventions.md)).
+- Downloading the requested video, its captions and missing card pictures for the deck needs no permission (standing yes); ask before any other download (see [../conventions.md](../conventions.md)).
 
 ## 1. Identify the deck and read the captions
 ```bash
@@ -83,6 +83,6 @@ The same steps, with these differences:
 - [ ] Every recommended swap captured
 - [ ] Play lines validated; reconstructed steps marked `medium`
 - [ ] `featuredCard` set; creator list(s) set
-- [ ] Missing images downloaded with the user's yes
+- [ ] Missing images downloaded
 - [ ] `npm run check`, `npm test` green; page checked in the browser, desktop and phone
 - [ ] `known-issues.md` updated; `npm run docs:decks` run

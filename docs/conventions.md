@@ -11,7 +11,7 @@ Read this before changing anything. It records how the project owner wants the w
 
 ## How to work with the user
 - **Decisions by questions, one decision at a time**, with a recommended option first. Use the question tool; do not ask in prose and wait.
-- **Ask before downloading anything** (video sections, card images): say what, from where, roughly how much. A yes covers that request only. The user usually approves "deck list plus one replay" sections.
+- **Adding or updating a deck needs no download permission** (standing yes from the user, 2026-12-21): download the requested video, its captions and any missing card pictures right away and report what you fetched. Anything else (unrelated files, other videos, tools): say what, from where, roughly how much, and wait for a yes.
 - **Publish only when asked.** The usual flow: build locally, show/describe it, ask "should I publish?", then publish and verify the live site.
 - When the user says "tell me when X finishes", watch it and report; do not poll them.
 - **Never switch tools or platforms silently** after failures: say what failed and ask first.

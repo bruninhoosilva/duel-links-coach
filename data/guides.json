@@ -17594,7 +17594,7 @@
     "deck": "Shining Sarcophagus",
     "format": "speed",
     "status": "verified",
-    "updated": "2026-10-19",
+    "updated": "2026-12-21",
     "featuredCard": "Silent Magician Zero",
     "skill": {
       "name": "Light the Way to the Future",
@@ -17629,7 +17629,7 @@
         "url": "https://www.youtube.com/watch?v=-d1xN63HXFg"
       }
     ],
-    "gamePlan": "Shining Sarcophagus is a stalling and spell-based deck built around a Continuous Spell that monster effects cannot destroy. You reveal a Spellcaster (like Silent Magician Zero) for the skill, add the Sarcophagus and a monster that works with it, and then use cards that mention the Sarcophagus: Dark Magician and Gandora-G Special Summon themselves from your hand while it is on the field, Gadget Trio and Dark Magician Girl search it, and the Silent monsters grow and negate. The cards give you negates (Silent Magician Zero, Turn Silence, I:P Masquerena into S:P Little Knight, Number 90) while you hold the field. There are two builds from two videos: Build 1 (IgnisterPRC) opens with more search cards and Mulcharmy hand traps, and Build 2 (Sorem) leans on Dark Magician and Gandora-G with Lava Golem and Droll & Lock Bird. The Alternatives tab shows what changes and which cards you can swap.",
+    "gamePlan": "BANLIST WARNING: Photon Jumper and Number 90: Galaxy-Eyes Photon Lord are both on the Limit 1 list (since the update of 2026-11-20, in force from December 1), so Build 2 (Sorem's list) cannot play both. Build 1 plays only Number 90. Build 2's play line never uses Photon Jumper, so it still works without it. Duel Links limits are shared: \"Limit 1\" means 1 card in total from the whole Limit 1 list, not 1 of each. The creator has not suggested a replacement. Shining Sarcophagus is a stalling and spell-based deck built around a Continuous Spell that monster effects cannot destroy. You reveal a Spellcaster (like Silent Magician Zero) for the skill, add the Sarcophagus and a monster that works with it, and then use cards that mention the Sarcophagus: Dark Magician and Gandora-G Special Summon themselves from your hand while it is on the field, Gadget Trio and Dark Magician Girl search it, and the Silent monsters grow and negate. The cards give you negates (Silent Magician Zero, Turn Silence, I:P Masquerena into S:P Little Knight, Number 90) while you hold the field. There are two builds from two videos: Build 1 (IgnisterPRC) opens with more search cards and Mulcharmy hand traps, and Build 2 (Sorem) leans on Dark Magician and Gandora-G with Lava Golem and Droll & Lock Bird. The Alternatives tab shows what changes and which cards you can swap.",
     "strengths": [
       "The Sarcophagus cannot be destroyed by monster effects, and the Silent monsters negate effects that target it.",
       "Plenty of negates and answers on both turns: spell negates, monster negates, hand traps and a Link chain into S:P Little Knight.",
@@ -17775,7 +17775,7 @@
         "name": "Photon Jumper",
         "role": "hand-trap",
         "copies": 1,
-        "note": "Only Build 2 plays 1 Photon Jumper: when the opponent's monster attacks, it ends the Battle Phase, and in the Graveyard it adds a Photon or Galaxy Spell/Trap (for Number 90)."
+        "note": "Only Build 2 plays 1 Photon Jumper: when the opponent's monster attacks, it ends the Battle Phase, and in the Graveyard it adds a Photon or Galaxy Spell/Trap (for Number 90). Limit 1 now, like Number 90: Galaxy-Eyes Photon Lord, so you can play only one of the two. The play line of this build never uses it."
       },
       {
         "name": "Dark Magician of Destruction",
@@ -17811,7 +17811,7 @@
         "name": "Number 90: Galaxy-Eyes Photon Lord",
         "role": "hand-trap",
         "copies": 1,
-        "note": "Rank 8 that negates a monster effect by detaching a material. Both builds play it, and the creator of Build 2 says it is the best generic monster negate."
+        "note": "Rank 8 that negates a monster effect by detaching a material. Both builds play it, and the creator of Build 2 says it is the best generic monster negate. Limit 1 now, like Photon Jumper, so you can play only one of the two."
       },
       {
         "name": "Number 68: Sanaphond the Sky Prison",
@@ -18560,7 +18560,7 @@
     "deck": "Swordsoul",
     "format": "speed",
     "status": "verified",
-    "updated": "2026-12-10",
+    "updated": "2026-12-21",
     "featuredCard": "Swordsoul Supreme Sovereign - Chengying",
     "skill": {
       "name": "Intertwining Memories",
@@ -18587,9 +18587,15 @@
         "creator": "PaeppTricks",
         "language": "English",
         "url": "https://www.youtube.com/watch?v=cwwwgH0erus"
+      },
+      {
+        "title": "What an Intense Duel! Swordsoul Deck Faces Horus in a Battle Full of Powerful Combos! (battle only, four replays, no commentary)",
+        "creator": "Zetafit Gaming - Master Duel Links",
+        "language": "No commentary",
+        "url": "https://www.youtube.com/watch?v=GVRcdCBkqI8"
       }
     ],
-    "gamePlan": "A Synchro deck with two builds, both on the skill Intertwining Memories. Sorem plays 20 cards: on turn one you make Chengying, Chixiao and Adamancipator Risen - Dragite with Blackout Set, and on turn two you add Fallen of Albaz with Super Polymerization. PaeppTricks' Swordsoul Icejade build plays 25 cards: it adds Icejade Ran Aegirine for a second Level 10 Synchro (Icejade Gymir Aegirine) and uses Crimson Dragon to bring out Crystal Clear Wing Synchro Dragon, ending on up to four Synchro Monsters plus Blackout. Choose the build in the play guide.",
+    "gamePlan": "A Synchro deck with two builds, both on the skill Intertwining Memories. Sorem plays 20 cards: on turn one you make Chengying, Chixiao and Adamancipator Risen - Dragite with Blackout Set, and on turn two you add Fallen of Albaz with Super Polymerization. PaeppTricks' Swordsoul Icejade build plays 25 cards: it adds Icejade Ran Aegirine for a second Level 10 Synchro (Icejade Gymir Aegirine) and uses Crimson Dragon to bring out Crystal Clear Wing Synchro Dragon, ending on up to four Synchro Monsters plus Blackout. Choose the build in the play guide. A third build, Zetafit Gaming's Swordsoul Albaz list, plays 23 cards with three Fallen of Albaz and three Forbidden Droplet, and uses Ecclesia into Albaz into Mirrorjade to clear a negate when it goes second. It is a battle-only video, so the reasons for each step are our reading.",
     "strengths": [
       "A very strong turn one: three Synchro Monsters (a monster negate, a Spell/Trap negate and a banish engine) with Blackout Set.",
       "Turn two is also strong: Ecclesia is a free Special Summon when the opponent has monsters, and Fallen of Albaz with Super Polymerization in response beats a single negate.",
@@ -18794,6 +18800,24 @@
         "role": "payoff",
         "copies": 1,
         "note": "Swordsoul Icejade build. Level 10 WATER Synchro. Quick Effect: your face-up monsters cannot be destroyed or banished by the opponent's card effects this turn; if you used it in response to a card of theirs, you can also banish the cards with that name on their field and in their Graveyard. Against a Field Spell such as Icejade Cradle he says to use this rather than Wing's negate, because negating the activation lets them activate another copy."
+      },
+      {
+        "name": "The Abyss Dragon Swordsoul",
+        "role": "extender",
+        "copies": 2,
+        "note": "Zetafit plays 2. It cannot be Summoned from the hand on its own: a Wyrm monster effect sends it to the Graveyard (Swordsoul of Taia does it when it is Synchro material), then whenever a monster is banished it comes back from the Graveyard and banishes a Field Spell and an opponent monster. In his turn-one replay it came back on the opponent's turn the moment Chengying banished a card."
+      },
+      {
+        "name": "Titaniklad the Ash Dragon",
+        "role": "payoff",
+        "copies": 1,
+        "note": "Zetafit's third Fusion Monster (Fallen of Albaz + a monster with 2500 or more ATK). It is on his deck screen but never used in the four replays, and Mirrorjade can send it to the Graveyard as its cost."
+      },
+      {
+        "name": "Draco Berserker of the Tenyi",
+        "role": "removal",
+        "copies": 1,
+        "note": "Level 8 Synchro Monster in Zetafit's Extra Deck (the text on his deck screen is read). It is not used in the four replays."
       }
     ],
     "synergies": [
@@ -20407,6 +20431,613 @@
         "chainNotes": "Going to Crimson Dragon and Wing first is what keeps the attack safe: even with Nibiru in their hand, Wing stays on the field.",
         "endBoard": "The duel is won on turn two with Crystal Clear Wing and Mo Ye.",
         "weakSpots": "It used a lot of good cards at once: two Ecclesia, Emergence and the skill. Which card Taia banished is not shown clearly. If the opponent can answer Wing with a Spell or Trap, its negate must still be free."
+      },
+      {
+        "id": "zetafit-turn-1-vs-horus",
+        "title": "Turn 1 (replay vs Horus / Zombie World): Chixiao, Chengying and Dragite with Forbidden Droplet Set",
+        "build": "zetafit",
+        "choice": "Going first",
+        "hand": [
+          "The Golden Swordsoul",
+          "Swordsoul of Taia",
+          "The Golden Swordsoul",
+          "Swordsoul Sacred Summit"
+        ],
+        "requires": {
+          "turn": "first",
+          "hand": [
+            "The Golden Swordsoul",
+            "Swordsoul of Taia",
+            "Swordsoul Sacred Summit"
+          ]
+        },
+        "skillPlan": {
+          "uses": true,
+          "note": "Effect 2 first: reveal The Golden Swordsoul (it mentions Fallen of Albaz) and add Swordsoul of Mo Ye and Swordsoul Emergence. In the replay the skill is used once, at the start of the turn."
+        },
+        "start": {
+          "hand": [
+            "The Golden Swordsoul",
+            "Swordsoul of Taia",
+            "The Golden Swordsoul",
+            "Swordsoul Sacred Summit"
+          ],
+          "note": "His opening hand going first, read from the hand frame at 7:36 (4 cards, no draw)."
+        },
+        "steps": [
+          {
+            "type": "skill",
+            "skill": "Intertwining Memories",
+            "when": "First thing in your turn (effect 2)",
+            "needs": "Reveal The Golden Swordsoul.",
+            "gives": "Add Swordsoul of Mo Ye and Swordsoul Emergence from your Deck.",
+            "used": true,
+            "reason": "The skill finds Mo Ye, the Normal Summon that starts the whole turn.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=GVRcdCBkqI8",
+              "timestamp": "7:31"
+            },
+            "moves": [
+              {
+                "card": "Swordsoul of Mo Ye",
+                "from": "deck",
+                "to": "hand"
+              },
+              {
+                "card": "Swordsoul Emergence",
+                "from": "deck",
+                "to": "hand"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Swordsoul of Mo Ye",
+            "action": "normal-summon",
+            "reason": "Normal Summon Swordsoul of Mo Ye, reveal The Golden Swordsoul from your hand, and Special Summon a Swordsoul Token (Level 4 Tuner).",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=GVRcdCBkqI8",
+              "timestamp": "7:37"
+            },
+            "moves": [
+              {
+                "card": "Swordsoul of Mo Ye",
+                "from": "hand",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Swordsoul Grandmaster - Chixiao",
+            "action": "special-summon",
+            "reason": "Synchro Summon Chixiao (Level 8) with Mo Ye (4) and the Token (4). Mo Ye, sent to the Graveyard as material, can draw a card.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=GVRcdCBkqI8",
+              "timestamp": "7:40"
+            },
+            "moves": [
+              {
+                "card": "Swordsoul of Mo Ye",
+                "from": "monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Swordsoul Grandmaster - Chixiao",
+                "from": "extra-deck",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Swordsoul of Mo Ye",
+            "action": "activate",
+            "reason": "Mo Ye's Graveyard effect draws 1 card: Forbidden Droplet, which he Sets at the end of the turn.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=GVRcdCBkqI8",
+              "timestamp": "7:42"
+            },
+            "moves": [
+              {
+                "card": "Forbidden Droplet",
+                "from": "deck",
+                "to": "hand"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Swordsoul Grandmaster - Chixiao",
+            "action": "activate",
+            "reason": "Chixiao was Synchro Summoned, so add a Swordsoul card from the Deck to your hand: Swordsoul Strategist Longyuan.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=GVRcdCBkqI8",
+              "timestamp": "7:43"
+            },
+            "moves": [
+              {
+                "card": "Swordsoul Strategist Longyuan",
+                "from": "deck",
+                "to": "hand"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Swordsoul Strategist Longyuan",
+            "action": "special-summon",
+            "reason": "Discard Swordsoul of Taia (Sacred Summit brings it back later) to Special Summon Longyuan from your hand, then a second Token.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=GVRcdCBkqI8",
+              "timestamp": "8:02"
+            },
+            "moves": [
+              {
+                "card": "Swordsoul of Taia",
+                "from": "hand",
+                "to": "graveyard"
+              },
+              {
+                "card": "Swordsoul Strategist Longyuan",
+                "from": "hand",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Swordsoul Supreme Sovereign - Chengying",
+            "action": "special-summon",
+            "reason": "Synchro Summon Chengying (Level 10) with Longyuan (6) and the Token (4). Longyuan, sent to the Graveyard as material, deals 600 damage (the opponent is at 3400).",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=GVRcdCBkqI8",
+              "timestamp": "8:04"
+            },
+            "moves": [
+              {
+                "card": "Swordsoul Strategist Longyuan",
+                "from": "monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Swordsoul Supreme Sovereign - Chengying",
+                "from": "extra-deck",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Swordsoul Sacred Summit",
+            "action": "activate",
+            "reason": "Special Summon Swordsoul of Taia from the Graveyard.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=GVRcdCBkqI8",
+              "timestamp": "8:10"
+            },
+            "moves": [
+              {
+                "card": "Swordsoul Sacred Summit",
+                "from": "hand",
+                "to": "graveyard"
+              },
+              {
+                "card": "Swordsoul of Taia",
+                "from": "graveyard",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Swordsoul of Taia",
+            "action": "activate",
+            "reason": "Banish Swordsoul Sacred Summit from your Graveyard to Special Summon a third Token.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=GVRcdCBkqI8",
+              "timestamp": "8:12"
+            },
+            "moves": [
+              {
+                "card": "Swordsoul Sacred Summit",
+                "from": "graveyard",
+                "to": "banished"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Adamancipator Risen - Dragite",
+            "action": "special-summon",
+            "reason": "Synchro Summon Dragite (Level 8) with Taia (4) and the Token (4). Dragite is the Spell/Trap negate.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=GVRcdCBkqI8",
+              "timestamp": "8:16"
+            },
+            "moves": [
+              {
+                "card": "Swordsoul of Taia",
+                "from": "monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Adamancipator Risen - Dragite",
+                "from": "extra-deck",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Swordsoul of Taia",
+            "action": "activate",
+            "reason": "Taia was sent to the Graveyard as Synchro material, so send a Swordsoul or Wyrm monster from your Deck to the Graveyard: The Abyss Dragon Swordsoul. It comes back on the opponent's turn.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=GVRcdCBkqI8",
+              "timestamp": "8:17"
+            },
+            "moves": [
+              {
+                "card": "The Abyss Dragon Swordsoul",
+                "from": "deck",
+                "to": "graveyard"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Forbidden Droplet",
+            "action": "set",
+            "reason": "Set Forbidden Droplet and pass with three Synchro Monsters.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=GVRcdCBkqI8",
+              "timestamp": "8:19"
+            },
+            "moves": [
+              {
+                "card": "Forbidden Droplet",
+                "from": "hand",
+                "to": "spell-trap-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Adamancipator Risen - Dragite",
+            "action": "activate",
+            "reason": "On the opponent's turn they activate King's Sarcophagus. Dragite negates it and destroys it.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=GVRcdCBkqI8",
+              "timestamp": "8:30"
+            },
+            "moves": []
+          },
+          {
+            "type": "card",
+            "card": "The Abyss Dragon Swordsoul",
+            "action": "special-summon",
+            "reason": "The opponent banishes cards for Zombie World, so Chengying banishes a card from each side (Zombie World and Hapi, Guidance of Horus). A banished monster brings The Abyss Dragon Swordsoul back from the Graveyard. The opponent surrendered at about 8:44.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=GVRcdCBkqI8",
+              "timestamp": "8:38"
+            },
+            "moves": [
+              {
+                "card": "The Abyss Dragon Swordsoul",
+                "from": "graveyard",
+                "to": "monster-zone"
+              }
+            ]
+          }
+        ],
+        "chainNotes": "The opponent (a Horus deck with Zombie World) used Precious Cards of the Dark, Necroworld Banshee, Imsety and King's Sarcophagus on their turn. Dragite stopped the Sarcophagus, Chengying's banish took their Zombie World and Hapi, and they surrendered.",
+        "endBoard": "Chixiao, Chengying and Dragite, with Forbidden Droplet Set, The Abyss Dragon Swordsoul back on the field, and a Golden Swordsoul and Swordsoul Emergence in hand.",
+        "weakSpots": "Our reading, not the creator's: the whole turn depends on Mo Ye and the Normal Summon, so a hand without a way to reveal or search Mo Ye is slower. While a Token is on your field you can only Special Summon Synchro Monsters from your Extra Deck, so the Fusion line below has to wait."
+      },
+      {
+        "id": "zetafit-turn-2-vs-horus",
+        "title": "Turn 2 (replay vs Horus): Ecclesia into Albaz into Mirrorjade, then Chixiao and Chengying",
+        "build": "zetafit",
+        "choice": "Going second",
+        "hand": [
+          "The Golden Swordsoul",
+          "Swordsoul Strategist Longyuan",
+          "Forbidden Droplet"
+        ],
+        "requires": {
+          "turn": "second",
+          "hand": [
+            "The Golden Swordsoul",
+            "Swordsoul Strategist Longyuan",
+            "Forbidden Droplet"
+          ]
+        },
+        "skillPlan": {
+          "uses": true,
+          "note": "Effect 2 first: reveal The Golden Swordsoul and add Incredible Ecclesia and Swordsoul of Mo Ye. (He used it the same way in the going-second replay that he lost, at about 9:55.)"
+        },
+        "start": {
+          "hand": [
+            "The Golden Swordsoul",
+            "Swordsoul Strategist Longyuan",
+            "Forbidden Droplet",
+            "Unknown card",
+            "Unknown card"
+          ],
+          "note": "The opponent went first and built Number 90: Galaxy-Eyes Photon Lord and Number 68: Sanaphond the Sky Prison. The cards named here are the ones the log shows he used; the rest of his hand is not readable."
+        },
+        "steps": [
+          {
+            "type": "skill",
+            "skill": "Intertwining Memories",
+            "when": "First thing in your turn (effect 2)",
+            "needs": "Reveal The Golden Swordsoul.",
+            "gives": "Add Incredible Ecclesia and Swordsoul of Mo Ye from your Deck.",
+            "used": true,
+            "reason": "Ecclesia is a free Special Summon here because the opponent has more monsters, and Mo Ye starts the Synchro chain.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=GVRcdCBkqI8",
+              "timestamp": "1:36"
+            },
+            "moves": [
+              {
+                "card": "Incredible Ecclesia, the Virtuous",
+                "from": "deck",
+                "to": "hand"
+              },
+              {
+                "card": "Swordsoul of Mo Ye",
+                "from": "deck",
+                "to": "hand"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Incredible Ecclesia, the Virtuous",
+            "action": "special-summon",
+            "reason": "Special Summon Ecclesia from your hand in Defense Position. This works because the opponent controls more monsters than you.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=GVRcdCBkqI8",
+              "timestamp": "1:40"
+            },
+            "moves": [
+              {
+                "card": "Incredible Ecclesia, the Virtuous",
+                "from": "hand",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Incredible Ecclesia, the Virtuous",
+            "action": "activate",
+            "reason": "Quick Effect: Tribute Ecclesia to Special Summon Fallen of Albaz in Attack Position. The opponent answers with Number 90: Galaxy-Eyes Photon Lord, which detaches a material to negate a monster effect.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=GVRcdCBkqI8",
+              "timestamp": "1:43"
+            },
+            "moves": [
+              {
+                "card": "Incredible Ecclesia, the Virtuous",
+                "from": "monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Fallen of Albaz",
+                "from": "deck",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Forbidden Droplet",
+            "action": "activate",
+            "reason": "In response, Forbidden Droplet: send The Golden Swordsoul from your hand as the cost and negate the Photon Lord. Our reading: this is why Albaz's effect resolves.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=GVRcdCBkqI8",
+              "timestamp": "1:44"
+            },
+            "moves": [
+              {
+                "card": "Forbidden Droplet",
+                "from": "hand",
+                "to": "graveyard"
+              },
+              {
+                "card": "The Golden Swordsoul",
+                "from": "hand",
+                "to": "graveyard"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Mirrorjade the Iceblade Dragon",
+            "action": "special-summon",
+            "reason": "Fallen of Albaz discards 1 card and Fusion Summons Mirrorjade (Fallen of Albaz + the opponent's Number 68: Sanaphond the Sky Prison; the Xyz materials under it go to the Graveyard).",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=GVRcdCBkqI8",
+              "timestamp": "1:46"
+            },
+            "moves": [
+              {
+                "card": "Fallen of Albaz",
+                "from": "monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Mirrorjade the Iceblade Dragon",
+                "from": "extra-deck",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Mirrorjade the Iceblade Dragon",
+            "action": "activate",
+            "reason": "Quick Effect: send a Fusion Monster that lists Fallen of Albaz (one of Zetafit's other Fusions, the card is not readable) from the Extra Deck to the Graveyard and banish Number 90: Galaxy-Eyes Photon Lord, the card that negated your effects.",
+            "confidence": "medium",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=GVRcdCBkqI8",
+              "timestamp": "1:50"
+            },
+            "moves": []
+          },
+          {
+            "type": "card",
+            "card": "Swordsoul of Mo Ye",
+            "action": "normal-summon",
+            "reason": "Normal Summon Mo Ye, reveal a Swordsoul card from your hand, and Special Summon a Token. Only Synchro Monsters can come from the Extra Deck from now on, which is why Mirrorjade went first.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=GVRcdCBkqI8",
+              "timestamp": "1:51"
+            },
+            "moves": [
+              {
+                "card": "Swordsoul of Mo Ye",
+                "from": "hand",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Swordsoul Grandmaster - Chixiao",
+            "action": "special-summon",
+            "reason": "Synchro Summon Chixiao with Mo Ye and the Token. Chixiao adds Swordsoul of Taia; Mo Ye's Graveyard effect draws a card (the draw looks like Swordsoul Blackout).",
+            "confidence": "medium",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=GVRcdCBkqI8",
+              "timestamp": "1:54"
+            },
+            "moves": [
+              {
+                "card": "Swordsoul of Mo Ye",
+                "from": "monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Swordsoul Grandmaster - Chixiao",
+                "from": "extra-deck",
+                "to": "monster-zone"
+              },
+              {
+                "card": "Swordsoul of Taia",
+                "from": "deck",
+                "to": "hand"
+              },
+              {
+                "card": "Swordsoul Blackout",
+                "from": "deck",
+                "to": "hand"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Swordsoul Strategist Longyuan",
+            "action": "special-summon",
+            "reason": "Discard Swordsoul of Taia to Special Summon Longyuan from your hand, then a Token.",
+            "confidence": "medium",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=GVRcdCBkqI8",
+              "timestamp": "2:03"
+            },
+            "moves": [
+              {
+                "card": "Swordsoul of Taia",
+                "from": "hand",
+                "to": "graveyard"
+              },
+              {
+                "card": "Swordsoul Strategist Longyuan",
+                "from": "hand",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Swordsoul Supreme Sovereign - Chengying",
+            "action": "special-summon",
+            "reason": "Synchro Summon Chengying (Level 10) with Longyuan and the Token. Longyuan deals 600 damage (the opponent goes to 3400).",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=GVRcdCBkqI8",
+              "timestamp": "2:09"
+            },
+            "moves": [
+              {
+                "card": "Swordsoul Strategist Longyuan",
+                "from": "monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Swordsoul Supreme Sovereign - Chengying",
+                "from": "extra-deck",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Swordsoul Blackout",
+            "action": "set",
+            "reason": "Set Swordsoul Blackout.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=GVRcdCBkqI8",
+              "timestamp": "2:15"
+            },
+            "moves": [
+              {
+                "card": "Swordsoul Blackout",
+                "from": "hand",
+                "to": "spell-trap-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Swordsoul Grandmaster - Chixiao",
+            "action": "attack",
+            "reason": "Attack. The opponent's Photon Jumper is Special Summoned when you attack directly, and the turn ends with Chixiao, Chengying and Mirrorjade on your side.",
+            "confidence": "medium",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=GVRcdCBkqI8",
+              "timestamp": "2:18"
+            },
+            "moves": []
+          }
+        ],
+        "chainNotes": "The opponent built Number 90 and Number 68 on turn one, then answered Ecclesia's effect with the Photon Lord. On their turn 3 they Tributed Chengying and Mirrorjade for Lava Golem and played Imsety, Hapi and Duamutef; Zetafit still won on turn 4 (not modeled here).",
+        "endBoard": "Chixiao, Chengying and Mirrorjade the Iceblade Dragon, with Swordsoul Blackout Set.",
+        "weakSpots": "Our reading, not the creator's: this line spends Forbidden Droplet early to stop the Photon Lord, so you cannot answer a second negate. The opponent's Lava Golem Tributes your best monsters on their turn, as happened here and in the going-second replay he lost. The video's fourth duel (going second, 8:48) used almost the same turn and was lost on the opponent's turn 5."
       }
     ],
     "videoLists": [
@@ -20605,6 +21236,98 @@
             "count": 1
           }
         ]
+      },
+      {
+        "id": "zetafit",
+        "title": "What an Intense Duel! Swordsoul Deck Faces Horus in a Battle Full of Powerful Combos!",
+        "creator": "Zetafit Gaming - Master Duel Links",
+        "url": "https://www.youtube.com/watch?v=GVRcdCBkqI8",
+        "playName": "Swordsoul Albaz · Zetafit",
+        "playNote": "A 23-card list with three Fallen of Albaz, The Abyss Dragon Swordsoul and three Forbidden Droplet. Battle-only video: the plays are read from the replays, with no commentary.",
+        "main": [
+          {
+            "name": "Incredible Ecclesia, the Virtuous",
+            "count": 1
+          },
+          {
+            "name": "Fallen of Albaz",
+            "count": 3
+          },
+          {
+            "name": "The Abyss Dragon Swordsoul",
+            "count": 2
+          },
+          {
+            "name": "Swordsoul Strategist Longyuan",
+            "count": 2
+          },
+          {
+            "name": "Swordsoul of Taia",
+            "count": 1
+          },
+          {
+            "name": "Swordsoul of Mo Ye",
+            "count": 2
+          },
+          {
+            "name": "The Golden Swordsoul",
+            "count": 2
+          },
+          {
+            "name": "Forbidden Droplet",
+            "count": 3
+          },
+          {
+            "name": "Swordsoul Emergence",
+            "count": 3
+          },
+          {
+            "name": "Swordsoul Sacred Summit",
+            "count": 3
+          },
+          {
+            "name": "Swordsoul Blackout",
+            "count": 1
+          }
+        ],
+        "extra": [
+          {
+            "name": "Mirrorjade the Iceblade Dragon",
+            "count": 1
+          },
+          {
+            "name": "Titaniklad the Ash Dragon",
+            "count": 1
+          },
+          {
+            "name": "Albion the Branded Dragon",
+            "count": 1
+          },
+          {
+            "name": "Swordsoul Sinister Sovereign - Qixing Longyuan",
+            "count": 1
+          },
+          {
+            "name": "Draco Berserker of the Tenyi",
+            "count": 1
+          },
+          {
+            "name": "Baxia, Brightness of the Yang Zing",
+            "count": 1
+          },
+          {
+            "name": "Swordsoul Supreme Sovereign - Chengying",
+            "count": 1
+          },
+          {
+            "name": "Adamancipator Risen - Dragite",
+            "count": 1
+          },
+          {
+            "name": "Swordsoul Grandmaster - Chixiao",
+            "count": 1
+          }
+        ]
       }
     ],
     "buildDifferences": [
@@ -20612,31 +21335,43 @@
         "topic": "Size",
         "a": "Sorem plays 20 cards, so the skill and your key cards show up often.",
         "b": "PaeppTricks plays 25 cards to fit the Icejade, Crimson Dragon and staple cards.",
-        "why": "The smaller list is steadier. The bigger list has a stronger board when it comes together."
+        "why": "The smaller list is steadier. The bigger list has a stronger board when it comes together.",
+        "c": "Zetafit plays 23 cards."
       },
       {
         "topic": "Turn one",
         "a": "Chengying, Chixiao and Adamancipator Risen - Dragite, with Blackout Set.",
         "b": "Crystal Clear Wing, Gymir Aegirine and Chengying, plus Chixiao brought back with Sacred Summit, with Blackout Set.",
-        "why": "Wing takes over the Spell/Trap negate and Gymir Aegirine protects the board."
+        "why": "Wing takes over the Spell/Trap negate and Gymir Aegirine protects the board.",
+        "c": "Chixiao, Chengying and Dragite, with a Forbidden Droplet Set (no Blackout in that hand)."
       },
       {
         "topic": "Cards from outside the engine",
         "a": "2 Forbidden Droplet and Super Polymerization.",
         "b": "3 Spiritualism, 1 Lightning Storm and 1 Droll & Lock Bird.",
-        "why": "Sorem breaks boards by fusing the opponent's monsters away. PaeppTricks removes their Spells and Traps."
+        "why": "Sorem breaks boards by fusing the opponent's monsters away. PaeppTricks removes their Spells and Traps.",
+        "c": "3 Forbidden Droplet and nothing else: no Super Polymerization."
       },
       {
         "topic": "Swordsoul copies",
         "a": "3 Taia, 1 Mo Ye, 1 Longyuan.",
         "b": "1 Taia, 3 Mo Ye, 2 Longyuan.",
-        "why": "PaeppTricks wants Mo Ye in hand to discard for Ran Aegirine."
+        "why": "PaeppTricks wants Mo Ye in hand to discard for Ran Aegirine.",
+        "c": "1 Taia, 2 Mo Ye, 2 Longyuan, 2 The Abyss Dragon Swordsoul."
       },
       {
         "topic": "Extra Deck",
         "a": "Adamancipator Risen - Dragite, Khaos Starsource Dragon and Starving Venom Fusion Dragon.",
         "b": "Crimson Dragon, Crystal Clear Wing and Icejade Gymir Aegirine instead.",
-        "why": "The Icejade build gives up two Super Polymerization targets for its new Synchros."
+        "why": "The Icejade build gives up two Super Polymerization targets for its new Synchros.",
+        "c": "Fusions Mirrorjade, Titaniklad and Albion, plus six Synchros: Chengying, Chixiao, Dragite, Baxia, Qixing Longyuan and Draco Berserker."
+      },
+      {
+        "topic": "Fallen of Albaz",
+        "a": "1 copy, plus Ecclesia to reach it.",
+        "b": "1 copy.",
+        "c": "3 copies: Zetafit goes second with Ecclesia into Albaz into Mirrorjade to remove a negate first.",
+        "why": "Zetafit uses Albaz as a go-second tool; the other two builds mostly use it as a Fusion extra."
       }
     ]
   },
@@ -20644,7 +21379,7 @@
     "deck": "Vaalmonica",
     "format": "speed",
     "status": "verified",
-    "updated": "2026-11-14",
+    "updated": "2026-12-21",
     "featuredCard": "Angello Vaalmonica",
     "skill": {
       "name": "Whispers of Good and Evil",
@@ -20672,7 +21407,7 @@
         "url": "https://www.youtube.com/watch?v=fVOyz1DIUcw"
       }
     ],
-    "gamePlan": "A Pendulum control deck with a very small engine. The skill adds Pendulum Zones, and almost every Vaalmonica Spell/Trap has two effects: one gains LP (a Resonance Counter on Angello, the Fairy Scale) and one costs LP (a counter on Dimonno, the Fiend Scale). With 3 counters on a Scale you can Link Summon the Link-1 of that type, the Field Spell steals a monster on the 3rd counter, and the monsters of the opponent lose 100 ATK per counter. The idea of both lists is to pass turn one with only one monster on the field (so Lava Golem and Mothsphere cannot hit you), with the interaction in the traps, the Scales and the Link-1, and to use Lava Golem and the skill's draw to break the opponent's board on turn two.",
+    "gamePlan": "BANLIST WARNING: both builds below play more Limit 1 cards than the game allows. Duel Links limits are shared: \"Limit 1\" means 1 card in total from the whole Limit 1 list, not 1 of each. YRalps' list has Vaalmonica Followed Rhythm (Limit 1 since October 8, 2026) and Gallant Granite (Limit 1 since February 2026): you can play only one. His first going-first line uses both. IgnisterPRC's list has Followed Rhythm, Dimensional Fissure (Limit 1 since October 8, 2026) and Abyss Dweller (Limit 1 since November 2025): you can play only one of the three, and his Dimensional Fissure line needs Fissure. The creator has not suggested replacements, and I have not invented any. A Pendulum control deck with a very small engine. The skill adds Pendulum Zones, and almost every Vaalmonica Spell/Trap has two effects: one gains LP (a Resonance Counter on Angello, the Fairy Scale) and one costs LP (a counter on Dimonno, the Fiend Scale). With 3 counters on a Scale you can Link Summon the Link-1 of that type, the Field Spell steals a monster on the 3rd counter, and the monsters of the opponent lose 100 ATK per counter. The idea of both lists is to pass turn one with only one monster on the field (so Lava Golem and Mothsphere cannot hit you), with the interaction in the traps, the Scales and the Link-1, and to use Lava Golem and the skill's draw to break the opponent's board on turn two.",
     "strengths": [
       "Turn one passes with a single monster: Lava Golem and Mothsphere do nothing, and an opponent who holds Lava Golem has a dead card.",
       "The interaction is spread out: a counter trap, traps that destroy a Spell/Trap, return a monster or negate a monster, the Scales' effects, Zebufera copying a trap on the opponent's turn and the Field Spell stealing a monster.",
@@ -20740,7 +21475,7 @@
         "name": "Vaalmonica Followed Rhythm",
         "role": "removal",
         "copies": 1,
-        "note": "Trap. Needs a Vaalmonica monster to activate and resolve. Gain 500 LP and destroy a Spell/Trap, or take 250 damage and return a monster to the hand: both without targeting. With a Vaalmonica Link Monster you apply both, and you put a counter on both Pendulum Zones. It became Limited 1 on 2026-09-28, after IgnisterPRC's video; both lists already played 1."
+        "note": "Trap. Needs a Vaalmonica monster to activate and resolve. Gain 500 LP and destroy a Spell/Trap, or take 250 damage and return a monster to the hand: both without targeting. With a Vaalmonica Link Monster you apply both, and you put a counter on both Pendulum Zones. It became Limited 1 on 2026-09-28, after IgnisterPRC's video; both lists already played 1. Limit 1 now, like Gallant Granite, Dimensional Fissure and Abyss Dweller: you can play only one card from that list."
       },
       {
         "name": "Vaalmonica Chosen Melody",
@@ -20788,7 +21523,7 @@
         "name": "Dimensional Fissure",
         "role": "removal",
         "copies": 1,
-        "note": "IgnisterPRC's protection against hand traps: with it face-up, anything sent to the Graveyard is banished, so D.D. Crow, Effect Veiler and Droll & Lock Bird (which are sent to the GY as cost) cannot be activated. He says it is the biggest counter of the deck against Droll & Lock Bird, and that you should activate it first. It also stops Selettrice returning, Creation, and the Spell recycling, so you discard other cards. Limited to 1 since 2026-09-28."
+        "note": "IgnisterPRC's protection against hand traps: with it face-up, anything sent to the Graveyard is banished, so D.D. Crow, Effect Veiler and Droll & Lock Bird (which are sent to the GY as cost) cannot be activated. He says it is the biggest counter of the deck against Droll & Lock Bird, and that you should activate it first. It also stops Selettrice returning, Creation, and the Spell recycling, so you discard other cards. Limited to 1 since 2026-09-28. Limit 1 now, like Vaalmonica Followed Rhythm and Abyss Dweller: you can play only one of the three."
       },
       {
         "name": "Duralume, Vaalmonican Heathen Hallow",
@@ -20818,7 +21553,7 @@
         "name": "Gallant Granite",
         "role": "extender",
         "copies": 1,
-        "note": "YRalps' Rank 4 Xyz (Level 4 x2). It adds a Rock monster to your hand, and that is how he fetches Nibiru: it keeps only one monster on the field and makes a second Xyz or Link possible. It is Limited 1."
+        "note": "YRalps' Rank 4 Xyz (Level 4 x2). It adds a Rock monster to your hand, and that is how he fetches Nibiru: it keeps only one monster on the field and makes a second Xyz or Link possible. It is Limited 1. Limit 1 now, like Vaalmonica Followed Rhythm: you can play only one of the two."
       },
       {
         "name": "Knightmare Phoenix",
@@ -20842,7 +21577,7 @@
         "name": "Abyss Dweller",
         "role": "extender",
         "copies": 1,
-        "note": "IgnisterPRC's Rank 4 Xyz (medium confidence on the name: the deck screen shows a Limited 1 UR Rank 4 with dark blue art, which matches Abyss Dweller). It stops the opponent from activating effects in their Graveyard for a turn. He does not use it in the replays."
+        "note": "IgnisterPRC's Rank 4 Xyz (medium confidence on the name: the deck screen shows a Limited 1 UR Rank 4 with dark blue art, which matches Abyss Dweller). It stops the opponent from activating effects in their Graveyard for a turn. He does not use it in the replays. Limit 1 now, like Vaalmonica Followed Rhythm and Dimensional Fissure: you can play only one of the three."
       },
       {
         "name": "Number 80: Rhapsody in Berserk",
@@ -21385,7 +22120,7 @@
         ],
         "chainNotes": "What stays: Zebufera (protected), Ereditare (counter trap), Followed Rhythm (it can apply both effects because you control a Link), Chosen Melody in the Graveyard (Zebufera copies it on the opponent's turn), Nibiru in hand and the Pendulum effect of Angello. The opponent (Destiny HERO) used Doom Lord, then Forbidden Droplet on the Link-1, and the replay shows the line holding. YRalps says the weak point is a fifth Summon, because Nibiru would hit you too.",
         "endBoard": "Zebufera on the field, the Field Spell and both Scales (Angello and Dimonno) in the Pendulum Zones with 3 and 2 counters, Ereditare and Followed Rhythm Set, Chosen Melody in the Graveyard and Nibiru in your hand.",
-        "weakSpots": "The deck takes every hand trap: D.D. Crow on Selettrice's return, Effect Veiler on her Normal Summon, Droll & Lock Bird on the whole thing, Ghost Belle on a Pendulum Summon. YRalps says 80% of his losses were to Droll & Lock Bird, and takes a second Selettrice with the skill to be able to continue. Counters are not simulated on the board."
+        "weakSpots": "The deck takes every hand trap: D.D. Crow on Selettrice's return, Effect Veiler on her Normal Summon, Droll & Lock Bird on the whole thing, Ghost Belle on a Pendulum Summon. YRalps says 80% of his losses were to Droll & Lock Bird, and takes a second Selettrice with the skill to be able to continue. Counters are not simulated on the board. This line uses both Vaalmonica Followed Rhythm and Gallant Granite, which are both Limit 1 now, so it cannot be played exactly as in the video."
       },
       {
         "id": "yralps-t2-therion-lava-golem",
@@ -22597,7 +23332,7 @@
         ],
         "chainNotes": "He says Fissure's job in this deck is to protect against hand traps: the maximum counter of Vaalmonica is Droll & Lock Bird, and with Fissure the opponent cannot discard it. The cost: Selettrice and Creation do not come back, and you must not send cards to the Graveyard first.",
         "endBoard": "Zebufera, Dimensional Fissure and two Set cards, with the Scales in the Pendulum Zones.",
-        "weakSpots": "If you use Selettrice's discard before Fissure you take a hand trap. Fissure also banishes your own Spells and Traps used as materials, so you lose the Graveyard recursion. Dimensional Fissure became Limited 1 on 2026-09-28. The line is told by the creator and read from the captions."
+        "weakSpots": "If you use Selettrice's discard before Fissure you take a hand trap. Fissure also banishes your own Spells and Traps used as materials, so you lose the Graveyard recursion. Dimensional Fissure became Limited 1 on 2026-09-28. The line is told by the creator and read from the captions. Dimensional Fissure is Limit 1 now, like Vaalmonica Followed Rhythm and Abyss Dweller from the same list: if you play Fissure, play neither of them."
       },
       {
         "id": "ignister-t2-steal",

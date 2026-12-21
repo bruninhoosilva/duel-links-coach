@@ -2,7 +2,7 @@
 
 > Generated from the guide file by `npm run docs:decks`. Do not edit by hand: change `guides/vaalmonica.json` and regenerate. Caveats that are not in the data live in [known-issues.md](known-issues.md).
 
-- Status: **verified**, last updated 2026-11-14
+- Status: **verified**, last updated 2026-12-21
 - Format: speed
 - Guide file: `guides/vaalmonica.json`
 - Skill: **Whispers of Good and Evil**

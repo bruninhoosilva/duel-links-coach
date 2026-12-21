@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T14:08:49.573Z",
+  "generatedAt": "2026-12-21T22:20:18.313Z",
   "dataFetchedAt": "2026-11-02T14:02:14.478Z",
   "decks": [
     {
@@ -255,7 +255,7 @@
       "name": "Shining Sarcophagus",
       "format": "speed",
       "status": "verified",
-      "updated": "2026-10-19",
+      "updated": "2026-12-21",
       "skill": "Light the Way to the Future",
       "scenarios": 2,
       "stats": {
@@ -275,9 +275,9 @@
       "name": "Swordsoul",
       "format": "speed",
       "status": "verified",
-      "updated": "2026-12-10",
+      "updated": "2026-12-21",
       "skill": "Intertwining Memories",
-      "scenarios": 4,
+      "scenarios": 6,
       "stats": {
         "decks": 9,
         "totalDecks": 612,
@@ -295,7 +295,7 @@
       "name": "Vaalmonica",
       "format": "speed",
       "status": "verified",
-      "updated": "2026-11-14",
+      "updated": "2026-12-21",
       "skill": "Whispers of Good and Evil",
       "scenarios": 6,
       "stats": {

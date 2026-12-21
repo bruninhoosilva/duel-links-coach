@@ -83,6 +83,7 @@ Skill step: `{ "type": "skill", "skill": "Name", "when": "...", "needs": "...", 
 ```
 - Each entry needs `id` (unique), `title` (the video's name, used in "Build N (title)") and the lists. Counts are 1 to 3; at most 30 main and 9 Extra Deck cards.
 - Effects on the site: the Deck lists tab opens with one chip per video, named **"From Video - Creator"**; the play guide starts with the deck-version and situation chooser (`playName` and `playNote` on each `videoLists` entry give the chip its short name, for example "Ignister · pure Mathmech", and a one-line description; without `playName` the chip reads "Build N (video title)"); the Alternatives tab opens with "Two builds, two videos" (written comparison from `buildDifferences` plus an automatic table of every card whose count differs).
+- Three or more videos work the same way: add one `videoLists` entry per video and a `c` (then `d`, `e`, `f`) text column to each `buildDifferences` row; the Alternatives tab and the deck page get one column per build (the Swordsoul guide has three).
 - A guide built from one video uses `videoList` (same shape without `id`/`title`); it shows as one "From Video - Creator" chip.
 
 ## Checking a guide

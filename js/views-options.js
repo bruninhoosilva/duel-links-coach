@@ -15,37 +15,42 @@ const countsOf = (list) => {
 };
 const sizeOf = (entries = []) => entries.reduce((n, e) => n + e.count, 0);
 
-// Two builds from two videos side by side: who plays what, what changes and exactly which cards differ.
+// Several builds from several videos side by side: who plays what, what changes and exactly which cards differ.
+// buildDifferences rows name the builds by letter: a is the first video, b the second, c the third...
+const NUMBER_WORDS = ['', 'One', 'Two', 'Three', 'Four', 'Five', 'Six'];
 export function renderBuilds(guide) {
-  const [a, b] = guide.videoLists ?? [];
+  const lists = guide.videoLists ?? [];
   const diffs = guide.buildDifferences ?? [];
-  if (!a || !b) return '';
-  const na = buildName(0, a);
-  const nb = buildName(1, b);
+  if (lists.length < 2) return '';
+  const names = lists.map((l, i) => buildName(i, l));
+  const keys = lists.map((_, i) => String.fromCharCode(97 + i));
   const head = (name) => `<strong>${esc(name)}</strong>`;
   const panel = (l, name) => `<div class="build-card"><h3>${esc(name)}</h3><p class="muted small">${l.url ? `<a href="${esc(l.url)}" target="_blank" rel="noopener noreferrer">Watch the video</a> by ${esc(l.creator ?? 'the creator')}. ` : ''}${sizeOf(l.main)} main deck and ${sizeOf(l.extra)} Extra Deck cards.</p></div>`;
   const rows = diffs
-    .map((d) => `<tr><th scope="row">${esc(d.topic)}</th><td>${esc(d.a)}</td><td>${esc(d.b)}</td><td>${esc(d.why)}</td></tr>`)
+    .map((d) => `<tr><th scope="row">${esc(d.topic)}</th>${keys.map((k) => `<td>${esc(d[k] ?? '')}</td>`).join('')}<td>${esc(d.why)}</td></tr>`)
     .join('');
   const table = rows
-    ? `<div class="table-wrap"><table class="builds-table"><thead><tr><th>What changes</th><th>${head(na)}</th><th>${head(nb)}</th><th>Why it matters</th></tr></thead><tbody>${rows}</tbody></table></div>`
+    ? `<div class="table-wrap"><table class="builds-table"><thead><tr><th>What changes</th>${names.map((n) => `<th>${head(n)}</th>`).join('')}<th>Why it matters</th></tr></thead><tbody>${rows}</tbody></table></div>`
     : '';
 
-  const ca = countsOf(a);
-  const cb = countsOf(b);
-  const names = [...new Set([...ca.keys(), ...cb.keys()])].filter((n) => (ca.get(n) ?? 0) !== (cb.get(n) ?? 0));
+  const counts = lists.map(countsOf);
+  const differs = [...new Set(counts.flatMap((c) => [...c.keys()]))].filter((n) => new Set(counts.map((c) => c.get(n) ?? 0)).size > 1);
   const cell = (n) => (n ? `×${n}` : '<span class="muted">not played</span>');
-  const cardRows = names
-    .sort((x, y) => (!ca.has(x) - !ca.has(y)) || (!cb.has(x) - !cb.has(y)) || x.localeCompare(y))
-    .map((n) => `<tr><th scope="row">${cardButton(n)}</th><td>${cell(ca.get(n))}</td><td>${cell(cb.get(n))}</td></tr>`)
+  const cardRows = differs
+    .sort((x, y) => {
+      for (const c of counts) { const d = !c.has(x) - !c.has(y); if (d) return d; }
+      return x.localeCompare(y);
+    })
+    .map((n) => `<tr><th scope="row">${cardButton(n)}</th>${counts.map((c) => `<td>${cell(c.get(n))}</td>`).join('')}</tr>`)
     .join('');
   const cardTable = cardRows
-    ? `<h3>Cards that are different</h3><div class="table-wrap"><table class="builds-table"><thead><tr><th>Card</th><th>${head(na)}</th><th>${head(nb)}</th></tr></thead><tbody>${cardRows}</tbody></table></div>`
-    : '<p class="muted">Both builds play the same cards.</p>';
+    ? `<h3>Cards that are different</h3><div class="table-wrap"><table class="builds-table"><thead><tr><th>Card</th>${names.map((n) => `<th>${head(n)}</th>`).join('')}</tr></thead><tbody>${cardRows}</tbody></table></div>`
+    : `<p class="muted">${lists.length === 2 ? 'Both builds' : 'All builds'} play the same cards.</p>`;
+  const word = NUMBER_WORDS[lists.length] ?? String(lists.length);
   return `<section class="panel builds">
-      <h2>Two builds, two videos</h2>
-      <p class="muted">This guide follows two creators who play different lists of the same deck. Here is what changes between them; the Deck lists tab shows both full lists, and the swaps below work for either build.</p>
-      <div class="build-pair">${panel(a, na)}${panel(b, nb)}</div>
+      <h2>${word} builds, ${word.toLowerCase()} videos</h2>
+      <p class="muted">This guide follows ${lists.length === 2 ? 'two creators who play different lists' : `${word.toLowerCase()} creators who play different lists`} of the same deck. Here is what changes between them; the Deck lists tab shows every full list, and the swaps below work for any build.</p>
+      <div class="build-pair">${lists.map((l, i) => panel(l, names[i])).join('')}</div>
       ${table}
       ${cardTable}
     </section>`;

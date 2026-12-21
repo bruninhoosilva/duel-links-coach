@@ -7850,7 +7850,7 @@
         "video": true,
         "author": "IgnisterPRC",
         "event": "Video list",
-        "created": "2026-10-19",
+        "created": "2026-12-21",
         "url": "https://www.youtube.com/watch?v=fCuEitOx4QI",
         "tier": null,
         "main": [
@@ -7958,7 +7958,7 @@
         "video": true,
         "author": "Sorem",
         "event": "Video list",
-        "created": "2026-10-19",
+        "created": "2026-12-21",
         "url": "https://www.youtube.com/watch?v=-d1xN63HXFg",
         "tier": null,
         "main": [
@@ -8789,7 +8789,7 @@
         "video": true,
         "author": "Sorem",
         "event": "Video list",
-        "created": "2026-12-10",
+        "created": "2026-12-21",
         "url": "https://www.youtube.com/watch?v=HWLEhA9aYzk",
         "tier": null,
         "main": [
@@ -8885,7 +8885,7 @@
         "video": true,
         "author": "PaeppTricks",
         "event": "Video list",
-        "created": "2026-12-10",
+        "created": "2026-12-21",
         "url": "https://www.youtube.com/watch?v=cwwwgH0erus",
         "tier": null,
         "main": [
@@ -8985,6 +8985,102 @@
           }
         ],
         "mainSize": 25,
+        "extraSize": 9,
+        "distance": 0
+      },
+      {
+        "id": "video-zetafit",
+        "video": true,
+        "author": "Zetafit Gaming - Master Duel Links",
+        "event": "Video list",
+        "created": "2026-12-21",
+        "url": "https://www.youtube.com/watch?v=GVRcdCBkqI8",
+        "tier": null,
+        "main": [
+          {
+            "name": "Incredible Ecclesia, the Virtuous",
+            "count": 1
+          },
+          {
+            "name": "Fallen of Albaz",
+            "count": 3
+          },
+          {
+            "name": "The Abyss Dragon Swordsoul",
+            "count": 2
+          },
+          {
+            "name": "Swordsoul Strategist Longyuan",
+            "count": 2
+          },
+          {
+            "name": "Swordsoul of Taia",
+            "count": 1
+          },
+          {
+            "name": "Swordsoul of Mo Ye",
+            "count": 2
+          },
+          {
+            "name": "The Golden Swordsoul",
+            "count": 2
+          },
+          {
+            "name": "Forbidden Droplet",
+            "count": 3
+          },
+          {
+            "name": "Swordsoul Emergence",
+            "count": 3
+          },
+          {
+            "name": "Swordsoul Sacred Summit",
+            "count": 3
+          },
+          {
+            "name": "Swordsoul Blackout",
+            "count": 1
+          }
+        ],
+        "extra": [
+          {
+            "name": "Mirrorjade the Iceblade Dragon",
+            "count": 1
+          },
+          {
+            "name": "Titaniklad the Ash Dragon",
+            "count": 1
+          },
+          {
+            "name": "Albion the Branded Dragon",
+            "count": 1
+          },
+          {
+            "name": "Swordsoul Sinister Sovereign - Qixing Longyuan",
+            "count": 1
+          },
+          {
+            "name": "Draco Berserker of the Tenyi",
+            "count": 1
+          },
+          {
+            "name": "Baxia, Brightness of the Yang Zing",
+            "count": 1
+          },
+          {
+            "name": "Swordsoul Supreme Sovereign - Chengying",
+            "count": 1
+          },
+          {
+            "name": "Adamancipator Risen - Dragite",
+            "count": 1
+          },
+          {
+            "name": "Swordsoul Grandmaster - Chixiao",
+            "count": 1
+          }
+        ],
+        "mainSize": 23,
         "extraSize": 9,
         "distance": 0
       },
@@ -9672,7 +9768,7 @@
         "video": true,
         "author": "YRalps",
         "event": "Video list",
-        "created": "2026-11-14",
+        "created": "2026-12-21",
         "url": "https://www.youtube.com/watch?v=YRm3PrwxWMQ",
         "tier": null,
         "main": [
@@ -9776,7 +9872,7 @@
         "video": true,
         "author": "IgnisterPRC",
         "event": "Video list",
-        "created": "2026-11-14",
+        "created": "2026-12-21",
         "url": "https://www.youtube.com/watch?v=fVOyz1DIUcw",
         "tier": null,
         "main": [
