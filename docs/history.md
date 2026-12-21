@@ -82,3 +82,6 @@ What was built, in order, and why. Dates are the days the work was done (the git
 
 ## 2026-12-18: Marincess, a new Speed guide read from a video without commentary
 - Playmaker Yu-Gi-Oh!'s Deep Blue of the Mother Ocean deck: two play lines (going first and going second), each step with its reason (protection, negation or ATK).
+
+## 2026-12-21: Quasar, a new Speed guide read from a battle-only video
+- Zetafit Gaming's Bonds of the Converging Stars deck (Crimson Dragon, Shooting Quasar Dragon, Red Supernova Dragon): two play lines (going second against Dark Magician, going first against Dinosaurs), read from the replay frames and the duel log. Extra Deck only partly readable; see known-issues.

@@ -15372,6 +15372,1091 @@
       ]
     }
   },
+  "quasar": {
+    "deck": "Quasar",
+    "format": "speed",
+    "status": "verified",
+    "updated": "2026-12-21",
+    "featuredCard": "Shooting Quasar Dragon",
+    "skill": {
+      "name": "Bonds of the Converging Stars",
+      "enablerCards": [
+        "Shining Star Dragon",
+        "Stardust Synchron",
+        "Stardust Trail"
+      ],
+      "trigger": "Effect 2 and effect 3 can each be used once per duel. Effect 3 needs you to control Crimson Dragon, or the opponent to control a monster.",
+      "enabler": "Effect 1: at the start of the duel you get 5 Synchro Monsters in your Extra Deck, and you can only summon Dragon Synchro Monsters, \"Warrior\" Synchro Monsters, \"Junk\" or \"Stardust\" monsters, or Tuners. Effect 2: shuffle 2 cards from your hand into your Deck (including a Level 4 Stardust monster or Shining Star Dragon), get 2 Level 4 Stardust monsters and a Shining Star Dragon. Effect 3: from the 5 Signer Dragons outside your Deck, get 2 non-Tuners and a Tuner.",
+      "adds": []
+    },
+    "sideSkills": [],
+    "sources": [
+      {
+        "title": "Easy Win Against Tier 1 Dark Magician! Quasar Deck Is the Perfect Counter in Ranked Duels",
+        "creator": "Zetafit Gaming - Master Duel Links",
+        "language": "No commentary",
+        "url": "https://www.youtube.com/watch?v=EaSbnG71Sh0"
+      }
+    ],
+    "gamePlan": "Quasar is a Dragon Synchro deck: you stack small monsters into bigger Synchro Monsters in the Extra Deck, and the skill gives you free Signer Dragons and Stardust monsters to start. Three ideas explain the plays. 1) Crimson Dragon is the engine: it returns to the Extra Deck and brings out another Dragon Synchro of the same Level, so one Level 10 or 12 monster becomes a different one that does what you need (Crystal Clear Wing, Red Supernova Dragon). 2) Defence: Shooting Quasar Dragon negates a card, Crystal Clear Wing negates a Spell/Trap and ignores monster effects, Red Supernova Dragon banishes the whole opponent board, and Forbidden Droplet and Dark Ruler No More stop the rest. 3) Finish: Converging Wishes brings out Stardust Dragon with the ATK of every Dragon Synchro in your Graveyard, so the Graveyard filling is part of the plan. Going second, start with the skill's third effect and keep making Synchros. Going first, build Crimson Dragon, bring out Quasar and Red Supernova Dragon, and keep Shining Star Dragon in hand for the opponent's turn. The video has no commentary: these reasons are our reading of the replays and the card text. Two of the five duels in the video were lost (against a Shaddoll deck and an Elemental HERO deck); the guide follows the three duels he won. Extra Deck: the 9 cards are Crimson Dragon, 2 Red Supernova Dragon, Shooting Quasar Dragon, Crystal Clear Wing, Ruddy Rose Dragon, 2 Stardust Dragon and Satellite Warrior. Shooting Star Dragon, Accel Synchro Stardust Dragon and Formula Synchron are not in it: they come from the skill (it adds 5 Synchro Monsters at the start).",
+    "strengths": [
+      "A great deal of free material: the skill gives you Synchro Monsters and Stardust monsters, and Crimson Dragon swaps one Synchro for another.",
+      "Many answers on the opponent's turn: Quasar, Crystal Clear Wing, Red Supernova Dragon, Forbidden Droplet and Dark Ruler No More.",
+      "Shining Star Dragon lets you keep making Synchros during the opponent's Main Phase."
+    ],
+    "weaknesses": [
+      "The skill locks you into Dragon Synchros, Warriors, Junk and Stardust monsters and Tuners: you cannot borrow other monsters.",
+      "Our reading: the first Synchro is the soft spot; the opponent answered it with Number 90 and Red-Eyes Dark Dragoon in one replay.",
+      "In the video he lost two of five duels (to a Shaddoll deck at 13:15 and an Elemental HERO deck at 15:40), so it is not a free win."
+    ],
+    "cards": [
+      {
+        "name": "Shining Star Dragon",
+        "role": "starter",
+        "copies": 2,
+        "note": "A Level 4 Tuner you can reveal for the skill. From your hand, during the opponent's Main Phase, it revives a Dragon Synchro from the Graveyard and Synchro Summons with it."
+      },
+      {
+        "name": "Stardust Synchron",
+        "role": "extender",
+        "copies": 1,
+        "note": "Summons itself from hand or Graveyard by Tributing a monster, and searches a Spell/Trap that names Stardust Dragon (Converging Wishes)."
+      },
+      {
+        "name": "Stardust Trail",
+        "role": "starter",
+        "copies": 2,
+        "note": "A Level 4 monster for the skill. Comes back when you Tribute a monster, and makes a Stardust Token when used for a Stardust Synchro."
+      },
+      {
+        "name": "Droll & Lock Bird",
+        "role": "hand-trap",
+        "copies": 2,
+        "note": "Stops further searches after the opponent adds a card from their Deck. We could not read these two cards for certain on the deck screen (see the notes)."
+      },
+      {
+        "name": "Synchro Rumble",
+        "role": "extender",
+        "copies": 1,
+        "note": "Brings back a Tuner or a Level 7 or 8 Dragon Synchro from the Graveyard."
+      },
+      {
+        "name": "Synchro Overtop",
+        "role": "extender",
+        "copies": 1,
+        "note": "Brings back Level 7 or 8 Dragon Synchros, or Crimson Dragon when a Synchro is destroyed in battle. We could not read this card for certain (see the notes)."
+      },
+      {
+        "name": "Forbidden Droplet",
+        "role": "removal",
+        "copies": 2,
+        "note": "Quick-Play: halves the ATK of the opponent's monsters and negates their effects, for the cost of cards from your hand or field."
+      },
+      {
+        "name": "Dark Ruler No More",
+        "role": "removal",
+        "copies": 2,
+        "note": "Negates all of the opponent's face-up monsters for the turn and you take no damage."
+      },
+      {
+        "name": "On Your Mark, Get Set, DUEL!",
+        "role": "starter",
+        "copies": 3,
+        "note": "A Continuous Spell: gets a Synchron when you control no other cards, and later draws 2 cards."
+      },
+      {
+        "name": "Red Reign",
+        "role": "removal",
+        "copies": 2,
+        "note": "Banishes every monster except the highest Level one, when you control a Level 8 or higher Synchro."
+      },
+      {
+        "name": "Converging Wishes",
+        "role": "payoff",
+        "copies": 1,
+        "note": "The finisher: with 5 different Dragon Synchros in your Graveyard, brings out Stardust Dragon with a huge ATK."
+      },
+      {
+        "name": "Scrap-Iron Sacred Statue",
+        "role": "extender",
+        "copies": 1,
+        "note": "Brings back a Level 7 or 8 Dragon Synchro for a turn, and stays Set. Also adds from the Deck with Crimson Dragon."
+      },
+      {
+        "name": "Crimson Dragon",
+        "role": "extender",
+        "copies": 1,
+        "note": "The engine: adds a Spell/Trap that names it and swaps itself for a Dragon Synchro of the same Level."
+      },
+      {
+        "name": "Red Supernova Dragon",
+        "role": "payoff",
+        "copies": 2,
+        "note": "Level 12 boss: banishes the opponent's whole board on their turn."
+      },
+      {
+        "name": "Shooting Quasar Dragon",
+        "role": "payoff",
+        "copies": 1,
+        "note": "Level 12 boss that negates a card or effect once per turn, and brings out Shooting Star Dragon when it leaves."
+      },
+      {
+        "name": "Shooting Star Dragon",
+        "role": "payoff",
+        "copies": 1,
+        "note": "Level 10 Synchro that negates a destruction effect and can dodge an attack. A good target for Crimson Dragon."
+      },
+      {
+        "name": "Crystal Clear Wing Synchro Dragon",
+        "role": "payoff",
+        "copies": 1,
+        "note": "Level 10 Synchro that negates a Spell/Trap and ignores a monster effect once per turn."
+      },
+      {
+        "name": "Stardust Dragon",
+        "role": "extender",
+        "copies": 1,
+        "note": "Level 8 Synchro that can negate a destruction effect."
+      },
+      {
+        "name": "Accel Synchro Stardust Dragon",
+        "role": "extender",
+        "copies": 1,
+        "note": "Level 8 Synchro that brings a small Tuner back and swaps itself for Stardust Dragon and a new Synchro."
+      },
+      {
+        "name": "Satellite Warrior",
+        "role": "payoff",
+        "copies": 1,
+        "note": "Level 10 Synchro that destroys the opponent's cards. We did not see it used in the three replays."
+      }
+    ],
+    "synergies": [
+      {
+        "card": "Crimson Dragon",
+        "partners": [
+          {
+            "name": "Crystal Clear Wing Synchro Dragon",
+            "reason": "Target a Level 10 Synchro and Crimson Dragon turns into Crystal Clear Wing.",
+            "link": "becomes"
+          },
+          {
+            "name": "Red Supernova Dragon",
+            "reason": "Target a Level 12 Synchro and Crimson Dragon turns into Red Supernova Dragon.",
+            "link": "becomes"
+          }
+        ]
+      },
+      {
+        "card": "Stardust Synchron",
+        "partners": [
+          {
+            "name": "Stardust Trail",
+            "reason": "Both are Level 4, so together they make a Level 8 Synchro such as Accel Synchro Stardust Dragon.",
+            "link": "makes Level 8"
+          }
+        ]
+      },
+      {
+        "card": "Accel Synchro Stardust Dragon",
+        "partners": [
+          {
+            "name": "Crimson Dragon",
+            "reason": "Accel gives a Level 8 body, and with a Level 4 Tuner it makes Crimson Dragon (12).",
+            "link": "makes Level 12"
+          }
+        ]
+      },
+      {
+        "card": "Converging Wishes",
+        "partners": [
+          {
+            "name": "Stardust Dragon",
+            "reason": "Needs 5 different Dragon Synchros in the Graveyard and brings out Stardust Dragon.",
+            "link": "finisher"
+          }
+        ]
+      },
+      {
+        "card": "Shining Star Dragon",
+        "partners": [
+          {
+            "name": "Crimson Dragon",
+            "reason": "On the opponent's turn, Shining Star Dragon and a Graveyard Dragon Synchro can make Crimson Dragon again.",
+            "link": "rebuilds"
+          }
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "id": "turn-2-vs-dark-magician",
+        "choice": "Going second",
+        "title": "Going second (replay vs Dark Magician): bait the negate, rebuild, finish with Crystal Clear Wing and Stardust Dragon",
+        "hand": [
+          "Synchro Rumble",
+          "Shining Star Dragon",
+          "Dark Ruler No More",
+          "On Your Mark, Get Set, DUEL!",
+          "Scrap-Iron Sacred Statue"
+        ],
+        "requires": {
+          "turn": "second",
+          "hand": [
+            "Shining Star Dragon",
+            "Synchro Rumble"
+          ]
+        },
+        "skillPlan": {
+          "uses": true,
+          "note": "Effect 3 first (the opponent has a monster): the skill gives you 3 Signer Dragons and you Synchro Summon Shooting Quasar Dragon. Effect 2 later: reveal Shining Star Dragon, get 2 Stardust monsters and a new Shining Star Dragon."
+        },
+        "start": {
+          "hand": [
+            "Synchro Rumble",
+            "Shining Star Dragon",
+            "Dark Ruler No More",
+            "On Your Mark, Get Set, DUEL!",
+            "Scrap-Iron Sacred Statue"
+          ],
+          "note": "His hand against the Dark Magician player, going second (the Scrap-Iron Sacred Statue is the card he drew). The opponent already has Dark Magician cards, Number 90: Galaxy-Eyes Photon Lord and a Set card. Only your side is shown on this table."
+        },
+        "steps": [
+          {
+            "type": "skill",
+            "skill": "Bonds of the Converging Stars",
+            "when": "Start of your turn (effect 3)",
+            "needs": "The opponent controls a monster.",
+            "gives": "Three Signer Dragons (Black Rose, Ancient Fairy, Life Stream) go to the Graveyard and you Synchro Summon Shooting Quasar Dragon with them.",
+            "used": true,
+            "reason": "Our reading: Shooting Quasar Dragon (4000 ATK) is a free boss that can negate a card. The opponent answered with Number 90 and a Dark Magician card, and it was banished, but that is what we think this step is for (see the next step).",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=EaSbnG71Sh0",
+              "timestamp": "2:03"
+            },
+            "moves": [
+              {
+                "card": "Black Rose Dragon",
+                "from": "extra-deck",
+                "to": "graveyard"
+              },
+              {
+                "card": "Ancient Fairy Dragon",
+                "from": "extra-deck",
+                "to": "graveyard"
+              },
+              {
+                "card": "Life Stream Dragon",
+                "from": "extra-deck",
+                "to": "graveyard"
+              },
+              {
+                "card": "Shooting Quasar Dragon",
+                "from": "extra-deck",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Shooting Quasar Dragon",
+            "action": "activate",
+            "reason": "When Shooting Quasar Dragon leaves the field, you Special Summon Shooting Star Dragon from your Extra Deck. Our reading: even though Quasar was stopped, you keep a Level 10 Synchro Monster, which Crimson Dragon needs later.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=EaSbnG71Sh0",
+              "timestamp": "2:25"
+            },
+            "moves": [
+              {
+                "card": "Shooting Quasar Dragon",
+                "from": "monster-zone",
+                "to": "banished"
+              },
+              {
+                "card": "Shooting Star Dragon",
+                "from": "extra-deck",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "skill",
+            "skill": "Bonds of the Converging Stars",
+            "when": "Effect 2, same turn",
+            "needs": "Reveal Shining Star Dragon and shuffle it and On Your Mark, Get Set, DUEL! into your Deck.",
+            "gives": "Two Level 4 Stardust monsters (Stardust Synchron and Stardust Trail) appear, and a new Shining Star Dragon goes to your hand.",
+            "used": true,
+            "reason": "Our reading: you swap two cards you do not need now for the two materials of a Level 8 Synchro, and you get Shining Star Dragon back.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=EaSbnG71Sh0",
+              "timestamp": "2:26"
+            },
+            "moves": [
+              {
+                "card": "Shining Star Dragon",
+                "from": "hand",
+                "to": "deck"
+              },
+              {
+                "card": "On Your Mark, Get Set, DUEL!",
+                "from": "hand",
+                "to": "deck"
+              },
+              {
+                "card": "Stardust Synchron",
+                "from": "deck",
+                "to": "monster-zone"
+              },
+              {
+                "card": "Stardust Trail",
+                "from": "deck",
+                "to": "monster-zone"
+              },
+              {
+                "card": "Shining Star Dragon",
+                "from": "deck",
+                "to": "hand"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Accel Synchro Stardust Dragon",
+            "action": "special-summon",
+            "reason": "Synchro Summon Accel Synchro Stardust Dragon with Stardust Synchron (Tuner, 4) and Stardust Trail (4). Stardust Trail then makes a Stardust Token.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=EaSbnG71Sh0",
+              "timestamp": "2:35"
+            },
+            "moves": [
+              {
+                "card": "Stardust Synchron",
+                "from": "monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Stardust Trail",
+                "from": "monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Accel Synchro Stardust Dragon",
+                "from": "extra-deck",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Stardust Trail",
+            "action": "special-summon",
+            "reason": "The Token is Tributed (Stardust Synchron tried to use it, and the opponent negated that effect), and Stardust Trail comes back from the Graveyard because a monster was Tributed. This step is reconstructed from the card text.",
+            "confidence": "medium",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=EaSbnG71Sh0",
+              "timestamp": "2:44"
+            },
+            "moves": [
+              {
+                "card": "Stardust Trail",
+                "from": "graveyard",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Synchro Rumble",
+            "action": "activate",
+            "reason": "Bring Stardust Synchron back from the Graveyard in Defense Position. Why: you need a Tuner to keep making Synchros, and Stardust Synchron searches Converging Wishes when it is summoned.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=EaSbnG71Sh0",
+              "timestamp": "2:47"
+            },
+            "moves": [
+              {
+                "card": "Synchro Rumble",
+                "from": "hand",
+                "to": "graveyard"
+              },
+              {
+                "card": "Stardust Synchron",
+                "from": "graveyard",
+                "to": "monster-zone"
+              },
+              {
+                "card": "Converging Wishes",
+                "from": "deck",
+                "to": "hand"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Accel Synchro Stardust Dragon",
+            "action": "activate",
+            "reason": "Tribute Accel Synchro Stardust Dragon: Stardust Dragon comes out from the Extra Deck, and then Stardust Dragon and Stardust Synchron are used to Synchro Summon Crimson Dragon (4 + 8 = 12). Why: Crimson Dragon is the engine of the deck.",
+            "confidence": "medium",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=EaSbnG71Sh0",
+              "timestamp": "2:56"
+            },
+            "moves": [
+              {
+                "card": "Accel Synchro Stardust Dragon",
+                "from": "monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Stardust Dragon",
+                "from": "extra-deck",
+                "to": "monster-zone"
+              },
+              {
+                "card": "Stardust Synchron",
+                "from": "monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Stardust Dragon",
+                "from": "monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Crimson Dragon",
+                "from": "extra-deck",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Crimson Dragon",
+            "action": "activate",
+            "reason": "When Crimson Dragon is Special Summoned it adds a Spell or Trap that names it: Synchro Overtop.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=EaSbnG71Sh0",
+              "timestamp": "3:07"
+            },
+            "moves": [
+              {
+                "card": "Synchro Overtop",
+                "from": "deck",
+                "to": "hand"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Crimson Dragon",
+            "action": "activate",
+            "reason": "Target Shooting Star Dragon (Level 10): Crimson Dragon returns to the Extra Deck and Crystal Clear Wing Synchro Dragon (Level 10) comes out. Why: Crystal Clear Wing negates a Spell/Trap and ignores the opponent's monster effects.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=EaSbnG71Sh0",
+              "timestamp": "3:11"
+            },
+            "moves": [
+              {
+                "card": "Crimson Dragon",
+                "from": "monster-zone",
+                "to": "extra-deck"
+              },
+              {
+                "card": "Crystal Clear Wing Synchro Dragon",
+                "from": "extra-deck",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Scrap-Iron Sacred Statue",
+            "action": "set",
+            "reason": "Set Scrap-Iron Sacred Statue before attacking.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=EaSbnG71Sh0",
+              "timestamp": "3:12"
+            },
+            "moves": [
+              {
+                "card": "Scrap-Iron Sacred Statue",
+                "from": "hand",
+                "to": "spell-trap-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Crystal Clear Wing Synchro Dragon",
+            "action": "attack",
+            "reason": "Crystal Clear Wing attacks and destroys Number 90: Galaxy-Eyes Photon Lord.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=EaSbnG71Sh0",
+              "timestamp": "3:14"
+            },
+            "moves": []
+          },
+          {
+            "type": "card",
+            "card": "Converging Wishes",
+            "action": "activate",
+            "reason": "You now have 5 different Dragon Synchro Monsters in the Graveyard (Black Rose, Ancient Fairy, Life Stream, Accel Synchro Stardust and Stardust Dragon), so Converging Wishes brings out a Stardust Dragon from the Extra Deck and equips itself: it gains the combined ATK of the Dragon Synchros in the Graveyard.",
+            "confidence": "medium",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=EaSbnG71Sh0",
+              "timestamp": "3:17"
+            },
+            "moves": [
+              {
+                "card": "Converging Wishes",
+                "from": "hand",
+                "to": "spell-trap-zone"
+              },
+              {
+                "card": "Stardust Dragon",
+                "from": "extra-deck",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Stardust Dragon",
+            "action": "attack",
+            "reason": "Stardust Dragon attacks: the opponent takes 11900 damage and the duel is over.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=EaSbnG71Sh0",
+              "timestamp": "3:23"
+            },
+            "moves": []
+          }
+        ],
+        "chainNotes": "The opponent answered the first Synchro with Number 90: Galaxy-Eyes Photon Lord and a Dark Magician card, and answered Stardust Synchron with Red-Eyes Dark Dragoon. The deck kept going each time with another Synchro Summon.",
+        "endBoard": "Crystal Clear Wing, Shooting Star Dragon, Stardust Trail and Stardust Dragon (equipped with Converging Wishes), with Scrap-Iron Sacred Statue Set. The duel ended on this turn.",
+        "weakSpots": "Our reading, not the creator's: this line gets stopped on the first Synchro, so it only works because there are always more Synchro Summons behind it. The two Stardust monsters the skill gives you are the key: if the opponent can stop Accel Synchro Stardust Dragon, the rest is much smaller."
+      },
+      {
+        "id": "turn-1-vs-dinosaurs",
+        "choice": "Going first",
+        "title": "Going first (replay vs Dinosaur and Bystial): Quasar and Red Supernova, with Droplet and Statue Set",
+        "hand": [
+          "Synchro Rumble",
+          "Forbidden Droplet",
+          "Stardust Trail",
+          "Dark Ruler No More"
+        ],
+        "requires": {
+          "turn": "first",
+          "hand": [
+            "Stardust Trail"
+          ]
+        },
+        "skillPlan": {
+          "uses": true,
+          "note": "Both effects in the same turn. Effect 2 first: reveal Stardust Trail, get Stardust Synchron and Stardust Trail and a Shining Star Dragon. Effect 3 later, once Crimson Dragon is on the field."
+        },
+        "start": {
+          "hand": [
+            "Synchro Rumble",
+            "Forbidden Droplet",
+            "Stardust Trail",
+            "Dark Ruler No More"
+          ],
+          "note": "His opening hand, going first, so you do not draw. Only your side is shown on this table."
+        },
+        "steps": [
+          {
+            "type": "skill",
+            "skill": "Bonds of the Converging Stars",
+            "when": "First thing in your turn (effect 2)",
+            "needs": "Reveal Stardust Trail and shuffle it and Dark Ruler No More into your Deck.",
+            "gives": "Stardust Synchron and Stardust Trail appear, and Shining Star Dragon goes to your hand.",
+            "used": true,
+            "reason": "Our reading: you trade two cards for two Level 4 materials plus Shining Star Dragon for the opponent's turn. We do not see where Formula Synchron (used two steps later) comes from, so it is probably sent to the Graveyard by this skill effect.",
+            "confidence": "medium",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=EaSbnG71Sh0",
+              "timestamp": "7:22"
+            },
+            "moves": [
+              {
+                "card": "Stardust Trail",
+                "from": "hand",
+                "to": "deck"
+              },
+              {
+                "card": "Dark Ruler No More",
+                "from": "hand",
+                "to": "deck"
+              },
+              {
+                "card": "Stardust Synchron",
+                "from": "deck",
+                "to": "monster-zone"
+              },
+              {
+                "card": "Stardust Trail",
+                "from": "deck",
+                "to": "monster-zone"
+              },
+              {
+                "card": "Shining Star Dragon",
+                "from": "deck",
+                "to": "hand"
+              },
+              {
+                "card": "Formula Synchron",
+                "from": "extra-deck",
+                "to": "graveyard"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Accel Synchro Stardust Dragon",
+            "action": "special-summon",
+            "reason": "Synchro Summon Accel Synchro Stardust Dragon with Stardust Synchron (Tuner, 4) and Stardust Trail (4).",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=EaSbnG71Sh0",
+              "timestamp": "7:38"
+            },
+            "moves": [
+              {
+                "card": "Stardust Synchron",
+                "from": "monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Stardust Trail",
+                "from": "monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Accel Synchro Stardust Dragon",
+                "from": "extra-deck",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Accel Synchro Stardust Dragon",
+            "action": "activate",
+            "reason": "Special Summon a Level 2 or lower Tuner from the Graveyard: Formula Synchron, in Defense Position.",
+            "confidence": "medium",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=EaSbnG71Sh0",
+              "timestamp": "7:40"
+            },
+            "moves": [
+              {
+                "card": "Formula Synchron",
+                "from": "graveyard",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Stardust Synchron",
+            "action": "special-summon",
+            "reason": "Tribute Formula Synchron to bring Stardust Synchron back from the Graveyard, and add Converging Wishes (it names Stardust Dragon). Why: you now have a Tuner and a Level 8 monster on the field.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=EaSbnG71Sh0",
+              "timestamp": "7:42"
+            },
+            "moves": [
+              {
+                "card": "Formula Synchron",
+                "from": "monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Stardust Synchron",
+                "from": "graveyard",
+                "to": "monster-zone"
+              },
+              {
+                "card": "Converging Wishes",
+                "from": "deck",
+                "to": "hand"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Crimson Dragon",
+            "action": "special-summon",
+            "reason": "Synchro Summon Crimson Dragon (12) with Stardust Synchron (4, banished when it leaves) and Accel Synchro Stardust Dragon (8).",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=EaSbnG71Sh0",
+              "timestamp": "7:48"
+            },
+            "moves": [
+              {
+                "card": "Stardust Synchron",
+                "from": "monster-zone",
+                "to": "banished"
+              },
+              {
+                "card": "Accel Synchro Stardust Dragon",
+                "from": "monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Crimson Dragon",
+                "from": "extra-deck",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Crimson Dragon",
+            "action": "activate",
+            "reason": "When Crimson Dragon is Special Summoned it adds a Spell or Trap that names it: Scrap-Iron Sacred Statue.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=EaSbnG71Sh0",
+              "timestamp": "7:52"
+            },
+            "moves": [
+              {
+                "card": "Scrap-Iron Sacred Statue",
+                "from": "deck",
+                "to": "hand"
+              }
+            ]
+          },
+          {
+            "type": "skill",
+            "skill": "Bonds of the Converging Stars",
+            "when": "Effect 3, once you control Crimson Dragon",
+            "needs": "You control Crimson Dragon.",
+            "gives": "Three Signer Dragons (Ancient Fairy, Life Stream, Black Rose) go to the Graveyard and you Synchro Summon Shooting Quasar Dragon in Defense Position.",
+            "used": true,
+            "reason": "Why: you get a 4000 ATK boss that can negate a card on the opponent's turn, for free.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=EaSbnG71Sh0",
+              "timestamp": "7:53"
+            },
+            "moves": [
+              {
+                "card": "Black Rose Dragon",
+                "from": "extra-deck",
+                "to": "graveyard"
+              },
+              {
+                "card": "Ancient Fairy Dragon",
+                "from": "extra-deck",
+                "to": "graveyard"
+              },
+              {
+                "card": "Life Stream Dragon",
+                "from": "extra-deck",
+                "to": "graveyard"
+              },
+              {
+                "card": "Shooting Quasar Dragon",
+                "from": "extra-deck",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Crimson Dragon",
+            "action": "activate",
+            "reason": "Target Shooting Quasar Dragon (Level 12): Crimson Dragon returns to the Extra Deck and Red Supernova Dragon (Level 12) comes out. Why: a second boss, and Red Supernova Dragon can banish the whole opponent's board on their turn.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=EaSbnG71Sh0",
+              "timestamp": "8:14"
+            },
+            "moves": [
+              {
+                "card": "Crimson Dragon",
+                "from": "monster-zone",
+                "to": "extra-deck"
+              },
+              {
+                "card": "Red Supernova Dragon",
+                "from": "extra-deck",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Scrap-Iron Sacred Statue",
+            "action": "set",
+            "reason": "Set Scrap-Iron Sacred Statue.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=EaSbnG71Sh0",
+              "timestamp": "8:16"
+            },
+            "moves": [
+              {
+                "card": "Scrap-Iron Sacred Statue",
+                "from": "hand",
+                "to": "spell-trap-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Forbidden Droplet",
+            "action": "set",
+            "reason": "Set Forbidden Droplet and end the turn.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=EaSbnG71Sh0",
+              "timestamp": "8:17"
+            },
+            "moves": [
+              {
+                "card": "Forbidden Droplet",
+                "from": "hand",
+                "to": "spell-trap-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Shining Star Dragon",
+            "action": "activate",
+            "reason": "The opponent used Dogoran, the Mad Flame Kaiju, Tributing your Quasar. In their Main Phase, Shining Star Dragon comes out from your hand with a Dragon Synchro from the Graveyard (Accel Synchro Stardust Dragon), and both are used for Crimson Dragon (4 + 8 = 12). Why: Crimson Dragon is back in the middle of their turn.",
+            "confidence": "medium",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=EaSbnG71Sh0",
+              "timestamp": "8:20"
+            },
+            "moves": [
+              {
+                "card": "Shooting Quasar Dragon",
+                "from": "monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Shining Star Dragon",
+                "from": "hand",
+                "to": "monster-zone"
+              },
+              {
+                "card": "Accel Synchro Stardust Dragon",
+                "from": "graveyard",
+                "to": "monster-zone"
+              },
+              {
+                "card": "Shining Star Dragon",
+                "from": "monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Accel Synchro Stardust Dragon",
+                "from": "monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Crimson Dragon",
+                "from": "extra-deck",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Crimson Dragon",
+            "action": "activate",
+            "reason": "Crimson Dragon adds Synchro Overtop, then returns to the Extra Deck to bring out the second Red Supernova Dragon (target the first one, Level 12).",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=EaSbnG71Sh0",
+              "timestamp": "8:30"
+            },
+            "moves": [
+              {
+                "card": "Synchro Overtop",
+                "from": "deck",
+                "to": "hand"
+              },
+              {
+                "card": "Crimson Dragon",
+                "from": "monster-zone",
+                "to": "extra-deck"
+              },
+              {
+                "card": "Red Supernova Dragon",
+                "from": "extra-deck",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Scrap-Iron Sacred Statue",
+            "action": "activate",
+            "reason": "Scrap-Iron Sacred Statue brings back Accel Synchro Stardust Dragon from the Graveyard, and sets itself again.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=EaSbnG71Sh0",
+              "timestamp": "8:35"
+            },
+            "moves": [
+              {
+                "card": "Accel Synchro Stardust Dragon",
+                "from": "graveyard",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Red Supernova Dragon",
+            "action": "activate",
+            "reason": "After the opponent builds their board, Red Supernova Dragon banishes itself and every card the opponent controls (Bystial Magnamhut, Animadorned Archosaur, Branded Regained were banished in the video).",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=EaSbnG71Sh0",
+              "timestamp": "8:59"
+            },
+            "moves": [
+              {
+                "card": "Red Supernova Dragon",
+                "from": "monster-zone",
+                "to": "banished"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Forbidden Droplet",
+            "action": "activate",
+            "reason": "The opponent Special Summons Souleating Oviraptor. Forbidden Droplet negates it. The opponent surrendered at 9:14 before the cost showed on screen; from the duel log the card sent as the cost looks like Accel Synchro Stardust Dragon.",
+            "confidence": "medium",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=EaSbnG71Sh0",
+              "timestamp": "9:08"
+            },
+            "moves": [
+              {
+                "card": "Forbidden Droplet",
+                "from": "spell-trap-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Accel Synchro Stardust Dragon",
+                "from": "monster-zone",
+                "to": "graveyard"
+              }
+            ]
+          }
+        ],
+        "chainNotes": "Everything after \"Set Forbidden Droplet\" happened on the opponent's turn. The opponent took Quasar with Dogoran, so the deck answered with Shining Star Dragon, Crimson Dragon and a second Red Supernova Dragon in the middle of their turn.",
+        "endBoard": "Red Supernova Dragon and Scrap-Iron Sacred Statue Set, with Converging Wishes, Synchro Rumble and Synchro Overtop in hand (Accel Synchro Stardust Dragon was the Forbidden Droplet cost). The opponent had no cards left and surrendered.",
+        "weakSpots": "Our reading, not the creator's: Quasar is the card the opponent will remove first (it was Tributed here). The rest of the turn works because Crimson Dragon can come back through Shining Star Dragon. Keep Shining Star Dragon in hand for that."
+      }
+    ],
+    "videoList": {
+      "creator": "Zetafit Gaming - Master Duel Links",
+      "url": "https://www.youtube.com/watch?v=EaSbnG71Sh0",
+      "main": [
+        {
+          "name": "Shining Star Dragon",
+          "count": 2
+        },
+        {
+          "name": "Stardust Synchron",
+          "count": 1
+        },
+        {
+          "name": "Stardust Trail",
+          "count": 2
+        },
+        {
+          "name": "Droll & Lock Bird",
+          "count": 2
+        },
+        {
+          "name": "Synchro Rumble",
+          "count": 1
+        },
+        {
+          "name": "Synchro Overtop",
+          "count": 1
+        },
+        {
+          "name": "Forbidden Droplet",
+          "count": 2
+        },
+        {
+          "name": "Dark Ruler No More",
+          "count": 2
+        },
+        {
+          "name": "On Your Mark, Get Set, DUEL!",
+          "count": 3
+        },
+        {
+          "name": "Red Reign",
+          "count": 2
+        },
+        {
+          "name": "Converging Wishes",
+          "count": 1
+        },
+        {
+          "name": "Scrap-Iron Sacred Statue",
+          "count": 1
+        }
+      ],
+      "extra": [
+        {
+          "name": "Crimson Dragon",
+          "count": 1
+        },
+        {
+          "name": "Red Supernova Dragon",
+          "count": 2
+        },
+        {
+          "name": "Shooting Quasar Dragon",
+          "count": 1
+        },
+        {
+          "name": "Crystal Clear Wing Synchro Dragon",
+          "count": 1
+        },
+        {
+          "name": "Ruddy Rose Dragon",
+          "count": 1
+        },
+        {
+          "name": "Stardust Dragon",
+          "count": 2
+        },
+        {
+          "name": "Satellite Warrior",
+          "count": 1
+        }
+      ]
+    }
+  },
   "red-eyes": {
     "deck": "Red-Eyes",
     "format": "speed",

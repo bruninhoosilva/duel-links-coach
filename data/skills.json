@@ -185,6 +185,17 @@
     "source": "Skill Trader",
     "characters": []
   },
+  "Bonds of the Converging Stars": {
+    "name": "Bonds of the Converging Stars",
+    "text": "You can only use this Skill's second and third effects once per Duel.\n1: At the beginning of the Duel, add 5 Synchro Monsters to your Extra Deck. During this Duel, you can activate \"Converging Wishes\" from your hand, but you cannot Normal or Special Summon any monsters, except Dragon Synchro Monsters, \"Warrior\" Synchro Monsters, \"Junk\" or \"Stardust\" monsters, or Tuners.\n2: Can be activated by shuffling 2 cards from your hand into the Deck, including a Level 4 \"Stardust\" monster or \"Shining Star Dragon\". Play 2 Level 4 \"Stardust\" monsters from your Deck, add 1 \"Shining Star Dragon\" from your Deck to your hand, and send 2 monsters from outside your Deck to the Graveyard. (These cards can be Special Summoned.)\n3: If you control \"Crimson Dragon\", or if your opponent controls a monster, from among the 5 Signer Dragons outside the Deck, play 2 non-Tuners (at random, but treat their Levels as 2) and 1 Tuner.",
+    "source": null,
+    "characters": [
+      {
+        "name": "Yusei Fudo",
+        "how": "Skill Exchange Trader"
+      }
+    ]
+  },
   "Red-Eyes Armament": {
     "name": "Red-Eyes Armament",
     "text": "You can use this Skill's first and second effects once per Duel if your Deck contains a total of 15 or more \"Red-Eyes\" cards and/or \"Lord of the Red\".\n1: Reveal 1 \"Red-Eyes Black Dragon\", \"Lord of the Red\", or \"Red-Eyes Transmigration\" from your hand and add 1 \"Lord of the Red\" or \"Red-Eyes Transmigration\" from your Deck to your hand. Then, you can add 1 \"Red-Eyes\" card from your Deck to your hand.\n2: If you control a \"Red-Eyes\" monster, or your opponent controls a monster, add 1 of the 5 monsters from outside your Deck to your hand, send the rest to the Graveyard, then add 1 \"Polymerization\" from outside your Deck to your hand.",

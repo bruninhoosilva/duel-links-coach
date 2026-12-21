@@ -14,6 +14,7 @@
 | [Marincess](marincess.md) | verified | 2026-12-18 | Deep Blue of the Mother Ocean | 1 | 23 |
 | [Mathmech](mathmech.md) | verified | 2026-11-09 | Mathmech Slicer | 2 | 29 |
 | [Memento](memento.md) | verified | 2026-12-18 | Precious Cards of the Dark | 1 | 26 |
+| [Quasar](quasar.md) | verified | 2026-12-21 | Bonds of the Converging Stars | 1 | 20 |
 | [Red-Eyes](red-eyes.md) | verified | 2026-10-19 | Red-Eyes Armament | 1 | 25 |
 | [Shining Sarcophagus](shining-sarcophagus.md) | verified | 2026-10-19 | Light the Way to the Future | 2 | 31 |
 | [Swordsoul](swordsoul.md) | verified | 2026-12-10 | Intertwining Memories | 2 | 28 |

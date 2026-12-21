@@ -7390,6 +7390,103 @@
       }
     ]
   },
+  "quasar": {
+    "defaultId": "video",
+    "lists": [
+      {
+        "id": "video",
+        "video": true,
+        "author": "Zetafit Gaming - Master Duel Links",
+        "event": "Video list",
+        "created": "2026-12-21",
+        "url": "https://www.youtube.com/watch?v=EaSbnG71Sh0",
+        "tier": null,
+        "main": [
+          {
+            "name": "Shining Star Dragon",
+            "count": 2
+          },
+          {
+            "name": "Stardust Synchron",
+            "count": 1
+          },
+          {
+            "name": "Stardust Trail",
+            "count": 2
+          },
+          {
+            "name": "Droll & Lock Bird",
+            "count": 2
+          },
+          {
+            "name": "Synchro Rumble",
+            "count": 1
+          },
+          {
+            "name": "Synchro Overtop",
+            "count": 1
+          },
+          {
+            "name": "Forbidden Droplet",
+            "count": 2
+          },
+          {
+            "name": "Dark Ruler No More",
+            "count": 2
+          },
+          {
+            "name": "On Your Mark, Get Set, DUEL!",
+            "count": 3
+          },
+          {
+            "name": "Red Reign",
+            "count": 2
+          },
+          {
+            "name": "Converging Wishes",
+            "count": 1
+          },
+          {
+            "name": "Scrap-Iron Sacred Statue",
+            "count": 1
+          }
+        ],
+        "extra": [
+          {
+            "name": "Crimson Dragon",
+            "count": 1
+          },
+          {
+            "name": "Red Supernova Dragon",
+            "count": 2
+          },
+          {
+            "name": "Shooting Quasar Dragon",
+            "count": 1
+          },
+          {
+            "name": "Crystal Clear Wing Synchro Dragon",
+            "count": 1
+          },
+          {
+            "name": "Ruddy Rose Dragon",
+            "count": 1
+          },
+          {
+            "name": "Stardust Dragon",
+            "count": 2
+          },
+          {
+            "name": "Satellite Warrior",
+            "count": 1
+          }
+        ],
+        "mainSize": 20,
+        "extraSize": 9,
+        "distance": 0
+      }
+    ]
+  },
   "red-eyes": {
     "defaultId": "video",
     "lists": [

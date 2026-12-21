@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T18:26:42.339Z",
+  "generatedAt": "2026-12-21T14:08:49.573Z",
   "dataFetchedAt": "2026-11-02T14:02:14.478Z",
   "decks": [
     {
@@ -208,6 +208,26 @@
       "featured": {
         "name": "Mementoal Tecuhtlica - Combined Creation",
         "image": "img/cards/mementoal-tecuhtlica-combined-creation.jpg"
+      }
+    },
+    {
+      "slug": "quasar",
+      "name": "Quasar",
+      "format": "speed",
+      "status": "verified",
+      "updated": "2026-12-21",
+      "skill": "Bonds of the Converging Stars",
+      "scenarios": 2,
+      "stats": {
+        "decks": 0,
+        "totalDecks": 612,
+        "share": 0,
+        "tiers": {},
+        "commonTier": null
+      },
+      "featured": {
+        "name": "Shooting Quasar Dragon",
+        "image": "img/cards/shooting-quasar-dragon.jpg"
       }
     },
     {

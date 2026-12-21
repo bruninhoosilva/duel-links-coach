@@ -7245,6 +7245,560 @@
       }
     ]
   },
+  "Accel Synchro Stardust Dragon": {
+    "name": "Accel Synchro Stardust Dragon",
+    "pt": null,
+    "image": "img/cards/accel-synchro-stardust-dragon.jpg",
+    "type": "Monster",
+    "race": "Dragon",
+    "attribute": "WIND",
+    "level": 8,
+    "atk": 2500,
+    "def": 2000,
+    "monsterType": [
+      "Synchro",
+      "Effect"
+    ],
+    "text": "1 Tuner + 1+ non-Tuner monsters\r\nIf this card is Synchro Summoned: You can Special Summon 1 Level 2 or lower Tuner from your GY. During the Main Phase (Quick Effect): You can Tribute this card; Special Summon 1 \"Stardust Dragon\" from your Extra Deck (this is treated as a Synchro Summon), then, immediately after this effect resolves, Synchro Summon 1 Synchro Monster using monsters you control as material. This turn, the monsters Synchro Summoned by this effect are unaffected by your opponent's activated effects. You can only use each effect of \"Accel Synchro Stardust Dragon\" once per turn.",
+    "obtain": [
+      {
+        "kind": "set",
+        "name": "Scarred Resonance",
+        "boxType": "Main Box",
+        "amount": 1,
+        "url": "https://www.duellinksmeta.com/articles/sets/scarred-resonance/"
+      },
+      {
+        "kind": "set",
+        "name": "Anniversary Box: WCS 2026",
+        "boxType": "Main Box",
+        "amount": 3,
+        "url": "https://www.duellinksmeta.com/articles/sets/anniversary-box-wcs2026/"
+      }
+    ]
+  },
+  "Ancient Fairy Dragon": {
+    "name": "Ancient Fairy Dragon",
+    "pt": "Dragão Fada Antigo",
+    "image": "img/cards/ancient-fairy-dragon.jpg",
+    "type": "Monster",
+    "race": "Dragon",
+    "attribute": "LIGHT",
+    "level": 7,
+    "atk": 2100,
+    "def": 3000,
+    "monsterType": [
+      "Synchro",
+      "Effect"
+    ],
+    "text": "1 Tuner + 1+ non-Tuner monsters\nOnce per turn: You can Special Summon 1 Level 4 or lower monster from your hand. You cannot conduct your Battle Phase the turn you activate this effect. Once per turn: You can destroy as many Field Spells on the field as possible, and if you do, gain 1000 LP, then you can add 1 Field Spell from your Deck to your hand.",
+    "obtain": [
+      {
+        "kind": "set",
+        "name": "Secrets of the Ancients",
+        "boxType": "Mini Box",
+        "amount": 1,
+        "url": "https://www.duellinksmeta.com/articles/sets/secrets-of-the-ancients/"
+      }
+    ]
+  },
+  "Black Rose Dragon": {
+    "name": "Black Rose Dragon",
+    "pt": "Dragão da Rosa Negra",
+    "image": "img/cards/black-rose-dragon.jpg",
+    "type": "Monster",
+    "race": "Dragon",
+    "attribute": "FIRE",
+    "level": 7,
+    "atk": 2400,
+    "def": 1800,
+    "monsterType": [
+      "Synchro",
+      "Effect"
+    ],
+    "text": "1 Tuner + 1+ non-Tuner monsters\r\nWhen this card is Synchro Summoned: You can destroy all cards on the field. Once per turn: You can banish 1 Plant monster from your GY, then target 1 Defense Position monster your opponent controls; change that target to face-up Attack Position, and if you do, its ATK becomes 0 until the end of this turn.",
+    "obtain": [
+      {
+        "kind": "set",
+        "name": "Blazing Rose",
+        "boxType": "Main Box",
+        "amount": 1,
+        "url": "https://www.duellinksmeta.com/articles/sets/blazing-rose/"
+      },
+      {
+        "kind": "set",
+        "name": "Ruddy Rose Burning",
+        "boxType": "Structure Deck EX",
+        "amount": 1,
+        "url": "https://www.duellinksmeta.com/articles/ruddy-rose-burning/"
+      }
+    ]
+  },
+  "Converging Wishes": {
+    "name": "Converging Wishes",
+    "pt": "Desejos Convergentes",
+    "image": "img/cards/converging-wishes.jpg",
+    "type": "Trap",
+    "race": "Normal",
+    "attribute": null,
+    "level": null,
+    "atk": null,
+    "def": null,
+    "monsterType": [],
+    "text": "If you have 5 or more Dragon-Type Synchro Monsters with different names in your Graveyard: Special Summon 1 \"Stardust Dragon\" from your Extra Deck (this is treated as a Synchro Summon), but banish it during the End Phase. Equip it with this card. While equipped, it gains ATK equal to the combined ATK of all Dragon-Type Synchro Monsters in your Graveyard. Also while equipped, when it destroys an opponent's monster by battle: You can banish 1 Dragon-Type Synchro Monster from your Graveyard; it can attack an opponent's monster again in a row.",
+    "obtain": [
+      {
+        "kind": "set",
+        "name": "Red Supernova",
+        "boxType": "Main Box",
+        "amount": 6,
+        "url": "https://www.duellinksmeta.com/articles/sets/red-supernova/"
+      }
+    ]
+  },
+  "Crystal Clear Wing Synchro Dragon": {
+    "name": "Crystal Clear Wing Synchro Dragon",
+    "pt": "Dragão Sincro de Asas Transparentes Cristalinas",
+    "image": "img/cards/crystal-clear-wing-synchro-dragon.jpg",
+    "type": "Monster",
+    "race": "Dragon",
+    "attribute": "WIND",
+    "level": 10,
+    "atk": 3000,
+    "def": 2500,
+    "monsterType": [
+      "Synchro",
+      "Effect"
+    ],
+    "text": "1 Tuner Synchro Monster + 1 non-Tuner \"Clear Wing\" monster\r\nOnce per turn, when your opponent activates a monster effect (except during the Damage Step) (Quick Effect): You can activate this effect; until the end of this turn, this face-up card is unaffected by the activated effects of your opponent's monsters, also this card gains ATK equal to that opponent's monster's original ATK. Once per turn, when a Spell/Trap Card or effect is activated (Quick Effect): You can negate the activation, and if you do, destroy that card. If this Synchro Summoned card you control is sent to your GY by an opponent's card: You can add 1 WIND monster from your Deck to your hand.",
+    "obtain": [
+      {
+        "kind": "set",
+        "name": "Chaos Voltage",
+        "boxType": "Main Box",
+        "amount": 1,
+        "url": "https://www.duellinksmeta.com/articles/sets/chaos-voltage/"
+      }
+    ]
+  },
+  "Dark Ruler No More": {
+    "name": "Dark Ruler No More",
+    "pt": "Governante Sombrio, Não Mais!",
+    "image": "img/cards/dark-ruler-no-more.jpg",
+    "type": "Spell",
+    "race": "Normal",
+    "attribute": null,
+    "level": null,
+    "atk": null,
+    "def": null,
+    "monsterType": [],
+    "text": "Negate the effects of all face-up monsters your opponent currently controls, until the end of this turn, also, for the rest of this turn after this card resolves, your opponent takes no damage. Neither player can activate monster effects in response to this card's activation.",
+    "obtain": [
+      {
+        "kind": "set",
+        "name": "Eternal Stream",
+        "boxType": "Main Box",
+        "amount": 1,
+        "url": "https://www.duellinksmeta.com/articles/sets/eternal-stream/"
+      },
+      {
+        "kind": "set",
+        "name": "Selection Box Vol.06",
+        "boxType": "Selection Box",
+        "amount": 1,
+        "url": "https://www.duellinksmeta.com/articles/sets/selection-box-super-mini-vol-06/"
+      },
+      {
+        "kind": "set",
+        "name": "Anniversary Box Vol. 04",
+        "boxType": "Main Box",
+        "amount": 3,
+        "url": "https://www.duellinksmeta.com/articles/sets/anniversary-box-vol4/"
+      }
+    ]
+  },
+  "Formula Synchron": {
+    "name": "Formula Synchron",
+    "pt": "Fórmula Sincron",
+    "image": "img/cards/formula-synchron.jpg",
+    "type": "Monster",
+    "race": "Machine",
+    "attribute": "LIGHT",
+    "level": 2,
+    "atk": 200,
+    "def": 1500,
+    "monsterType": [
+      "Synchro",
+      "Tuner",
+      "Effect"
+    ],
+    "text": "1 Tuner + 1 non-Tuner monster\nWhen this card is Synchro Summoned: You can draw 1 card. Once per Chain, during your opponent's Main Phase, you can (Quick Effect): Immediately after this effect resolves, Synchro Summon using this card you control.",
+    "obtain": [
+      {
+        "kind": "set",
+        "name": "Stardust Nexus",
+        "boxType": "Structure Deck EX",
+        "amount": 1,
+        "url": "https://www.duellinksmeta.com/articles/sets/stardust-nexus/"
+      },
+      {
+        "kind": "set",
+        "name": "Junk Enforcers",
+        "boxType": "Structure Deck EX",
+        "amount": 1,
+        "url": "https://www.duellinksmeta.com/articles/sets/junk-enforcers/"
+      }
+    ]
+  },
+  "Life Stream Dragon": {
+    "name": "Life Stream Dragon",
+    "pt": "Dragão do Fluxo de Vida",
+    "image": "img/cards/life-stream-dragon.jpg",
+    "type": "Monster",
+    "race": "Dragon",
+    "attribute": "EARTH",
+    "level": 8,
+    "atk": 2900,
+    "def": 2400,
+    "monsterType": [
+      "Synchro",
+      "Tuner",
+      "Effect"
+    ],
+    "text": "1 Tuner + \"Power Tool Dragon\"\nWhen this card is Synchro Summoned: You can make your LP become 4000. You take no effect damage. If this face-up card on the field would be destroyed, you can banish 1 Equip Spell Card from your Graveyard instead.",
+    "obtain": [
+      {
+        "kind": "set",
+        "name": "Braver Victory",
+        "boxType": "Main Box",
+        "amount": 1,
+        "url": "https://www.duellinksmeta.com/articles/sets/braver-victory/"
+      }
+    ]
+  },
+  "On Your Mark, Get Set, DUEL!": {
+    "name": "On Your Mark, Get Set, DUEL!",
+    "pt": null,
+    "image": "img/cards/on-your-mark-get-set-duel.jpg",
+    "type": "Spell",
+    "race": "Continuous",
+    "attribute": null,
+    "level": null,
+    "atk": null,
+    "def": null,
+    "monsterType": [],
+    "text": "When this card is activated: If you control no other cards, you can add 1 \"Synchron\" monster from your Deck to your hand. Once per turn, during your Standby Phase: Place 1 Signal Counter on this card. You can remove 2 Signal Counters from your field and send this face-up card to the GY; draw 2 cards, then send 1 card from your hand to the GY. You can only activate 1 \"On Your Mark, Get Set, DUEL!\" per turn.",
+    "obtain": [
+      {
+        "kind": "set",
+        "name": "Selection Box Super Mini Vol. 04",
+        "boxType": "Selection Box Super Mini",
+        "amount": 1,
+        "url": "https://www.duellinksmeta.com/articles/sets/selection-box-super-mini-vol-04/"
+      },
+      {
+        "kind": "set",
+        "name": "Savage Shot",
+        "boxType": "Main Box",
+        "amount": 2,
+        "url": "https://www.duellinksmeta.com/articles/sets/savage-shot/"
+      },
+      {
+        "kind": "set",
+        "name": "Junk Enforcers",
+        "boxType": "Structure Deck EX",
+        "amount": 1,
+        "url": "https://www.duellinksmeta.com/articles/sets/junk-enforcers/"
+      }
+    ]
+  },
+  "Red Reign": {
+    "name": "Red Reign",
+    "pt": "Reino Vermelho",
+    "image": "img/cards/red-reign.jpg",
+    "type": "Trap",
+    "race": "Normal",
+    "attribute": null,
+    "level": null,
+    "atk": null,
+    "def": null,
+    "monsterType": [],
+    "text": "If you control a Level 8 or higher Synchro Monster: Banish all monsters on the field, except the monster(s) with the highest Level, also the remaining face-up monsters on the field are unaffected by other card effects, except their own, until the end of this turn. If a DARK Dragon Synchro Monster is Synchro Summoned to your field while this card is in your GY: You can add this card to your hand. You can only use this effect of \"Red Reign\" once per turn.",
+    "obtain": [
+      {
+        "kind": "set",
+        "name": "Pulse of the Quasars",
+        "boxType": "Mini Box",
+        "amount": 1,
+        "url": "https://www.duellinksmeta.com/articles/sets/pulse-of-the-quasars/"
+      }
+    ]
+  },
+  "Red Supernova Dragon": {
+    "name": "Red Supernova Dragon",
+    "pt": "Dragão Vermelho Super Nova",
+    "image": "img/cards/red-supernova-dragon.jpg",
+    "type": "Monster",
+    "race": "Dragon",
+    "attribute": "DARK",
+    "level": 12,
+    "atk": 4000,
+    "def": 3000,
+    "monsterType": [
+      "Synchro",
+      "Effect"
+    ],
+    "text": "3 Tuners + 1+ non-Tuner Synchro Monsters\r\nMust first be Synchro Summoned. Gains 500 ATK for each Tuner in your GY. Cannot be destroyed by your opponent's card effects. Once per turn, when your opponent's monster effect is activated, or when an opponent's monster declares an attack (Quick Effect): You can activate this effect; banish this card, also banish all cards your opponent controls. Once per turn, during your next End Phase after this card was banished by its own effect: Special Summon this banished card.",
+    "obtain": [
+      {
+        "kind": "set",
+        "name": "Red Supernova",
+        "boxType": "Main Box",
+        "amount": 1,
+        "url": "https://www.duellinksmeta.com/articles/sets/red-supernova/"
+      }
+    ]
+  },
+  "Satellite Warrior": {
+    "name": "Satellite Warrior",
+    "pt": "Guerreiro Satélite",
+    "image": "img/cards/satellite-warrior.jpg",
+    "type": "Monster",
+    "race": "Warrior",
+    "attribute": "DARK",
+    "level": 10,
+    "atk": 2500,
+    "def": 2000,
+    "monsterType": [
+      "Synchro",
+      "Effect"
+    ],
+    "text": "1 Tuner + 1+ non-Tuner Synchro Monsters\r\nIf this card is Synchro Summoned: You can target cards your opponent controls, up to the number of Synchro Monsters in your GY; destroy them, and if you do, this card gains 1000 ATK for each card destroyed. If this Synchro Summoned card is destroyed: You can Special Summon up to 3 Level 8 or lower \"Warrior\", \"Synchron\", and/or \"Stardust\" Synchro Monsters with different names from your GY. You can only use each effect of \"Satellite Warrior\" once per turn.",
+    "obtain": [
+      {
+        "kind": "set",
+        "name": "Junk Enforcers",
+        "boxType": "Structure Deck EX",
+        "amount": 1,
+        "url": "https://www.duellinksmeta.com/articles/sets/junk-enforcers/"
+      }
+    ]
+  },
+  "Scrap-Iron Sacred Statue": {
+    "name": "Scrap-Iron Sacred Statue",
+    "pt": null,
+    "image": "img/cards/scrap-iron-sacred-statue.jpg",
+    "type": "Trap",
+    "race": "Normal",
+    "attribute": null,
+    "level": null,
+    "atk": null,
+    "def": null,
+    "monsterType": [],
+    "text": "Target 1 of your Level 7 or 8 Dragon Synchro Monsters that is banished or in your GY; Special Summon it, but return it to the Extra Deck during the End Phase, also, after that, Set this card face-down instead of sending it to the GY. If this Set card in its owner's control is destroyed by an opponent's card effect: You can Special Summon 1 \"Crimson Dragon\" from your Extra Deck. You can only use each effect of \"Scrap-Iron Sacred Statue\" once per turn.",
+    "obtain": [
+      {
+        "kind": "set",
+        "name": "Red Supernova",
+        "boxType": "Main Box",
+        "amount": 8,
+        "url": "https://www.duellinksmeta.com/articles/sets/red-supernova/"
+      }
+    ]
+  },
+  "Shining Star Dragon": {
+    "name": "Shining Star Dragon",
+    "pt": null,
+    "image": "img/cards/shining-star-dragon.jpg",
+    "type": "Monster",
+    "race": "Dragon",
+    "attribute": "LIGHT",
+    "level": 4,
+    "atk": 0,
+    "def": 0,
+    "monsterType": [
+      "Tuner",
+      "Effect"
+    ],
+    "text": "During your opponent's Main Phase, if this card is in your hand (Quick Effect): You can target 1 Dragon Synchro Monster in your GY; Special Summon this card, and if you do, Special Summon the targeted monster (but its effects are negated), then, immediately after this effect resolves, you can Synchro Summon 1 Dragon Synchro Monster using this card you control. You can only use this effect of \"Shining Star Dragon\" once per turn. A Dragon monster that was Synchro Summoned using this card as material cannot be destroyed by battle.",
+    "obtain": [
+      {
+        "kind": "set",
+        "name": "Red Supernova",
+        "boxType": "Main Box",
+        "amount": 1,
+        "url": "https://www.duellinksmeta.com/articles/sets/red-supernova/"
+      }
+    ]
+  },
+  "Shooting Quasar Dragon": {
+    "name": "Shooting Quasar Dragon",
+    "pt": "Dragão da Explosão Quasar",
+    "image": "img/cards/shooting-quasar-dragon.jpg",
+    "type": "Monster",
+    "race": "Dragon",
+    "attribute": "LIGHT",
+    "level": 12,
+    "atk": 4000,
+    "def": 4000,
+    "monsterType": [
+      "Synchro",
+      "Effect"
+    ],
+    "text": "1 Tuner Synchro Monster + 2 or more non-Tuner Synchro Monsters\nMust be Synchro Summoned, and cannot be Special Summoned by other ways. This card's maximum number of attacks per Battle Phase equals the number of non-Tuner monsters used as its Synchro Material. Once per turn, during either player's turn, when a card or effect is activated: You can negate the activation, and if you do, destroy it. When this card leaves the field: You can Special Summon 1 \"Shooting Star Dragon\" from your Extra Deck.",
+    "obtain": [
+      {
+        "kind": "set",
+        "name": "Pulse of the Quasars",
+        "boxType": "Mini Box",
+        "amount": 1,
+        "url": "https://www.duellinksmeta.com/articles/sets/pulse-of-the-quasars/"
+      },
+      {
+        "kind": "set",
+        "name": "Shooting Riders",
+        "boxType": "Pickup Box",
+        "amount": 1,
+        "url": "https://www.duellinksmeta.com/articles/sets/shooting-riders/"
+      },
+      {
+        "kind": "set",
+        "name": "Anniversary Box: WCS 2026",
+        "boxType": "Main Box",
+        "amount": 3,
+        "url": "https://www.duellinksmeta.com/articles/sets/anniversary-box-wcs2026/"
+      }
+    ]
+  },
+  "Shooting Star Dragon": {
+    "name": "Shooting Star Dragon",
+    "pt": "Dragão da Explosão Estelar",
+    "image": "img/cards/shooting-star-dragon.jpg",
+    "type": "Monster",
+    "race": "Dragon",
+    "attribute": "WIND",
+    "level": 10,
+    "atk": 3300,
+    "def": 2500,
+    "monsterType": [
+      "Synchro",
+      "Effect"
+    ],
+    "text": "1 Tuner Synchro Monster + \"Stardust Dragon\"\nOnce per turn: You can excavate the top 5 cards of your Deck, shuffle them back in, also this card's maximum number of attacks per Battle Phase this turn equals the number of Tuner monsters excavated. Once per turn, during either player's turn, when a card or effect is activated that would destroy a card(s) on the field: You can negate the effect, and if you do, destroy it. Once per turn, when an opponent's monster declares an attack: You can target the attacking monster; banish this card, and if you do, negate that attack. During the next End Phase: Special Summon this card banished by this effect.",
+    "obtain": [
+      {
+        "kind": "other",
+        "name": "Special Campaigns",
+        "url": null
+      },
+      {
+        "kind": "other",
+        "name": "Lifetime Missions",
+        "url": null
+      },
+      {
+        "kind": "other",
+        "name": "Event Special Packs",
+        "url": null
+      }
+    ]
+  },
+  "Stardust Dragon": {
+    "name": "Stardust Dragon",
+    "pt": "Dragão da Poeira Estelar",
+    "image": "img/cards/stardust-dragon.jpg",
+    "type": "Monster",
+    "race": "Dragon",
+    "attribute": "WIND",
+    "level": 8,
+    "atk": 2500,
+    "def": 2000,
+    "monsterType": [
+      "Synchro",
+      "Effect"
+    ],
+    "text": "1 Tuner + 1+ non-Tuner monsters\r\nWhen a card or effect is activated that would destroy a card(s) on the field (Quick Effect): You can Tribute this card; negate the activation, and if you do, destroy it. During the End Phase, if this effect was activated this turn (and was not negated): You can Special Summon this card from your GY.",
+    "obtain": [
+      {
+        "kind": "set",
+        "name": "Stardust Nexus",
+        "boxType": "Structure Deck EX",
+        "amount": 1,
+        "url": "https://www.duellinksmeta.com/articles/sets/stardust-nexus/"
+      }
+    ]
+  },
+  "Stardust Synchron": {
+    "name": "Stardust Synchron",
+    "pt": "Sincron da Poeira Estelar",
+    "image": "img/cards/stardust-synchron.jpg",
+    "type": "Monster",
+    "race": "Machine",
+    "attribute": "LIGHT",
+    "level": 4,
+    "atk": 1500,
+    "def": 1000,
+    "monsterType": [
+      "Effect",
+      "Tuner"
+    ],
+    "text": "If this card is in your hand or GY: You can Tribute 1 monster; Special Summon this card, but banish it when it leaves the field, also, you cannot Special Summon monsters from the Extra Deck for the rest of this turn, except Synchro Monsters. If this card is Normal or Special Summoned: You can add 1 Spell/Trap from your Deck to your hand that specifically lists \"Stardust Dragon\" in its text. You can only use each effect of \"Stardust Synchron\" once per turn.",
+    "obtain": [
+      {
+        "kind": "set",
+        "name": "Red Supernova",
+        "boxType": "Main Box",
+        "amount": 1,
+        "url": "https://www.duellinksmeta.com/articles/sets/red-supernova/"
+      }
+    ]
+  },
+  "Stardust Trail": {
+    "name": "Stardust Trail",
+    "pt": "Rastro da Poeira Estelar",
+    "image": "img/cards/stardust-trail.jpg",
+    "type": "Monster",
+    "race": "Dragon",
+    "attribute": "LIGHT",
+    "level": 4,
+    "atk": 500,
+    "def": 2000,
+    "monsterType": [
+      "Effect"
+    ],
+    "text": "If a monster you control is Tributed (except during the Damage Step): You can Special Summon this card from your hand or GY, but banish it when it leaves the field. If a \"Warrior\", \"Synchron\", or \"Stardust\" Synchro Monster is Synchro Summoned using this card as material: You can Special Summon 1 \"Stardust Token\" (Dragon/LIGHT/Level 1/ATK 0/DEF 0). You can only use each effect of \"Stardust Trail\" once per turn.",
+    "obtain": [
+      {
+        "kind": "set",
+        "name": "Junk Enforcers",
+        "boxType": "Structure Deck EX",
+        "amount": 1,
+        "url": "https://www.duellinksmeta.com/articles/sets/junk-enforcers/"
+      }
+    ]
+  },
+  "Synchro Overtop": {
+    "name": "Synchro Overtop",
+    "pt": null,
+    "image": "img/cards/synchro-overtop.jpg",
+    "type": "Spell",
+    "race": "Normal",
+    "attribute": null,
+    "level": null,
+    "atk": null,
+    "def": null,
+    "monsterType": [],
+    "text": "Target any number of Level 7 or 8 Dragon Synchro Monsters in your GY; Special Summon them in Defense Position, but their Levels become 1 and their effects are negated, also you cannot Special Summon monsters from the Extra Deck for the rest of this turn, except Synchro Monsters. When a Synchro Monster you control is destroyed by battle: You can banish this card from your GY; Special Summon 1 \"Crimson Dragon\" from your Extra Deck. You can only use each effect of \"Synchro Overtop\" once per turn.",
+    "obtain": [
+      {
+        "kind": "set",
+        "name": "Red Supernova",
+        "boxType": "Main Box",
+        "amount": 8,
+        "url": "https://www.duellinksmeta.com/articles/sets/red-supernova/"
+      }
+    ]
+  },
   "Alba-Lenatus the Abyss Dragon": {
     "name": "Alba-Lenatus the Abyss Dragon",
     "pt": "Alba-Lenatus, o Dragão do Abismo",
@@ -8971,67 +9525,6 @@
         "name": "Anniversary Box Vol. 04",
         "boxType": "Main Box",
         "amount": 9,
-        "url": "https://www.duellinksmeta.com/articles/sets/anniversary-box-vol4/"
-      }
-    ]
-  },
-  "Crystal Clear Wing Synchro Dragon": {
-    "name": "Crystal Clear Wing Synchro Dragon",
-    "pt": "Dragão Sincro de Asas Transparentes Cristalinas",
-    "image": "img/cards/crystal-clear-wing-synchro-dragon.jpg",
-    "type": "Monster",
-    "race": "Dragon",
-    "attribute": "WIND",
-    "level": 10,
-    "atk": 3000,
-    "def": 2500,
-    "monsterType": [
-      "Synchro",
-      "Effect"
-    ],
-    "text": "1 Tuner Synchro Monster + 1 non-Tuner \"Clear Wing\" monster\r\nOnce per turn, when your opponent activates a monster effect (except during the Damage Step) (Quick Effect): You can activate this effect; until the end of this turn, this face-up card is unaffected by the activated effects of your opponent's monsters, also this card gains ATK equal to that opponent's monster's original ATK. Once per turn, when a Spell/Trap Card or effect is activated (Quick Effect): You can negate the activation, and if you do, destroy that card. If this Synchro Summoned card you control is sent to your GY by an opponent's card: You can add 1 WIND monster from your Deck to your hand.",
-    "obtain": [
-      {
-        "kind": "set",
-        "name": "Chaos Voltage",
-        "boxType": "Main Box",
-        "amount": 1,
-        "url": "https://www.duellinksmeta.com/articles/sets/chaos-voltage/"
-      }
-    ]
-  },
-  "Dark Ruler No More": {
-    "name": "Dark Ruler No More",
-    "pt": "Governante Sombrio, Não Mais!",
-    "image": "img/cards/dark-ruler-no-more.jpg",
-    "type": "Spell",
-    "race": "Normal",
-    "attribute": null,
-    "level": null,
-    "atk": null,
-    "def": null,
-    "monsterType": [],
-    "text": "Negate the effects of all face-up monsters your opponent currently controls, until the end of this turn, also, for the rest of this turn after this card resolves, your opponent takes no damage. Neither player can activate monster effects in response to this card's activation.",
-    "obtain": [
-      {
-        "kind": "set",
-        "name": "Eternal Stream",
-        "boxType": "Main Box",
-        "amount": 1,
-        "url": "https://www.duellinksmeta.com/articles/sets/eternal-stream/"
-      },
-      {
-        "kind": "set",
-        "name": "Selection Box Vol.06",
-        "boxType": "Selection Box",
-        "amount": 1,
-        "url": "https://www.duellinksmeta.com/articles/sets/selection-box-super-mini-vol-06/"
-      },
-      {
-        "kind": "set",
-        "name": "Anniversary Box Vol. 04",
-        "boxType": "Main Box",
-        "amount": 3,
         "url": "https://www.duellinksmeta.com/articles/sets/anniversary-box-vol4/"
       }
     ]
