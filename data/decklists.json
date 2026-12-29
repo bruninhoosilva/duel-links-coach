@@ -7488,14 +7488,14 @@
     ]
   },
   "red-eyes": {
-    "defaultId": "video",
+    "defaultId": "video-ignister",
     "lists": [
       {
-        "id": "video",
+        "id": "video-ignister",
         "video": true,
         "author": "IgnisterPRC",
         "event": "Video list",
-        "created": "2026-10-19",
+        "created": "2026-12-28",
         "url": "https://www.youtube.com/watch?v=oqe4dA51cTA",
         "tier": null,
         "main": [
@@ -7599,6 +7599,110 @@
           },
           {
             "name": "S:P Little Knight",
+            "count": 1
+          }
+        ],
+        "mainSize": 30,
+        "extraSize": 9,
+        "distance": 0
+      },
+      {
+        "id": "video-triple",
+        "video": true,
+        "author": "PaeppTricks",
+        "event": "Video list",
+        "created": "2026-12-28",
+        "url": "https://www.youtube.com/watch?v=jc8hzJ8y3e4",
+        "tier": null,
+        "main": [
+          {
+            "name": "Lord of the Red",
+            "count": 3
+          },
+          {
+            "name": "Sauge de Fleur",
+            "count": 3
+          },
+          {
+            "name": "Red-Eyes Black Meteor Dragon",
+            "count": 3
+          },
+          {
+            "name": "Dark Magician Girl",
+            "count": 1
+          },
+          {
+            "name": "Red-Eyes Wyvern",
+            "count": 1
+          },
+          {
+            "name": "Magician's Rod",
+            "count": 3
+          },
+          {
+            "name": "Red-Eyes Black Dragon",
+            "count": 2
+          },
+          {
+            "name": "Dark Magical Curtain",
+            "count": 3
+          },
+          {
+            "name": "Red-Eyes Transmigration",
+            "count": 3
+          },
+          {
+            "name": "Pre-Preparation of Rites",
+            "count": 1
+          },
+          {
+            "name": "Soul Servant",
+            "count": 2
+          },
+          {
+            "name": "The Gaze of Timaeus",
+            "count": 1
+          },
+          {
+            "name": "Red-Eyes Insight",
+            "count": 3
+          },
+          {
+            "name": "Red-Eyes Spirit",
+            "count": 1
+          }
+        ],
+        "extra": [
+          {
+            "name": "Red-Eyes Dark Dragoon",
+            "count": 2
+          },
+          {
+            "name": "Master of Chaos",
+            "count": 1
+          },
+          {
+            "name": "Super Starslayer TY-PHON - Sky Crisis",
+            "count": 1
+          },
+          {
+            "name": "Dingirsu, the Orcust of the Evening Star",
+            "count": 1
+          },
+          {
+            "name": "Dark Armed, the Dragon of Annihilation",
+            "count": 1
+          },
+          {
+            "name": "S:P Little Knight",
+            "count": 1
+          },
+          {
+            "name": "Underworld Goddess of the Closed World",
+            "count": 1
+          },
+          {
+            "name": "Moon of the Closed Heaven",
             "count": 1
           }
         ],

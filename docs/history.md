@@ -83,6 +83,9 @@ What was built, in order, and why. Dates are the days the work was done (the git
 ## 2026-12-18: Marincess, a new Speed guide read from a video without commentary
 - Playmaker Yu-Gi-Oh!'s Deep Blue of the Mother Ocean deck: two play lines (going first and going second), each step with its reason (protection, negation or ATK).
 
+## 2026-12-28: Red-Eyes Triple Dragoon, a second Red-Eyes build
+- PaeppTricks' 30-card list with the Dark Magician engine, two going-first and two going-second lines, read from four replays.
+
 ## 2026-12-21: Swordsoul Albaz, a third build in the Swordsoul guide
 - Zetafit Gaming's 23-card Swordsoul list (three Fallen of Albaz, three Forbidden Droplet, The Abyss Dragon Swordsoul), battle only: a going-first line (Chixiao, Chengying, Dragite) and a going-second line (Ecclesia into Albaz into Mirrorjade, then Chixiao and Chengying). The builds comparison and the deck page now handle three or more builds.
 

@@ -16461,12 +16461,12 @@
     "deck": "Red-Eyes",
     "format": "speed",
     "status": "verified",
-    "updated": "2026-10-19",
+    "updated": "2026-12-28",
     "featuredCard": "Red-Eyes Black Dragon",
     "skill": {
       "name": "Red-Eyes Armament",
       "enablerCards": [],
-      "trigger": "Needs a total of 15 or more Red-Eyes cards and/or Lord of the Red in your deck. This list has exactly 15, so do not replace a Red-Eyes card with a non-Red-Eyes card or the skill is off. Both effects can be used once per Duel.",
+      "trigger": "Needs a total of 15 or more Red-Eyes cards and/or Lord of the Red in your deck. The IgnisterPRC list has exactly 15, so do not replace a Red-Eyes card there. The Triple Dragoon list has a little more (the creator recommends about 17). Both effects can be used once per Duel.",
       "enabler": "Effect 1: reveal Red-Eyes Black Dragon, Lord of the Red or Red-Eyes Transmigration from your hand, add Lord of the Red or Red-Eyes Transmigration from your deck, then add 1 Red-Eyes card. Effect 2: if you control a Red-Eyes monster (or the opponent controls a monster), add 1 of 5 monsters from outside your deck, send the others to the Graveyard, then add Polymerization.",
       "adds": [
         {
@@ -16508,27 +16508,35 @@
         "creator": "IgnisterPRC",
         "language": "Portuguese",
         "url": "https://www.youtube.com/watch?v=oqe4dA51cTA"
+      },
+      {
+        "title": "KING OF GAMES RED EYES! TRIPLE DRAGOON, ANTI LAVA GOLEM, DROLL & DROPLET!",
+        "creator": "PaeppTricks",
+        "language": "English",
+        "url": "https://www.youtube.com/watch?v=jc8hzJ8y3e4"
       }
     ],
-    "gamePlan": "This is Red-Eyes Black Dragon updated to make two Red-Eyes Dark Dragoons on turn one, with a Despia and Bystial engine in the same deck. It needs a skill starter (Red-Eyes Black Dragon, Lord of the Red or Red-Eyes Transmigration) plus Aluber the Jester of Despia: the skill brings the ritual pieces and Meteor Dragon, Polymerization makes the first Dragoon with Dark Magician, and Aluber starts Branded Fusion and Albion, which makes the second Dragoon. You finish by Ritual Summoning Lord of the Red. Without Aluber you fall back on a Hieratic Seal, one Dragoon and Lord of the Red. The result is two omni-negates and a ritual monster that destroys Spells and Traps, about five or six interactions, plus 6 tech cards (Nibiru, Droll & Lock Bird and the Bystials) in the other slots.",
+    "gamePlan": "This is Red-Eyes Black Dragon updated to make two Red-Eyes Dark Dragoons on turn one, with a Despia and Bystial engine in the same deck. It needs a skill starter (Red-Eyes Black Dragon, Lord of the Red or Red-Eyes Transmigration) plus Aluber the Jester of Despia: the skill brings the ritual pieces and Meteor Dragon, Polymerization makes the first Dragoon with Dark Magician, and Aluber starts Branded Fusion and Albion, which makes the second Dragoon. You finish by Ritual Summoning Lord of the Red. Without Aluber you fall back on a Hieratic Seal, one Dragoon and Lord of the Red. The result is two omni-negates and a ritual monster that destroys Spells and Traps, about five or six interactions, plus 6 tech cards (Nibiru, Droll & Lock Bird and the Bystials) in the other slots. The second build, PaeppTricks' Triple Dragoon, drops the Despia engine and the hand traps for a Dark Magician engine (Magician's Rod, Dark Magical Curtain, Soul Servant and The Gaze of Timaeus): make one Dragoon first, Ritual Summon Lord of the Red, keep Red-Eyes Spirit and The Gaze of Timaeus Set, and you can negate up to three times with two Dragoons, because one of them comes back.",
     "strengths": [
       "Two Red-Eyes Dark Dragoons cannot be targeted or destroyed by card effects, and each negates once per turn: you are immune to most hand traps.",
       "Lord of the Red destroys Spells and Traps, so it is very strong against decks with Continuous Spells and Traps, like Sarcophagus and Snake-Eye.",
       "Even with a bad hand without Aluber you still get a decent board (a Dragoon, Lord of the Red and a Seal).",
-      "The deck keeps cards in hand and draws through Branded Regained and the Bystials."
+      "The deck keeps cards in hand and draws through Branded Regained and the Bystials.",
+      "Triple Dragoon build: it also plays well going second, with several ways to destroy or remove cards, and it can get through Lava Golem when Red-Eyes Spirit and The Gaze of Timaeus are Set."
     ],
     "weaknesses": [
       "The best line is a two-card combo: a skill starter plus Aluber. Without both you play the shorter lines.",
       "There are only 15 slots outside the Red-Eyes cards, because the skill needs 15 Red-Eyes cards, so the deck has little room for extras.",
       "Branded Fusion locks you to Fusion Monsters from the Extra Deck for the turn, so make the Dragoon and any other Extra Deck monster first.",
-      "The Dragoon's negate costs a discard, so you cannot spend your whole hand, and a Kaiju or Lava Golem can still remove it (Red-Eyes Spirit helps)."
+      "The Dragoon's negate costs a discard, so you cannot spend your whole hand, and a Kaiju or Lava Golem can still remove it (Red-Eyes Spirit helps).",
+      "Triple Dragoon build: it plays no staples, and PaeppTricks says Icejade Curse is its one real problem going second unless you draw Sauge de Fleur."
     ],
     "cards": [
       {
         "name": "Red-Eyes Black Dragon",
         "role": "starter",
         "copies": 3,
-        "note": "The Normal Monster the deck is built around. Reveal it to start the skill, use it as Fusion Material for Red-Eyes Dark Dragoon (with Dark Magician), and send it to the Graveyard as the cost of Red-Eyes Black Meteor Dragon. In the Graveyard it also pays for Red-Eyes Transmigration."
+        "note": "The Normal Monster the deck is built around. Reveal it to start the skill, use it as Fusion Material for Red-Eyes Dark Dragoon (with Dark Magician), and send it to the Graveyard as the cost of Red-Eyes Black Meteor Dragon. In the Graveyard it also pays for Red-Eyes Transmigration. The Triple Dragoon build plays 2."
       },
       {
         "name": "Lord of the Red",
@@ -16545,8 +16553,8 @@
       {
         "name": "Red-Eyes Insight",
         "role": "starter",
-        "copies": 2,
-        "note": "Sends a Red-Eyes monster from your hand or deck to the Graveyard and adds a Red-Eyes Spell or Trap (not another Insight). It counts as one of the deck's 11 starters and is how you search Red-Eyes Spirit when your hand is already good. A third copy would fill a Red-Eyes slot, but the creator prefers the Trap because a dead Insight in a full hand does nothing."
+        "copies": 3,
+        "note": "Sends a Red-Eyes monster from your hand or deck to the Graveyard and adds a Red-Eyes Spell or Trap (not another Insight). It counts as one of the deck's 11 starters and is how you search Red-Eyes Spirit when your hand is already good. A third copy would fill a Red-Eyes slot, but the creator prefers the Trap because a dead Insight in a full hand does nothing. The Triple Dragoon build plays 3."
       },
       {
         "name": "Red-Eyes Black Meteor Dragon",
@@ -16648,7 +16656,17 @@
         "name": "Red-Eyes Dark Dragoon",
         "role": "payoff",
         "copies": 2,
-        "note": "The two Dragoons are the goal. It cannot be destroyed by card effects and cannot be targeted, it destroys monsters and burns for their ATK, and once per turn it discards a card to negate an activation and destroy that card (it is an omni-negate). Two of them mean two omni-negates that are hard to remove. Made with Dark Magician plus Red-Eyes Black Dragon or a Dragon Effect Monster."
+        "note": "The two Dragoons are the goal. It cannot be destroyed by card effects and cannot be targeted, it destroys monsters and burns for their ATK, and once per turn it discards a card to negate an activation and destroy that card (it is an omni-negate). Two of them mean two omni-negates that are hard to remove. Made with Dark Magician plus Red-Eyes Black Dragon or a Dragon Effect Monster.",
+        "substitutes": [
+          {
+            "name": "Dark Paladin",
+            "why": "Triple Dragoon build: if you have only one Dragoon, PaeppTricks suggests Dark Paladin in that Extra Deck slot. You lose the third negation."
+          },
+          {
+            "name": "Dark Cavalry",
+            "why": "Triple Dragoon build: his other option if you miss the second Dragoon; he prefers Dark Paladin."
+          }
+        ]
       },
       {
         "name": "Albion the Branded Dragon",
@@ -16690,7 +16708,123 @@
         "name": "S:P Little Knight",
         "role": "removal",
         "copies": 1,
-        "note": "Link-2 the creator made once, only to put Albion into the Graveyard so Albion could set the Trap in the End Phase. It banishes a card or two monsters when it is Link Summoned using an Extra Deck monster, but you cannot attack directly that turn."
+        "note": "Link-2 the creator made once, only to put Albion into the Graveyard so Albion could set the Trap in the End Phase. It banishes a card or two monsters when it is Link Summoned using an Extra Deck monster, but you cannot attack directly that turn.",
+        "substitutes": [
+          {
+            "name": "I:P Masquerena",
+            "why": "PaeppTricks names it as a replacement if you are missing Little Knight."
+          },
+          {
+            "name": "Knightmare Phoenix",
+            "why": "PaeppTricks names it as a replacement: it destroys a Spell or Trap."
+          },
+          {
+            "name": "Knightmare Unicorn",
+            "why": "PaeppTricks names it as a replacement if you are missing Little Knight."
+          }
+        ]
+      },
+      {
+        "name": "Magician's Rod",
+        "role": "starter",
+        "copies": 3,
+        "note": "Triple Dragoon build: your Normal Summon. It searches Soul Servant, Dark Magical Curtain or The Gaze of Timaeus, and can return from the Graveyard by Tributing a Spellcaster."
+      },
+      {
+        "name": "Dark Magical Curtain",
+        "role": "starter",
+        "copies": 3,
+        "note": "Triple Dragoon build: Special Summons Dark Magician Girl from your Deck and adds a Dark Magician Spell or Trap. Its effects lock the summoned monster for the turn."
+      },
+      {
+        "name": "Soul Servant",
+        "role": "extender",
+        "copies": 2,
+        "note": "Triple Dragoon build: puts a Dark Magician card on top of your Deck, and later draws cards from the Graveyard. Limit 2 since the December 18 banlist."
+      },
+      {
+        "name": "Pre-Preparation of Rites",
+        "role": "starter",
+        "copies": 1,
+        "note": "Triple Dragoon build: adds Red-Eyes Transmigration and Lord of the Red, which also turns on the first skill effect. The creator says to play more copies if you miss other Red-Eyes cards."
+      },
+      {
+        "name": "The Gaze of Timaeus",
+        "role": "extender",
+        "copies": 1,
+        "note": "Triple Dragoon build: with Dark Magician on the field or in the Graveyard it Fusion Summons a second Dragoon or Master of Chaos, which is banished at the end of the next turn."
+      },
+      {
+        "name": "Dark Magician Girl",
+        "role": "extender",
+        "copies": 1,
+        "note": "Triple Dragoon build: summoned by Dark Magical Curtain; a material for the Link monsters and it adds to the Soul Servant draw."
+      },
+      {
+        "name": "Sauge de Fleur",
+        "role": "removal",
+        "copies": 3,
+        "note": "Triple Dragoon build: destroys one of your monsters and any 1 card on the field while summoning itself, a Level 8 body. PaeppTricks plays it to deal with Icejade Curse.",
+        "substitutes": [
+          {
+            "name": "Spiritualism",
+            "why": "PaeppTricks: if you do not have Sauge de Fleur, play Spiritualism instead."
+          }
+        ]
+      },
+      {
+        "name": "Red-Eyes Wyvern",
+        "role": "extender",
+        "copies": 1,
+        "note": "Triple Dragoon build: in your End Phase, if you did not Normal Summon, it can be banished from the Graveyard to bring back a Red-Eyes monster such as a Dragoon."
+      },
+      {
+        "name": "Master of Chaos",
+        "role": "payoff",
+        "copies": 1,
+        "note": "Triple Dragoon build: made with The Gaze of Timaeus. It revives a LIGHT or DARK monster, and by Tributing 1 LIGHT and 1 DARK it banishes all opposing monsters."
+      },
+      {
+        "name": "Underworld Goddess of the Closed World",
+        "role": "removal",
+        "copies": 1,
+        "note": "Triple Dragoon build: going second, it can use an opposing monster as material and negates all face-up opposing monsters when summoned."
+      },
+      {
+        "name": "Moon of the Closed Heaven",
+        "role": "extender",
+        "copies": 1,
+        "note": "Triple Dragoon build: points at an opposing monster so Underworld Goddess can use it as material too.",
+        "substitutes": [
+          {
+            "name": "Knightmare Phoenix",
+            "why": "PaeppTricks plays Moon in place of Phoenix; Phoenix is the simpler choice if you want to destroy a Spell or Trap."
+          }
+        ]
+      },
+      {
+        "name": "Dark Armed, the Dragon of Annihilation",
+        "role": "removal",
+        "copies": 1,
+        "note": "Triple Dragoon build: going second, made on top of Meteor Dragon when you have exactly 5 DARK monsters in the Graveyard; detach to destroy a card."
+      },
+      {
+        "name": "Super Starslayer TY-PHON - Sky Crisis",
+        "role": "removal",
+        "copies": 1,
+        "note": "Triple Dragoon build: a surprise answer after the opponent has used the Extra Deck twice. PaeppTricks says it was never his win condition.",
+        "substitutes": [
+          {
+            "name": "I:P Masquerena",
+            "why": "PaeppTricks: if you do not have TY-PHON, replace it with something like Masquerena."
+          }
+        ]
+      },
+      {
+        "name": "Dingirsu, the Orcust of the Evening Star",
+        "role": "removal",
+        "copies": 1,
+        "note": "Triple Dragoon build: made from two Level 8 monsters, such as Lord of the Red and Sauge de Fleur; sends an opposing card to the Graveyard."
       }
     ],
     "synergies": [
@@ -16806,6 +16940,36 @@
             "name": "Hieratic Seal of the Heavenly Spheres",
             "reason": "Bystial Magnamhut is a Dragon you can Special Summon at once to be Link material for Hieratic Seal when you start without Aluber.",
             "link": "is material for"
+          }
+        ]
+      },
+      {
+        "card": "Dark Magical Curtain",
+        "partners": [
+          {
+            "name": "Soul Servant",
+            "reason": "Curtain summons Dark Magician Girl and can add Soul Servant.",
+            "link": "searches"
+          },
+          {
+            "name": "Magician's Rod",
+            "reason": "Curtain and Rod together give two Effect Monsters for a Link Summon.",
+            "link": "pairs with"
+          }
+        ]
+      },
+      {
+        "card": "The Gaze of Timaeus",
+        "partners": [
+          {
+            "name": "Red-Eyes Dark Dragoon",
+            "reason": "With Dark Magician already in your Graveyard, it makes a second Dragoon.",
+            "link": "Fusion Summons"
+          },
+          {
+            "name": "Master of Chaos",
+            "reason": "The other choice: revive a monster and clear the opposing field.",
+            "link": "Fusion Summons"
           }
         ]
       }
@@ -17152,7 +17316,9 @@
         ],
         "chainNotes": "Make the Dragoon before Branded Fusion: while Branded Fusion is active you can only Special Summon Fusion Monsters from the Extra Deck. Keep your monster negates for the cards that matter (Dragoon's negate costs a discard, so keep a card in hand for it). The creator also keeps Lord of the Red, Aluber in the Graveyard and a Trap set so he has about six interactions on the opponent's turn.",
         "endBoard": "Two Red-Eyes Dark Dragoons and Lord of the Red on the field, The Bystial Lubellion and Branded Regained active, a Branded Trap Set and Aluber in the Graveyard: two omni-negates, two destruction effects from the ritual monster, a Trap and the Graveyard monster as extra answers (about 5 or 6 interactions).",
-        "weakSpots": "The deck needs a skill starter plus Aluber: with only one of them you use the shorter lines. A negate on Albion or Branded Fusion loses the second Dragoon, and Spell/Trap removal on Branded Regained or the Trap slows the loop. The creator warns that the Dragoon's negate needs a card in hand to discard."
+        "weakSpots": "The deck needs a skill starter plus Aluber: with only one of them you use the shorter lines. A negate on Albion or Branded Fusion loses the second Dragoon, and Spell/Trap removal on Branded Regained or the Trap slows the loop. The creator warns that the Dragoon's negate needs a card in hand to discard.",
+        "build": "ignister",
+        "choice": "Going first with Aluber"
       },
       {
         "id": "no-aluber",
@@ -17480,115 +17646,2147 @@
         ],
         "chainNotes": "Without Aluber you still finish with a Dragoon, Lord of the Red and a Hieratic Seal. Keep a Bystial in hand as a hand trap, and do not use the Seal's Quick Effect without a monster to Tribute. The creator says a bad hand still gives his standard combo.",
         "endBoard": "Red-Eyes Dark Dragoon and Lord of the Red on the field, Hieratic Seal of the Heavenly Spheres in the Extra Monster Zone, Branded Regained active and Bystial Druiswurm in your hand: a negate, two destruction effects, a bounce and a Quick-Effect Bystial.",
-        "weakSpots": "There is only one Dragoon, so one negate of the Fusion or a Kaiju on it slows you down (Red-Eyes Spirit brings it back). Without Aluber you do not make the second Dragoon, and the Graveyard monsters need Branded Regained to keep paying for the Ritual."
+        "weakSpots": "There is only one Dragoon, so one negate of the Fusion or a Kaiju on it slows you down (Red-Eyes Spirit brings it back). Without Aluber you do not make the second Dragoon, and the Graveyard monsters need Branded Regained to keep paying for the Ritual.",
+        "build": "ignister",
+        "choice": "Going first without Aluber"
+      },
+      {
+        "id": "triple-first-horus",
+        "build": "triple",
+        "choice": "Going first: Lava Golem",
+        "title": "Going first against Horus: two Lava Golems, and you still negate",
+        "hand": [
+          "Red-Eyes Black Meteor Dragon",
+          "Magician's Rod",
+          "Dark Magical Curtain",
+          "Sauge de Fleur"
+        ],
+        "requires": {
+          "turn": "first",
+          "hand": [
+            "Red-Eyes Black Meteor Dragon",
+            "Dark Magical Curtain"
+          ]
+        },
+        "skillPlan": {
+          "uses": true,
+          "note": "Effect 2 comes first here (you control Meteor Dragon). Effect 1 waits until Pre-Preparation of Rites gives you a card to reveal."
+        },
+        "start": {
+          "hand": [
+            "Red-Eyes Black Meteor Dragon",
+            "Magician's Rod",
+            "Dark Magical Curtain",
+            "Sauge de Fleur"
+          ]
+        },
+        "steps": [
+          {
+            "type": "card",
+            "card": "Red-Eyes Black Meteor Dragon",
+            "action": "special-summon",
+            "reason": "No card to reveal for the first skill effect, so start with Meteor Dragon: send Red-Eyes Black Dragon from your Deck to Special Summon it.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=jc8hzJ8y3e4",
+              "timestamp": "9:53"
+            },
+            "moves": [
+              {
+                "card": "Red-Eyes Black Dragon",
+                "from": "deck",
+                "to": "graveyard"
+              },
+              {
+                "card": "Red-Eyes Black Meteor Dragon",
+                "from": "hand",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "skill",
+            "skill": "Red-Eyes Armament",
+            "when": "Effect 2, for Dark Magician and Polymerization",
+            "needs": "You control a Red-Eyes monster (Meteor Dragon).",
+            "gives": "Dark Magician and Polymerization go to your hand; the other 4 monsters go to the Graveyard.",
+            "used": true,
+            "reason": "Take Dark Magician and Polymerization so the first Extra Deck summon is Dragoon.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=jc8hzJ8y3e4",
+              "timestamp": "10:08"
+            },
+            "moves": [
+              {
+                "card": "Dark Magician",
+                "from": "deck",
+                "to": "hand"
+              },
+              {
+                "card": "Red-Eyes Black Flare Dragon",
+                "from": "deck",
+                "to": "graveyard"
+              },
+              {
+                "card": "Red-Eyes Archfiend of Lightning",
+                "from": "deck",
+                "to": "graveyard"
+              },
+              {
+                "card": "Meteor Dragon Red-Eyes Impact",
+                "from": "deck",
+                "to": "graveyard"
+              },
+              {
+                "card": "Gearfried the Red-Eyes Iron Knight",
+                "from": "deck",
+                "to": "graveyard"
+              },
+              {
+                "card": "Polymerization",
+                "from": "deck",
+                "to": "hand"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Polymerization",
+            "action": "activate",
+            "reason": "Fusion Summon Red-Eyes Dark Dragoon with Dark Magician and Meteor Dragon. Make it first: now you can negate hand traps.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=jc8hzJ8y3e4",
+              "timestamp": "10:14"
+            },
+            "moves": [
+              {
+                "card": "Polymerization",
+                "from": "hand",
+                "to": "graveyard"
+              },
+              {
+                "card": "Dark Magician",
+                "from": "hand",
+                "to": "graveyard"
+              },
+              {
+                "card": "Red-Eyes Black Meteor Dragon",
+                "from": "monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Red-Eyes Dark Dragoon",
+                "from": "extra-deck",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Dark Magical Curtain",
+            "action": "activate",
+            "reason": "Special Summon Dark Magician Girl and add Soul Servant.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=jc8hzJ8y3e4",
+              "timestamp": "10:32"
+            },
+            "moves": [
+              {
+                "card": "Dark Magical Curtain",
+                "from": "hand",
+                "to": "graveyard"
+              },
+              {
+                "card": "Dark Magician Girl",
+                "from": "deck",
+                "to": "monster-zone"
+              },
+              {
+                "card": "Soul Servant",
+                "from": "deck",
+                "to": "hand"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Soul Servant",
+            "action": "activate",
+            "reason": "Place a Dark Magician card on top of your Deck. The card itself now waits in the Graveyard for its draw.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=jc8hzJ8y3e4",
+              "timestamp": "10:41"
+            },
+            "moves": [
+              {
+                "card": "Soul Servant",
+                "from": "hand",
+                "to": "graveyard"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Magician's Rod",
+            "action": "normal-summon",
+            "reason": "Normal Summon Magician's Rod and add The Gaze of Timaeus.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=jc8hzJ8y3e4",
+              "timestamp": "10:47"
+            },
+            "moves": [
+              {
+                "card": "Magician's Rod",
+                "from": "hand",
+                "to": "monster-zone"
+              },
+              {
+                "card": "The Gaze of Timaeus",
+                "from": "deck",
+                "to": "hand"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "S:P Little Knight",
+            "action": "special-summon",
+            "reason": "Link Summon S:P Little Knight with Rod and Dark Magician Girl.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=jc8hzJ8y3e4",
+              "timestamp": "11:08"
+            },
+            "moves": [
+              {
+                "card": "Magician's Rod",
+                "from": "monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Dark Magician Girl",
+                "from": "monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "S:P Little Knight",
+                "from": "extra-deck",
+                "to": "extra-monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Soul Servant",
+            "action": "activate",
+            "reason": "Banish Soul Servant from the Graveyard and draw 2 (Dark Magician and Dark Magician Girl are in the Graveyard): Pre-Preparation of Rites and a Sauge de Fleur.",
+            "confidence": "medium",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=jc8hzJ8y3e4",
+              "timestamp": "11:10"
+            },
+            "moves": [
+              {
+                "card": "Soul Servant",
+                "from": "graveyard",
+                "to": "banished"
+              },
+              {
+                "card": "Pre-Preparation of Rites",
+                "from": "deck",
+                "to": "hand"
+              },
+              {
+                "card": "Sauge de Fleur",
+                "from": "deck",
+                "to": "hand"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Pre-Preparation of Rites",
+            "action": "activate",
+            "reason": "Add Red-Eyes Transmigration and Lord of the Red.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=jc8hzJ8y3e4",
+              "timestamp": "11:14"
+            },
+            "moves": [
+              {
+                "card": "Pre-Preparation of Rites",
+                "from": "hand",
+                "to": "graveyard"
+              },
+              {
+                "card": "Red-Eyes Transmigration",
+                "from": "deck",
+                "to": "hand"
+              },
+              {
+                "card": "Lord of the Red",
+                "from": "deck",
+                "to": "hand"
+              }
+            ]
+          },
+          {
+            "type": "skill",
+            "skill": "Red-Eyes Armament",
+            "when": "In your Main Phase (effect 1)",
+            "needs": "Reveal Red-Eyes Transmigration or Lord of the Red from your hand.",
+            "gives": "Add Lord of the Red or Red-Eyes Transmigration from your Deck, then 1 more Red-Eyes card.",
+            "used": true,
+            "reason": "Now the first effect works too: one more Lord of the Red and Red-Eyes Insight.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=jc8hzJ8y3e4",
+              "timestamp": "11:20"
+            },
+            "moves": [
+              {
+                "card": "Lord of the Red",
+                "from": "deck",
+                "to": "hand"
+              },
+              {
+                "card": "Red-Eyes Insight",
+                "from": "deck",
+                "to": "hand"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Red-Eyes Insight",
+            "action": "activate",
+            "reason": "Send a Red-Eyes monster to the Graveyard and add Red-Eyes Spirit. Which monster he sends is not shown.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=jc8hzJ8y3e4",
+              "timestamp": "11:26"
+            },
+            "moves": [
+              {
+                "card": "Red-Eyes Insight",
+                "from": "hand",
+                "to": "graveyard"
+              },
+              {
+                "card": "Red-Eyes Spirit",
+                "from": "deck",
+                "to": "hand"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Red-Eyes Transmigration",
+            "action": "activate",
+            "reason": "Ritual Summon Lord of the Red, which destroys a monster and a Spell or Trap when cards are activated. The Tributes can be Red-Eyes monsters banished from your Graveyard (8 or more Levels); which ones he banished is not shown.",
+            "confidence": "medium",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=jc8hzJ8y3e4",
+              "timestamp": "11:29"
+            },
+            "moves": [
+              {
+                "card": "Red-Eyes Transmigration",
+                "from": "hand",
+                "to": "graveyard"
+              },
+              {
+                "card": "Lord of the Red",
+                "from": "hand",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Red-Eyes Spirit",
+            "action": "set",
+            "reason": "Set Spirit: it brings Dragoon back if it gets Tributed.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=jc8hzJ8y3e4",
+              "timestamp": "11:35"
+            },
+            "moves": [
+              {
+                "card": "Red-Eyes Spirit",
+                "from": "hand",
+                "to": "spell-trap-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "The Gaze of Timaeus",
+            "action": "set",
+            "reason": "Set The Gaze of Timaeus for a second Dragoon on their turn. End your turn.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=jc8hzJ8y3e4",
+              "timestamp": "11:36"
+            },
+            "moves": [
+              {
+                "card": "The Gaze of Timaeus",
+                "from": "hand",
+                "to": "spell-trap-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Lava Golem",
+            "action": "special-summon",
+            "reason": "Opponent's turn: they Tribute your Dragoon and Lord of the Red to give you a Lava Golem.",
+            "confidence": "medium",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=jc8hzJ8y3e4",
+              "timestamp": "12:23"
+            },
+            "moves": [
+              {
+                "card": "Red-Eyes Dark Dragoon",
+                "from": "monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Lord of the Red",
+                "from": "monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Lava Golem",
+                "from": "deck",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Lava Golem",
+            "action": "special-summon",
+            "reason": "They use a second Lava Golem, Tributing Little Knight and the first Golem. You still have both Set cards.",
+            "confidence": "medium",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=jc8hzJ8y3e4",
+              "timestamp": "12:28"
+            },
+            "moves": [
+              {
+                "card": "S:P Little Knight",
+                "from": "extra-monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Lava Golem",
+                "from": "monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Lava Golem",
+                "from": "deck",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Red-Eyes Spirit",
+            "action": "activate",
+            "reason": "Special Summon the first Dragoon back from the Graveyard.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=jc8hzJ8y3e4",
+              "timestamp": "12:33"
+            },
+            "moves": [
+              {
+                "card": "Red-Eyes Spirit",
+                "from": "spell-trap-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Red-Eyes Dark Dragoon",
+                "from": "graveyard",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Red-Eyes Dark Dragoon",
+            "action": "activate",
+            "reason": "Negate Walls of the Imperial Tomb: discard a card (a Sauge de Fleur, as far as the hand shows). Dragoon gains 1000 ATK.",
+            "confidence": "medium",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=jc8hzJ8y3e4",
+              "timestamp": "12:42"
+            },
+            "moves": [
+              {
+                "card": "Sauge de Fleur",
+                "from": "hand",
+                "to": "graveyard"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "The Gaze of Timaeus",
+            "action": "activate",
+            "reason": "Shuffle Dark Magician back into your Deck and Fusion Summon the second Dragoon. That is a third negation in the same duel.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=jc8hzJ8y3e4",
+              "timestamp": "12:47"
+            },
+            "moves": [
+              {
+                "card": "The Gaze of Timaeus",
+                "from": "spell-trap-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Dark Magician",
+                "from": "graveyard",
+                "to": "deck"
+              },
+              {
+                "card": "Red-Eyes Dark Dragoon",
+                "from": "extra-deck",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Red-Eyes Dark Dragoon",
+            "action": "activate",
+            "reason": "Your turn: negate Canopic Protector with a Dragoon, discarding a card.",
+            "confidence": "medium",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=jc8hzJ8y3e4",
+              "timestamp": "13:08"
+            },
+            "moves": [
+              {
+                "card": "Sauge de Fleur",
+                "from": "hand",
+                "to": "graveyard"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Red-Eyes Dark Dragoon",
+            "action": "attack",
+            "reason": "Attack with the Dragoons for the win.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=jc8hzJ8y3e4",
+              "timestamp": "13:20"
+            },
+            "moves": []
+          }
+        ],
+        "endBoard": "Turn one: Dragoon, Lord of the Red, S:P Little Knight, with Red-Eyes Spirit and The Gaze of Timaeus Set. After both Lava Golems you rebuild two Dragoons on their turn.",
+        "chainNotes": "Keep Red-Eyes Spirit for when Dragoon leaves the field, and discard the Sauge de Fleur you cannot use for the negate.",
+        "weakSpots": "Lava Golem still removes monsters; this line survives it only because Spirit and Gaze were already Set."
+      },
+      {
+        "id": "triple-first-dm",
+        "build": "triple",
+        "choice": "Going first: three negates",
+        "title": "Going first against Dark Magician: Dragoon's negation three times",
+        "hand": [
+          "Pre-Preparation of Rites",
+          "Magician's Rod",
+          "Dark Magical Curtain",
+          "Red-Eyes Spirit"
+        ],
+        "requires": {
+          "turn": "first",
+          "hand": [
+            "Pre-Preparation of Rites"
+          ]
+        },
+        "skillPlan": {
+          "uses": true,
+          "note": "Both effects in turn one: effect 1 right after Pre-Preparation, effect 2 after Meteor Dragon is on the field."
+        },
+        "start": {
+          "hand": [
+            "Pre-Preparation of Rites",
+            "Magician's Rod",
+            "Dark Magical Curtain",
+            "Red-Eyes Spirit"
+          ]
+        },
+        "steps": [
+          {
+            "type": "card",
+            "card": "Pre-Preparation of Rites",
+            "action": "activate",
+            "reason": "Add Red-Eyes Transmigration and Lord of the Red.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=jc8hzJ8y3e4",
+              "timestamp": "13:39"
+            },
+            "moves": [
+              {
+                "card": "Pre-Preparation of Rites",
+                "from": "hand",
+                "to": "graveyard"
+              },
+              {
+                "card": "Red-Eyes Transmigration",
+                "from": "deck",
+                "to": "hand"
+              },
+              {
+                "card": "Lord of the Red",
+                "from": "deck",
+                "to": "hand"
+              }
+            ]
+          },
+          {
+            "type": "skill",
+            "skill": "Red-Eyes Armament",
+            "when": "In your Main Phase (effect 1)",
+            "needs": "Reveal Red-Eyes Transmigration or Lord of the Red from your hand.",
+            "gives": "Add Lord of the Red or Red-Eyes Transmigration from your Deck, then 1 more Red-Eyes card.",
+            "used": true,
+            "reason": "Without Meteor Dragon in hand, take it here: it is how you get a Red-Eyes monster on the field without your Normal Summon.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=jc8hzJ8y3e4",
+              "timestamp": "13:42"
+            },
+            "moves": [
+              {
+                "card": "Lord of the Red",
+                "from": "deck",
+                "to": "hand"
+              },
+              {
+                "card": "Red-Eyes Black Meteor Dragon",
+                "from": "deck",
+                "to": "hand"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Red-Eyes Black Meteor Dragon",
+            "action": "special-summon",
+            "reason": "Send Red-Eyes Black Dragon from your Deck to Special Summon Meteor Dragon.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=jc8hzJ8y3e4",
+              "timestamp": "13:57"
+            },
+            "moves": [
+              {
+                "card": "Red-Eyes Black Dragon",
+                "from": "deck",
+                "to": "graveyard"
+              },
+              {
+                "card": "Red-Eyes Black Meteor Dragon",
+                "from": "hand",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "skill",
+            "skill": "Red-Eyes Armament",
+            "when": "Effect 2, for Dark Magician and Polymerization",
+            "needs": "You control a Red-Eyes monster (Meteor Dragon).",
+            "gives": "Dark Magician and Polymerization go to your hand; the other 4 monsters go to the Graveyard.",
+            "used": true,
+            "reason": "Take Dark Magician and Polymerization.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=jc8hzJ8y3e4",
+              "timestamp": "14:00"
+            },
+            "moves": [
+              {
+                "card": "Dark Magician",
+                "from": "deck",
+                "to": "hand"
+              },
+              {
+                "card": "Red-Eyes Black Flare Dragon",
+                "from": "deck",
+                "to": "graveyard"
+              },
+              {
+                "card": "Red-Eyes Archfiend of Lightning",
+                "from": "deck",
+                "to": "graveyard"
+              },
+              {
+                "card": "Meteor Dragon Red-Eyes Impact",
+                "from": "deck",
+                "to": "graveyard"
+              },
+              {
+                "card": "Gearfried the Red-Eyes Iron Knight",
+                "from": "deck",
+                "to": "graveyard"
+              },
+              {
+                "card": "Polymerization",
+                "from": "deck",
+                "to": "hand"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Polymerization",
+            "action": "activate",
+            "reason": "Dragoon must be your first Extra Deck summon, in a Main Monster Zone, so you can negate hand traps.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=jc8hzJ8y3e4",
+              "timestamp": "14:18"
+            },
+            "moves": [
+              {
+                "card": "Polymerization",
+                "from": "hand",
+                "to": "graveyard"
+              },
+              {
+                "card": "Dark Magician",
+                "from": "hand",
+                "to": "graveyard"
+              },
+              {
+                "card": "Red-Eyes Black Meteor Dragon",
+                "from": "monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Red-Eyes Dark Dragoon",
+                "from": "extra-deck",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Dark Magical Curtain",
+            "action": "activate",
+            "reason": "Special Summon Dark Magician Girl and add Soul Servant.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=jc8hzJ8y3e4",
+              "timestamp": "14:27"
+            },
+            "moves": [
+              {
+                "card": "Dark Magical Curtain",
+                "from": "hand",
+                "to": "graveyard"
+              },
+              {
+                "card": "Dark Magician Girl",
+                "from": "deck",
+                "to": "monster-zone"
+              },
+              {
+                "card": "Soul Servant",
+                "from": "deck",
+                "to": "hand"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Soul Servant",
+            "action": "activate",
+            "reason": "Place a Dark Magician card on top of your Deck.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=jc8hzJ8y3e4",
+              "timestamp": "14:30"
+            },
+            "moves": [
+              {
+                "card": "Soul Servant",
+                "from": "hand",
+                "to": "graveyard"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Magician's Rod",
+            "action": "normal-summon",
+            "reason": "Normal Summon Rod and add The Gaze of Timaeus.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=jc8hzJ8y3e4",
+              "timestamp": "14:36"
+            },
+            "moves": [
+              {
+                "card": "Magician's Rod",
+                "from": "hand",
+                "to": "monster-zone"
+              },
+              {
+                "card": "The Gaze of Timaeus",
+                "from": "deck",
+                "to": "hand"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "S:P Little Knight",
+            "action": "special-summon",
+            "reason": "Link Summon S:P Little Knight with Rod and Dark Magician Girl.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=jc8hzJ8y3e4",
+              "timestamp": "14:42"
+            },
+            "moves": [
+              {
+                "card": "Magician's Rod",
+                "from": "monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Dark Magician Girl",
+                "from": "monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "S:P Little Knight",
+                "from": "extra-deck",
+                "to": "extra-monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Soul Servant",
+            "action": "activate",
+            "reason": "Banish Soul Servant and draw 2 free cards (a Red-Eyes Insight and a second Curtain, as far as the hand shows).",
+            "confidence": "medium",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=jc8hzJ8y3e4",
+              "timestamp": "14:45"
+            },
+            "moves": [
+              {
+                "card": "Soul Servant",
+                "from": "graveyard",
+                "to": "banished"
+              },
+              {
+                "card": "Red-Eyes Insight",
+                "from": "deck",
+                "to": "hand"
+              },
+              {
+                "card": "Dark Magical Curtain",
+                "from": "deck",
+                "to": "hand"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Red-Eyes Transmigration",
+            "action": "activate",
+            "reason": "Ritual Summon Lord of the Red. The Tributes can be Red-Eyes monsters banished from your Graveyard (8 or more Levels); which ones he banished is not shown.",
+            "confidence": "medium",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=jc8hzJ8y3e4",
+              "timestamp": "14:48"
+            },
+            "moves": [
+              {
+                "card": "Red-Eyes Transmigration",
+                "from": "hand",
+                "to": "graveyard"
+              },
+              {
+                "card": "Lord of the Red",
+                "from": "hand",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Red-Eyes Insight",
+            "action": "activate",
+            "reason": "Thin the Deck: send a Red-Eyes monster and add another Red-Eyes Transmigration.",
+            "confidence": "medium",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=jc8hzJ8y3e4",
+              "timestamp": "14:52"
+            },
+            "moves": [
+              {
+                "card": "Red-Eyes Insight",
+                "from": "hand",
+                "to": "graveyard"
+              },
+              {
+                "card": "Red-Eyes Transmigration",
+                "from": "deck",
+                "to": "hand"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Red-Eyes Spirit",
+            "action": "set",
+            "reason": "Set Red-Eyes Spirit.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=jc8hzJ8y3e4",
+              "timestamp": "14:54"
+            },
+            "moves": [
+              {
+                "card": "Red-Eyes Spirit",
+                "from": "hand",
+                "to": "spell-trap-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "The Gaze of Timaeus",
+            "action": "set",
+            "reason": "Set The Gaze of Timaeus and end your turn. You have three negations, so use them one at a time.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=jc8hzJ8y3e4",
+              "timestamp": "14:55"
+            },
+            "moves": [
+              {
+                "card": "The Gaze of Timaeus",
+                "from": "hand",
+                "to": "spell-trap-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Red-Eyes Dark Dragoon",
+            "action": "activate",
+            "reason": "Opponent's turn, first negation: negate Illusion of Chaos by discarding a card (your spare Curtain).",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=jc8hzJ8y3e4",
+              "timestamp": "15:12"
+            },
+            "moves": [
+              {
+                "card": "Dark Magical Curtain",
+                "from": "hand",
+                "to": "graveyard"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "The Gaze of Timaeus",
+            "action": "activate",
+            "reason": "Right after it, activate The Gaze of Timaeus for the second Dragoon (it returns Dark Magician to the Deck).",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=jc8hzJ8y3e4",
+              "timestamp": "15:18"
+            },
+            "moves": [
+              {
+                "card": "The Gaze of Timaeus",
+                "from": "spell-trap-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Dark Magician",
+                "from": "graveyard",
+                "to": "deck"
+              },
+              {
+                "card": "Red-Eyes Dark Dragoon",
+                "from": "extra-deck",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Magician's Rod",
+            "action": "activate",
+            "reason": "Because you activated a Spell on their turn, Rod in the Graveyard can Tribute the Dragoon that already negated and return to your hand.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=jc8hzJ8y3e4",
+              "timestamp": "15:36"
+            },
+            "moves": [
+              {
+                "card": "Red-Eyes Dark Dragoon",
+                "from": "monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Magician's Rod",
+                "from": "graveyard",
+                "to": "hand"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Red-Eyes Dark Dragoon",
+            "action": "activate",
+            "reason": "Second negation: negate their Dark Magical Curtain, discarding Rod.",
+            "confidence": "medium",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=jc8hzJ8y3e4",
+              "timestamp": "15:48"
+            },
+            "moves": [
+              {
+                "card": "Magician's Rod",
+                "from": "hand",
+                "to": "graveyard"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Red-Eyes Spirit",
+            "action": "activate",
+            "reason": "Revive the Tributed Dragoon, ready to negate again.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=jc8hzJ8y3e4",
+              "timestamp": "15:54"
+            },
+            "moves": [
+              {
+                "card": "Red-Eyes Spirit",
+                "from": "spell-trap-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Red-Eyes Dark Dragoon",
+                "from": "graveyard",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Red-Eyes Dark Dragoon",
+            "action": "activate",
+            "reason": "Third negation: negate The Eye of Timaeus. Their play is over and they concede after a last attempt.",
+            "confidence": "medium",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=jc8hzJ8y3e4",
+              "timestamp": "16:30"
+            },
+            "moves": [
+              {
+                "card": "Red-Eyes Transmigration",
+                "from": "hand",
+                "to": "graveyard"
+              }
+            ]
+          }
+        ],
+        "endBoard": "Turn one: Dragoon, Lord of the Red, S:P Little Knight, with Red-Eyes Spirit and The Gaze of Timaeus Set. That is up to three Dragoon negations plus Lord of the Red and Little Knight.",
+        "chainNotes": "Use one negation at a time. Activate The Gaze of Timaeus before using Rod, so Rod can Tribute the used Dragoon; then Spirit brings that Dragoon back.",
+        "weakSpots": "Each negation costs a discard. A Dragoon made by The Gaze of Timaeus is banished at the end of the next turn."
+      },
+      {
+        "id": "triple-second-snake-eye",
+        "build": "triple",
+        "choice": "Going second: Goddess finish",
+        "title": "Going second against Snake-Eye: Lord of the Red, Goddess and Master of Chaos",
+        "hand": [
+          "Red-Eyes Transmigration",
+          "Lord of the Red",
+          "Red-Eyes Insight",
+          "Sauge de Fleur"
+        ],
+        "requires": {
+          "turn": "second",
+          "anyOf": [
+            {
+              "label": "Red-Eyes Transmigration or Lord of the Red",
+              "cards": [
+                "Red-Eyes Transmigration",
+                "Lord of the Red"
+              ]
+            }
+          ]
+        },
+        "skillPlan": {
+          "uses": true,
+          "note": "Both effects on your first turn. The opponent has monsters, so effect 2 works right away."
+        },
+        "start": {
+          "hand": [
+            "Red-Eyes Transmigration",
+            "Lord of the Red",
+            "Red-Eyes Insight",
+            "Sauge de Fleur",
+            "Soul Servant"
+          ]
+        },
+        "steps": [
+          {
+            "type": "skill",
+            "skill": "Red-Eyes Armament",
+            "when": "In your Main Phase (effect 1)",
+            "needs": "Reveal Red-Eyes Transmigration or Lord of the Red from your hand.",
+            "gives": "Add Lord of the Red or Red-Eyes Transmigration from your Deck, then 1 more Red-Eyes card.",
+            "used": true,
+            "reason": "Your draw was Soul Servant. Add a second Lord of the Red and Meteor Dragon.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=jc8hzJ8y3e4",
+              "timestamp": "26:08"
+            },
+            "moves": [
+              {
+                "card": "Lord of the Red",
+                "from": "deck",
+                "to": "hand"
+              },
+              {
+                "card": "Red-Eyes Black Meteor Dragon",
+                "from": "deck",
+                "to": "hand"
+              }
+            ]
+          },
+          {
+            "type": "skill",
+            "skill": "Red-Eyes Armament",
+            "when": "Effect 2, for Dark Magician and Polymerization",
+            "needs": "The opponent controls a monster.",
+            "gives": "Dark Magician and Polymerization go to your hand; the other 4 monsters go to the Graveyard.",
+            "used": true,
+            "reason": "Take Dark Magician and Polymerization.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=jc8hzJ8y3e4",
+              "timestamp": "26:14"
+            },
+            "moves": [
+              {
+                "card": "Dark Magician",
+                "from": "deck",
+                "to": "hand"
+              },
+              {
+                "card": "Red-Eyes Black Flare Dragon",
+                "from": "deck",
+                "to": "graveyard"
+              },
+              {
+                "card": "Red-Eyes Archfiend of Lightning",
+                "from": "deck",
+                "to": "graveyard"
+              },
+              {
+                "card": "Meteor Dragon Red-Eyes Impact",
+                "from": "deck",
+                "to": "graveyard"
+              },
+              {
+                "card": "Gearfried the Red-Eyes Iron Knight",
+                "from": "deck",
+                "to": "graveyard"
+              },
+              {
+                "card": "Polymerization",
+                "from": "deck",
+                "to": "hand"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Red-Eyes Transmigration",
+            "action": "activate",
+            "reason": "Ritual Summon Lord of the Red first, to start destroying their cards. The Tributes can be Red-Eyes monsters banished from your Graveyard (8 or more Levels); which ones he banished is not shown.",
+            "confidence": "medium",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=jc8hzJ8y3e4",
+              "timestamp": "26:20"
+            },
+            "moves": [
+              {
+                "card": "Red-Eyes Transmigration",
+                "from": "hand",
+                "to": "graveyard"
+              },
+              {
+                "card": "Lord of the Red",
+                "from": "hand",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Lord of the Red",
+            "action": "activate",
+            "reason": "When they activate Lyrilusc - Ensemblue Robin, target it to destroy it. They answer with Forbidden Droplet.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=jc8hzJ8y3e4",
+              "timestamp": "26:28"
+            },
+            "moves": []
+          },
+          {
+            "type": "card",
+            "card": "Soul Servant",
+            "action": "activate",
+            "reason": "Activate Soul Servant in response, so Lord of the Red can use its second effect on a Set card (the creator targets their Silvera trap).",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=jc8hzJ8y3e4",
+              "timestamp": "26:35"
+            },
+            "moves": [
+              {
+                "card": "Soul Servant",
+                "from": "hand",
+                "to": "graveyard"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Polymerization",
+            "action": "activate",
+            "reason": "Fusion Summon Dragoon with Dark Magician and Lord of the Red (a Dragon Effect Monster). Dragoon cannot be targeted.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=jc8hzJ8y3e4",
+              "timestamp": "26:59"
+            },
+            "moves": [
+              {
+                "card": "Polymerization",
+                "from": "hand",
+                "to": "graveyard"
+              },
+              {
+                "card": "Dark Magician",
+                "from": "hand",
+                "to": "graveyard"
+              },
+              {
+                "card": "Lord of the Red",
+                "from": "monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Red-Eyes Dark Dragoon",
+                "from": "extra-deck",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Red-Eyes Dark Dragoon",
+            "action": "activate",
+            "reason": "In your Main Phase destroy one of their monsters with Dragoon, so your later summons are safer.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=jc8hzJ8y3e4",
+              "timestamp": "27:05"
+            },
+            "moves": []
+          },
+          {
+            "type": "card",
+            "card": "Soul Servant",
+            "action": "activate",
+            "reason": "Banish Soul Servant and draw the card you put on top: Magician's Rod.",
+            "confidence": "medium",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=jc8hzJ8y3e4",
+              "timestamp": "27:12"
+            },
+            "moves": [
+              {
+                "card": "Soul Servant",
+                "from": "graveyard",
+                "to": "banished"
+              },
+              {
+                "card": "Magician's Rod",
+                "from": "deck",
+                "to": "hand"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Magician's Rod",
+            "action": "normal-summon",
+            "reason": "Normal Summon Rod and add Dark Magical Curtain.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=jc8hzJ8y3e4",
+              "timestamp": "27:20"
+            },
+            "moves": [
+              {
+                "card": "Magician's Rod",
+                "from": "hand",
+                "to": "monster-zone"
+              },
+              {
+                "card": "Dark Magical Curtain",
+                "from": "deck",
+                "to": "hand"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Dark Magical Curtain",
+            "action": "activate",
+            "reason": "Special Summon Dark Magician Girl and add The Gaze of Timaeus.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=jc8hzJ8y3e4",
+              "timestamp": "27:26"
+            },
+            "moves": [
+              {
+                "card": "Dark Magical Curtain",
+                "from": "hand",
+                "to": "graveyard"
+              },
+              {
+                "card": "Dark Magician Girl",
+                "from": "deck",
+                "to": "monster-zone"
+              },
+              {
+                "card": "The Gaze of Timaeus",
+                "from": "deck",
+                "to": "hand"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Red-Eyes Dark Dragoon",
+            "action": "activate",
+            "reason": "Negate Promethean Princess by discarding a card (Sauge de Fleur).",
+            "confidence": "medium",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=jc8hzJ8y3e4",
+              "timestamp": "27:32"
+            },
+            "moves": [
+              {
+                "card": "Sauge de Fleur",
+                "from": "hand",
+                "to": "graveyard"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Moon of the Closed Heaven",
+            "action": "special-summon",
+            "reason": "Link Summon Moon of the Closed Heaven with Rod and Dark Magician Girl, and target their Diabellstar.",
+            "confidence": "medium",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=jc8hzJ8y3e4",
+              "timestamp": "27:38"
+            },
+            "moves": [
+              {
+                "card": "Magician's Rod",
+                "from": "monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Dark Magician Girl",
+                "from": "monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Moon of the Closed Heaven",
+                "from": "extra-deck",
+                "to": "extra-monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Red-Eyes Black Meteor Dragon",
+            "action": "special-summon",
+            "reason": "Special Summon Meteor Dragon to have one more material.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=jc8hzJ8y3e4",
+              "timestamp": "27:41"
+            },
+            "moves": [
+              {
+                "card": "Red-Eyes Black Dragon",
+                "from": "deck",
+                "to": "graveyard"
+              },
+              {
+                "card": "Red-Eyes Black Meteor Dragon",
+                "from": "hand",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Underworld Goddess of the Closed World",
+            "action": "special-summon",
+            "reason": "Link Summon Underworld Goddess with Moon, Meteor Dragon and two of their monsters. On summon it negates their face-up monsters.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=jc8hzJ8y3e4",
+              "timestamp": "27:47"
+            },
+            "moves": [
+              {
+                "card": "Moon of the Closed Heaven",
+                "from": "extra-monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Red-Eyes Black Meteor Dragon",
+                "from": "monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Underworld Goddess of the Closed World",
+                "from": "extra-deck",
+                "to": "extra-monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "The Gaze of Timaeus",
+            "action": "activate",
+            "reason": "Shuffle Dark Magician into the Deck to Fusion Summon Master of Chaos.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=jc8hzJ8y3e4",
+              "timestamp": "27:59"
+            },
+            "moves": [
+              {
+                "card": "The Gaze of Timaeus",
+                "from": "hand",
+                "to": "graveyard"
+              },
+              {
+                "card": "Dark Magician",
+                "from": "graveyard",
+                "to": "deck"
+              },
+              {
+                "card": "Master of Chaos",
+                "from": "extra-deck",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Master of Chaos",
+            "action": "activate",
+            "reason": "Revive Moon of the Closed Heaven (LIGHT) from the Graveyard.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=jc8hzJ8y3e4",
+              "timestamp": "28:03"
+            },
+            "moves": [
+              {
+                "card": "Moon of the Closed Heaven",
+                "from": "graveyard",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Master of Chaos",
+            "action": "activate",
+            "reason": "Tribute Moon (LIGHT) and Master of Chaos (DARK) to banish all of their monsters.",
+            "confidence": "medium",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=jc8hzJ8y3e4",
+              "timestamp": "28:10"
+            },
+            "moves": [
+              {
+                "card": "Moon of the Closed Heaven",
+                "from": "monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Master of Chaos",
+                "from": "monster-zone",
+                "to": "graveyard"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Red-Eyes Insight",
+            "action": "activate",
+            "reason": "Add Red-Eyes Spirit, just in case.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=jc8hzJ8y3e4",
+              "timestamp": "28:14"
+            },
+            "moves": [
+              {
+                "card": "Red-Eyes Insight",
+                "from": "hand",
+                "to": "graveyard"
+              },
+              {
+                "card": "Red-Eyes Spirit",
+                "from": "deck",
+                "to": "hand"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Underworld Goddess of the Closed World",
+            "action": "attack",
+            "reason": "Attack with Goddess and Dragoon for lethal.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=jc8hzJ8y3e4",
+              "timestamp": "28:18"
+            },
+            "moves": []
+          }
+        ],
+        "endBoard": "Dragoon and Underworld Goddess against an empty monster field: the duel ends this turn.",
+        "chainNotes": "Lord of the Red has two separate once-per-turn effects (monster, and Spell/Trap). When one is answered, activate any other card to use the second one.",
+        "weakSpots": "This needs a lot of cards, and Underworld Goddess locks in only after you have dealt with their responses."
+      },
+      {
+        "id": "triple-second-dm",
+        "build": "triple",
+        "choice": "Going second: break the board",
+        "title": "Going second against Dark Magician: Annihilation, Little Knight, Lord of the Red and TY-PHON",
+        "hand": [
+          "Dark Magical Curtain",
+          "Red-Eyes Insight",
+          "Lord of the Red",
+          "Red-Eyes Transmigration"
+        ],
+        "requires": {
+          "turn": "second",
+          "hand": [
+            "Dark Magical Curtain"
+          ],
+          "anyOf": [
+            {
+              "label": "A skill starter: Red-Eyes Black Dragon, Lord of the Red or Red-Eyes Transmigration",
+              "cards": [
+                "Red-Eyes Black Dragon",
+                "Lord of the Red",
+                "Red-Eyes Transmigration"
+              ]
+            }
+          ]
+        },
+        "skillPlan": {
+          "uses": true,
+          "note": "Effect 2 first (the opponent has monsters), then effect 1."
+        },
+        "start": {
+          "hand": [
+            "Dark Magical Curtain",
+            "Red-Eyes Insight",
+            "Lord of the Red",
+            "Red-Eyes Transmigration",
+            "Magician's Rod"
+          ]
+        },
+        "steps": [
+          {
+            "type": "skill",
+            "skill": "Red-Eyes Armament",
+            "when": "Effect 2, for Dark Magician and Polymerization",
+            "needs": "The opponent controls a monster.",
+            "gives": "Dark Magician and Polymerization go to your hand; the other 4 monsters go to the Graveyard.",
+            "used": true,
+            "reason": "Take Dark Magician and Polymerization.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=jc8hzJ8y3e4",
+              "timestamp": "29:25"
+            },
+            "moves": [
+              {
+                "card": "Dark Magician",
+                "from": "deck",
+                "to": "hand"
+              },
+              {
+                "card": "Red-Eyes Black Flare Dragon",
+                "from": "deck",
+                "to": "graveyard"
+              },
+              {
+                "card": "Red-Eyes Archfiend of Lightning",
+                "from": "deck",
+                "to": "graveyard"
+              },
+              {
+                "card": "Meteor Dragon Red-Eyes Impact",
+                "from": "deck",
+                "to": "graveyard"
+              },
+              {
+                "card": "Gearfried the Red-Eyes Iron Knight",
+                "from": "deck",
+                "to": "graveyard"
+              },
+              {
+                "card": "Polymerization",
+                "from": "deck",
+                "to": "hand"
+              }
+            ]
+          },
+          {
+            "type": "skill",
+            "skill": "Red-Eyes Armament",
+            "when": "In your Main Phase (effect 1)",
+            "needs": "Reveal Lord of the Red or Red-Eyes Transmigration from your hand.",
+            "gives": "Add Lord of the Red or Red-Eyes Transmigration from your Deck, then 1 more Red-Eyes card.",
+            "used": true,
+            "reason": "Then take Meteor Dragon and a second Lord of the Red.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=jc8hzJ8y3e4",
+              "timestamp": "29:35"
+            },
+            "moves": [
+              {
+                "card": "Lord of the Red",
+                "from": "deck",
+                "to": "hand"
+              },
+              {
+                "card": "Red-Eyes Black Meteor Dragon",
+                "from": "deck",
+                "to": "hand"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Red-Eyes Black Meteor Dragon",
+            "action": "special-summon",
+            "reason": "Special Summon Meteor Dragon. Your Graveyard now has 5 DARK monsters.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=jc8hzJ8y3e4",
+              "timestamp": "29:41"
+            },
+            "moves": [
+              {
+                "card": "Red-Eyes Black Dragon",
+                "from": "deck",
+                "to": "graveyard"
+              },
+              {
+                "card": "Red-Eyes Black Meteor Dragon",
+                "from": "hand",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Dark Armed, the Dragon of Annihilation",
+            "action": "special-summon",
+            "reason": "With exactly 5 DARK monsters in the Graveyard, Xyz Summon it on top of Meteor Dragon.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=jc8hzJ8y3e4",
+              "timestamp": "29:45"
+            },
+            "moves": [
+              {
+                "card": "Dark Armed, the Dragon of Annihilation",
+                "from": "extra-deck",
+                "to": "monster-zone"
+              },
+              {
+                "card": "Red-Eyes Black Meteor Dragon",
+                "from": "monster-zone",
+                "to": "overlay",
+                "under": "Dark Armed, the Dragon of Annihilation"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Dark Armed, the Dragon of Annihilation",
+            "action": "activate",
+            "reason": "Detach Meteor Dragon to destroy one of their Set cards. They answer by making Dark Magician the Dragon Knight.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=jc8hzJ8y3e4",
+              "timestamp": "29:50"
+            },
+            "moves": [
+              {
+                "card": "Red-Eyes Black Meteor Dragon",
+                "from": "overlay",
+                "to": "graveyard",
+                "under": "Dark Armed, the Dragon of Annihilation"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Dark Magical Curtain",
+            "action": "activate",
+            "reason": "Special Summon Dark Magician Girl and add The Gaze of Timaeus.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=jc8hzJ8y3e4",
+              "timestamp": "29:57"
+            },
+            "moves": [
+              {
+                "card": "Dark Magical Curtain",
+                "from": "hand",
+                "to": "graveyard"
+              },
+              {
+                "card": "Dark Magician Girl",
+                "from": "deck",
+                "to": "monster-zone"
+              },
+              {
+                "card": "The Gaze of Timaeus",
+                "from": "deck",
+                "to": "hand"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "S:P Little Knight",
+            "action": "special-summon",
+            "reason": "Link Summon Little Knight with an Xyz material and banish Dark Magician the Dragon Knight.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=jc8hzJ8y3e4",
+              "timestamp": "30:08"
+            },
+            "moves": [
+              {
+                "card": "Dark Armed, the Dragon of Annihilation",
+                "from": "monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Dark Magician Girl",
+                "from": "monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "S:P Little Knight",
+                "from": "extra-deck",
+                "to": "extra-monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Red-Eyes Transmigration",
+            "action": "activate",
+            "reason": "Ritual Summon Lord of the Red. The Tributes can be Red-Eyes monsters banished from your Graveyard (8 or more Levels); which ones he banished is not shown.",
+            "confidence": "medium",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=jc8hzJ8y3e4",
+              "timestamp": "30:29"
+            },
+            "moves": [
+              {
+                "card": "Red-Eyes Transmigration",
+                "from": "hand",
+                "to": "graveyard"
+              },
+              {
+                "card": "Lord of the Red",
+                "from": "hand",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Polymerization",
+            "action": "activate",
+            "reason": "Activate Polymerization to trigger Lord of the Red, which destroys their Eternal Soul. Their Dragoon spends its negate on your side.",
+            "confidence": "medium",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=jc8hzJ8y3e4",
+              "timestamp": "30:45"
+            },
+            "moves": [
+              {
+                "card": "Polymerization",
+                "from": "hand",
+                "to": "graveyard"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Magician's Rod",
+            "action": "normal-summon",
+            "reason": "Normal Summon Magician's Rod.",
+            "confidence": "medium",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=jc8hzJ8y3e4",
+              "timestamp": "30:50"
+            },
+            "moves": [
+              {
+                "card": "Magician's Rod",
+                "from": "hand",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Super Starslayer TY-PHON - Sky Crisis",
+            "action": "special-summon",
+            "reason": "Xyz Summon TY-PHON using your strongest monster on the field, and return their Dragoon to the hand with its effect. Lord of the Red is away until the End Phase.",
+            "confidence": "medium",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=jc8hzJ8y3e4",
+              "timestamp": "30:54"
+            },
+            "moves": [
+              {
+                "card": "Super Starslayer TY-PHON - Sky Crisis",
+                "from": "extra-deck",
+                "to": "monster-zone"
+              },
+              {
+                "card": "Magician's Rod",
+                "from": "monster-zone",
+                "to": "overlay",
+                "under": "Super Starslayer TY-PHON - Sky Crisis"
+              }
+            ]
+          }
+        ],
+        "endBoard": "TY-PHON, Little Knight and Lord of the Red against a broken board. In the video the duel goes on for two more turns and the opponent surrenders after The Gaze of Timaeus (about 32:00); those turns are not modeled here.",
+        "chainNotes": "Any card you activate can trigger Lord of the Red, even one that will be negated.",
+        "weakSpots": "The Gaze of Timaeus needs Dark Magician on the field or in the Graveyard; while it is stuck in your hand, discard it or use it as material first."
       }
     ],
-    "videoList": {
-      "main": [
-        {
-          "name": "Red-Eyes Black Dragon",
-          "count": 3
-        },
-        {
-          "name": "Lord of the Red",
-          "count": 3
-        },
-        {
-          "name": "Red-Eyes Transmigration",
-          "count": 3
-        },
-        {
-          "name": "Red-Eyes Insight",
-          "count": 2
-        },
-        {
-          "name": "Red-Eyes Black Meteor Dragon",
-          "count": 3
-        },
-        {
-          "name": "Red-Eyes Spirit",
-          "count": 1
-        },
-        {
-          "name": "Aluber the Jester of Despia",
-          "count": 3
-        },
-        {
-          "name": "Fallen of Albaz",
-          "count": 1
-        },
-        {
-          "name": "Branded Fusion",
-          "count": 1
-        },
-        {
-          "name": "Branded in Red",
-          "count": 1
-        },
-        {
-          "name": "Branded Regained",
-          "count": 1
-        },
-        {
-          "name": "Branded Beast",
-          "count": 1
-        },
-        {
-          "name": "The Bystial Lubellion",
-          "count": 1
-        },
-        {
-          "name": "Bystial Magnamhut",
-          "count": 1
-        },
-        {
-          "name": "Bystial Druiswurm",
-          "count": 1
-        },
-        {
-          "name": "Nibiru, the Primal Being",
-          "count": 2
-        },
-        {
-          "name": "Droll & Lock Bird",
-          "count": 2
-        }
-      ],
-      "extra": [
-        {
-          "name": "Red-Eyes Dark Dragoon",
-          "count": 2
-        },
-        {
-          "name": "Albion the Branded Dragon",
-          "count": 1
-        },
-        {
-          "name": "Alba-Lenatus the Abyss Dragon",
-          "count": 1
-        },
-        {
-          "name": "Guardian Chimera",
-          "count": 1
-        },
-        {
-          "name": "Khaos Starsource Dragon",
-          "count": 1
-        },
-        {
-          "name": "Despian Quaeritis",
-          "count": 1
-        },
-        {
-          "name": "Hieratic Seal of the Heavenly Spheres",
-          "count": 1
-        },
-        {
-          "name": "S:P Little Knight",
-          "count": 1
-        }
-      ]
-    }
+    "videoLists": [
+      {
+        "id": "ignister",
+        "title": "Red-Eyes with 2 Dragoons (Branded engine)",
+        "creator": "IgnisterPRC",
+        "url": "https://www.youtube.com/watch?v=oqe4dA51cTA",
+        "playName": "Red-Eyes Branded · Ignister",
+        "playNote": "Two Dragoons on turn one with a Despia and Bystial engine and 6 hand traps.",
+        "main": [
+          {
+            "name": "Red-Eyes Black Dragon",
+            "count": 3
+          },
+          {
+            "name": "Lord of the Red",
+            "count": 3
+          },
+          {
+            "name": "Red-Eyes Transmigration",
+            "count": 3
+          },
+          {
+            "name": "Red-Eyes Insight",
+            "count": 2
+          },
+          {
+            "name": "Red-Eyes Black Meteor Dragon",
+            "count": 3
+          },
+          {
+            "name": "Red-Eyes Spirit",
+            "count": 1
+          },
+          {
+            "name": "Aluber the Jester of Despia",
+            "count": 3
+          },
+          {
+            "name": "Fallen of Albaz",
+            "count": 1
+          },
+          {
+            "name": "Branded Fusion",
+            "count": 1
+          },
+          {
+            "name": "Branded in Red",
+            "count": 1
+          },
+          {
+            "name": "Branded Regained",
+            "count": 1
+          },
+          {
+            "name": "Branded Beast",
+            "count": 1
+          },
+          {
+            "name": "The Bystial Lubellion",
+            "count": 1
+          },
+          {
+            "name": "Bystial Magnamhut",
+            "count": 1
+          },
+          {
+            "name": "Bystial Druiswurm",
+            "count": 1
+          },
+          {
+            "name": "Nibiru, the Primal Being",
+            "count": 2
+          },
+          {
+            "name": "Droll & Lock Bird",
+            "count": 2
+          }
+        ],
+        "extra": [
+          {
+            "name": "Red-Eyes Dark Dragoon",
+            "count": 2
+          },
+          {
+            "name": "Albion the Branded Dragon",
+            "count": 1
+          },
+          {
+            "name": "Alba-Lenatus the Abyss Dragon",
+            "count": 1
+          },
+          {
+            "name": "Guardian Chimera",
+            "count": 1
+          },
+          {
+            "name": "Khaos Starsource Dragon",
+            "count": 1
+          },
+          {
+            "name": "Despian Quaeritis",
+            "count": 1
+          },
+          {
+            "name": "Hieratic Seal of the Heavenly Spheres",
+            "count": 1
+          },
+          {
+            "name": "S:P Little Knight",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "id": "triple",
+        "title": "Triple Dragoon (Dark Magician engine)",
+        "creator": "PaeppTricks",
+        "url": "https://www.youtube.com/watch?v=jc8hzJ8y3e4",
+        "playName": "Triple Dragoon · PaeppTricks",
+        "playNote": "Red-Eyes with a Dark Magician engine: two Dragoons, one of them revived, for up to three negations. Going first and going second.",
+        "main": [
+          {
+            "name": "Lord of the Red",
+            "count": 3
+          },
+          {
+            "name": "Sauge de Fleur",
+            "count": 3
+          },
+          {
+            "name": "Red-Eyes Black Meteor Dragon",
+            "count": 3
+          },
+          {
+            "name": "Dark Magician Girl",
+            "count": 1
+          },
+          {
+            "name": "Red-Eyes Wyvern",
+            "count": 1
+          },
+          {
+            "name": "Magician's Rod",
+            "count": 3
+          },
+          {
+            "name": "Red-Eyes Black Dragon",
+            "count": 2
+          },
+          {
+            "name": "Dark Magical Curtain",
+            "count": 3
+          },
+          {
+            "name": "Red-Eyes Transmigration",
+            "count": 3
+          },
+          {
+            "name": "Pre-Preparation of Rites",
+            "count": 1
+          },
+          {
+            "name": "Soul Servant",
+            "count": 2
+          },
+          {
+            "name": "The Gaze of Timaeus",
+            "count": 1
+          },
+          {
+            "name": "Red-Eyes Insight",
+            "count": 3
+          },
+          {
+            "name": "Red-Eyes Spirit",
+            "count": 1
+          }
+        ],
+        "extra": [
+          {
+            "name": "Red-Eyes Dark Dragoon",
+            "count": 2
+          },
+          {
+            "name": "Master of Chaos",
+            "count": 1
+          },
+          {
+            "name": "Super Starslayer TY-PHON - Sky Crisis",
+            "count": 1
+          },
+          {
+            "name": "Dingirsu, the Orcust of the Evening Star",
+            "count": 1
+          },
+          {
+            "name": "Dark Armed, the Dragon of Annihilation",
+            "count": 1
+          },
+          {
+            "name": "S:P Little Knight",
+            "count": 1
+          },
+          {
+            "name": "Underworld Goddess of the Closed World",
+            "count": 1
+          },
+          {
+            "name": "Moon of the Closed Heaven",
+            "count": 1
+          }
+        ]
+      }
+    ],
+    "buildDifferences": [
+      {
+        "topic": "Second engine",
+        "a": "Despia and Bystial (Aluber, Branded Fusion, Albion)",
+        "b": "Dark Magician (Magician's Rod, Dark Magical Curtain, Soul Servant)",
+        "why": "It decides your two-card combo and your Normal Summon."
+      },
+      {
+        "topic": "Dragoon negates",
+        "a": "Up to two, one per Dragoon",
+        "b": "Up to three: a used or removed Dragoon comes back with Red-Eyes Spirit",
+        "why": "One more answer on their turn."
+      },
+      {
+        "topic": "Hand traps",
+        "a": "Nibiru, Droll & Lock Bird and Bystials",
+        "b": "None; it relies on the board",
+        "why": "Build 1 can interrupt before it has a board."
+      },
+      {
+        "topic": "Going second",
+        "a": "Built around going first",
+        "b": "Sauge de Fleur, Dark Armed, Underworld Goddess and Master of Chaos break boards",
+        "why": "Build 2 has more ways to remove cards."
+      },
+      {
+        "topic": "Extra Deck",
+        "a": "Albion, Chimera, Khaos Starsource and other Fusions",
+        "b": "Xyz and Link answers plus Master of Chaos",
+        "why": "Check what you own before choosing."
+      }
+    ]
   },
   "shining-sarcophagus": {
     "deck": "Shining Sarcophagus",

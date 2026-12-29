@@ -8164,6 +8164,38 @@
       }
     ]
   },
+  "Dark Cavalry": {
+    "name": "Dark Cavalry",
+    "pt": "Cavalaria Negra",
+    "image": "img/cards/dark-cavalry.jpg",
+    "type": "Monster",
+    "race": "Spellcaster",
+    "attribute": "DARK",
+    "level": 8,
+    "atk": 2800,
+    "def": 2300,
+    "monsterType": [
+      "Fusion",
+      "Effect"
+    ],
+    "text": "\"Dark Magician\" + 1 Warrior monster\r\nGains 100 ATK for each Spell/Trap on the field and in the GYs. If this card attacks a Defense Position monster, inflict piercing battle damage. When a card or effect is activated that targets a card on the field (Quick Effect): You can discard 1 card; negate the activation, and if you do, destroy it.",
+    "obtain": [
+      {
+        "kind": "set",
+        "name": "Masters of Chaos",
+        "boxType": "Structure Deck EX",
+        "amount": 1,
+        "url": "https://www.duellinksmeta.com/articles/sets/masters-of-chaos/"
+      },
+      {
+        "kind": "set",
+        "name": "Dark Magician the Magician of Black Magic",
+        "boxType": "Structure Deck EX",
+        "amount": 1,
+        "url": "https://www.duellinksmeta.com/articles/sets/dark-magician-the-magicain-of-black-magic/"
+      }
+    ]
+  },
   "Despian Proskenion": {
     "name": "Despian Proskenion",
     "pt": "Despiano Proskenion",
@@ -8478,6 +8510,38 @@
         "name": "Joey Wheeler (Casual)",
         "level": "Drop",
         "url": "https://www.duellinksmeta.com/articles/farming/all-characters/joey-wheeler-casual/"
+      }
+    ]
+  },
+  "Moon of the Closed Heaven": {
+    "name": "Moon of the Closed Heaven",
+    "pt": null,
+    "image": "img/cards/moon-of-the-closed-heaven.jpg",
+    "type": "Monster",
+    "race": "Fiend",
+    "attribute": "LIGHT",
+    "level": null,
+    "atk": 1200,
+    "def": null,
+    "monsterType": [
+      "Link",
+      "Effect"
+    ],
+    "text": "2 Effect Monsters\nYou can target 1 face-up opponent’s monster this card points to; this turn, if you Link Summon a Link-5 monster using this card you control as material, you can also use that opponent’s monster as material. You can only use this effect of \"Moon of the Closed Heaven\" once per turn.\n\nDeck Support- Fiendsmith",
+    "obtain": [
+      {
+        "kind": "set",
+        "name": "Chaos Voltage",
+        "boxType": "Main Box",
+        "amount": 2,
+        "url": "https://www.duellinksmeta.com/articles/sets/chaos-voltage/"
+      },
+      {
+        "kind": "set",
+        "name": "Anniversary Box: WCS 2026",
+        "boxType": "Main Box",
+        "amount": 3,
+        "url": "https://www.duellinksmeta.com/articles/sets/anniversary-box-wcs2026/"
       }
     ]
   },
@@ -8867,6 +8931,37 @@
         "kind": "other",
         "name": "Character Deck Respect Orb Exchange",
         "url": null
+      }
+    ]
+  },
+  "Sauge de Fleur": {
+    "name": "Sauge de Fleur",
+    "pt": "Sauge de Fleur",
+    "image": "img/cards/sauge-de-fleur.jpg",
+    "type": "Monster",
+    "race": "Spellcaster",
+    "attribute": "DARK",
+    "level": 8,
+    "atk": 2900,
+    "def": 0,
+    "monsterType": [
+      "Effect"
+    ],
+    "text": "You can target 1 monster you control and 1 card on the field; Special Summon this card from your hand, and if you do, destroy them. If this card is sent from the field to your GY: You can target 1 other monster in your GY; shuffle it into the Deck, then add 1 Level 1 Plant monster from your Deck or GY to your hand. You can only use each effect of \"Sauge de Fleur\" once per turn.",
+    "obtain": [
+      {
+        "kind": "set",
+        "name": "Striker Expansion",
+        "boxType": "Main Box",
+        "amount": 1,
+        "url": "https://www.duellinksmeta.com/articles/sets/striker-expansion/"
+      },
+      {
+        "kind": "set",
+        "name": "Selection Box Vol.08",
+        "boxType": "Selection Box",
+        "amount": 1,
+        "url": "https://www.duellinksmeta.com/articles/sets/selection-box-vol-08/"
       }
     ]
   },

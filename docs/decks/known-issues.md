@@ -28,6 +28,12 @@ Confidence labels: **high** = shown clearly on screen or stated by the creator; 
 - Second play line (the opponent's turn) is built from the creator's explanations and the end of the replay, not a full replay.
 - Only one replay section (about 2 minutes) and the deck screens were read; the other replays were not.
 
+## Red-Eyes, Triple Dragoon build (added 2026-12-28)
+- Source: PaeppTricks (English, uploaded 2026-12-26). List read from the deck editor at about 6:40 (30 main / 9 Extra; counts match the header). Sauge de Fleur is three copies on screen although he calls it "the tech".
+- The replays show no duel log, so plays are read from the field and hand in 3-second frames. Timestamps can be a few seconds off.
+- Medium confidence: the Red-Eyes monsters banished for each Ritual Summon; the card sent by Red-Eyes Insight; which cards were discarded for some Dragoon negations; the Soul Servant draws; the Lava Golem materials; the Link materials of Moon of the Closed Heaven; the last steps of the going-second Dark Magician line.
+- Not modeled: the replays against Icejade (about 17:00) and the cup duel (about 21:20), and the last two turns of the going-second Dark Magician duel (the opponent surrendered at about 32:00).
+
 ## Red-Eyes (updated 2026-10-19)
 - Skill: Red-Eyes Armament. The creator's list is not the Duel Links Meta "Red-Eyes" list (a different build).
 - A few cards on the deck screen were identified by level, rarity and art at low resolution; totals match (30 main / 9 Extra, 15 Red-Eyes cards).
