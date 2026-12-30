@@ -5524,7 +5524,7 @@
     "deck": "Icejade",
     "format": "speed",
     "status": "verified",
-    "updated": "2026-11-23",
+    "updated": "2026-12-29",
     "featuredCard": "Icejade Gymir Aegirine",
     "skill": {
       "name": "A World of Ice and Water",
@@ -5552,16 +5552,23 @@
         "creator": "Palladino BR",
         "language": "Portuguese",
         "url": "https://www.youtube.com/watch?v=0EQrlGkQMOI"
+      },
+      {
+        "title": "THE NEW SHOOTING MAJESTIC IN A NON TOXIC ICEJADE DECK! W/ CRYSTAL CLEAR WING",
+        "creator": "PaeppTricks",
+        "language": "English",
+        "url": "https://www.youtube.com/watch?v=loPvyLWL6sY"
       }
     ],
-    "gamePlan": "A Synchro stall deck. On turn one: find a Level 7 WATER Tuner (Cradle, the skill), use Ran Aegirine to Special Summon itself with an Icejade Token, Synchro Summon a Level 10 (Gymir Aegirine), use the skill's third effect to play a second Icejade monster and Set Icejade Erosion, and finish with Materiactor Exagard (counter trap), the Field Spell, Icejade Curse and Kosmochlor. The result is a board where the opponent cannot activate any monster effect (Icejade Curse for the ones Summoned this turn, Kosmochlor for the rest), with a counter trap, Erosion and Gymir Aegirine to answer anything else. On turn two the skill plays an Icejade monster the moment the opponent controls a monster, and Kosmochlor and Curse do the rest. The creator's words: the deck is a stall that wins through floodgates and negation, it is easy to play and \"should not exist\". Palladino BR's budget version plays the same stall with one Ran Aegirine: the Cradle and Aegirine find it, the skill discards Lava Golem or Kosmochlor, Ran and its Token make Gymir Aegirine, the skill's third effect plays a face-down Level 10 or Level 5 Icejade and Sets Icejade Erosion, and then Marincess Coral Anemone brings Ran back so the Field Spell can return Kosmochlor and Creation Aegirocassis can equip to Ran. He says it is a control deck, so going first is better.",
+    "gamePlan": "A Synchro stall deck. On turn one: find a Level 7 WATER Tuner (Cradle, the skill), use Ran Aegirine to Special Summon itself with an Icejade Token, Synchro Summon a Level 10 (Gymir Aegirine), use the skill's third effect to play a second Icejade monster and Set Icejade Erosion, and finish with Materiactor Exagard (counter trap), the Field Spell, Icejade Curse and Kosmochlor. The result is a board where the opponent cannot activate any monster effect (Icejade Curse for the ones Summoned this turn, Kosmochlor for the rest), with a counter trap, Erosion and Gymir Aegirine to answer anything else. On turn two the skill plays an Icejade monster the moment the opponent controls a monster, and Kosmochlor and Curse do the rest. The creator's words: the deck is a stall that wins through floodgates and negation, it is easy to play and \"should not exist\". Palladino BR's budget version plays the same stall with one Ran Aegirine: the Cradle and Aegirine find it, the skill discards Lava Golem or Kosmochlor, Ran and its Token make Gymir Aegirine, the skill's third effect plays a face-down Level 10 or Level 5 Icejade and Sets Icejade Erosion, and then Marincess Coral Anemone brings Ran back so the Field Spell can return Kosmochlor and Creation Aegirocassis can equip to Ran. He says it is a control deck, so going first is better. PaeppTricks' Crimson build drops the Icejade Curse lock: it uses Crimson Dragon to turn its Synchros into Crystal Clear Wing or Shooting Majestic Star Dragon, and answers cards one by one.",
     "strengths": [
       "A floodgate that cannot be chained: with Icejade Curse and Kosmochlor, monsters cannot activate their effects at all, which is stronger than negating them.",
       "Lots of protection: a counter trap (Speed 3), Icejade Erosion with Tremora and Tinola behind it, and Gymir Aegirine's Quick Effect.",
       "The skill gives consistency (12 cards that find the key cards, says the creator) and works on turn one and turn two.",
       "A Lava Golem, Nibiru or Kaiju on your monsters triggers Icejade Erosion's search, so those cards do little against it, and Forbidden Droplet is the one the creator worries about.",
       "Good against hand traps, and the creator says there is room in the list for staples.",
-      "The budget list (Palladino BR) needs only 1 Ran Aegirine: any 2 Aegirine and 2 Cradle can find it, so the deck is playable before you own the new box."
+      "The budget list (Palladino BR) needs only 1 Ran Aegirine: any 2 Aegirine and 2 Cradle can find it, so the deck is playable before you own the new box.",
+      "Crimson build: several negates and board wipes without a floodgate, and it plays going second better than a pure lock."
     ],
     "weaknesses": [
       "The Field Spell and a Level 7 Tuner matter: without them the turn is slower. A Level 3 start has no Xyz line.",
@@ -5569,7 +5576,8 @@
       "The creator is still testing Nibiru, Droll & Lock Bird and Lightning Storm, and says they are less efficient than the Icejade cards.",
       "A Forbidden Droplet is the card he worries about. He also says a ranked opponent who plays around it is rare.",
       "The deck is unpopular to play against (\"chatíssimo\") according to the creator, which means opponents may hold more answers over time.",
-      "With 1 Ran Aegirine and 2 Aegirine, the budget list depends on drawing Cradle or Aegirine; Creation Aegirocassis is only a Tuner for the skill, not a searcher, and there are no hand traps in the list."
+      "With 1 Ran Aegirine and 2 Aegirine, the budget list depends on drawing Cradle or Aegirine; Creation Aegirocassis is only a Tuner for the skill, not a searcher, and there are no hand traps in the list.",
+      "Crimson build: it needs many Ultra Rare Extra Deck cards, and PaeppTricks says it cannot negate Dark Ruler No More."
     ],
     "cards": [
       {
@@ -5582,7 +5590,7 @@
         "name": "Icejade Ran Aegirine",
         "role": "starter",
         "copies": 3,
-        "note": "Level 7 WATER Tuner and the star of the deck. Discard another Icejade card or WATER monster to Special Summon it from your hand, then you can Special Summon an Icejade Token (Level 3, 0/0, not a Tuner). With the Level 7 Tuner and the Level 3 Token you Synchro Summon a Level 10 Synchro on your own. While the Token is on the field only WATER monsters can come from your Extra Deck. It counts as a card the skill can reveal, and while it is equipped it takes the name of the Field Spell. Copies: YRalps plays 3, Palladino BR plays 1. Palladino BR says he has only one copy, and that Icejade still works as long as you have 2 Aegirine and 2 Cradle to find it."
+        "note": "Level 7 WATER Tuner and the star of the deck. Discard another Icejade card or WATER monster to Special Summon it from your hand, then you can Special Summon an Icejade Token (Level 3, 0/0, not a Tuner). With the Level 7 Tuner and the Level 3 Token you Synchro Summon a Level 10 Synchro on your own. While the Token is on the field only WATER monsters can come from your Extra Deck. It counts as a card the skill can reveal, and while it is equipped it takes the name of the Field Spell. Copies: YRalps plays 3, Palladino BR plays 1. Palladino BR says he has only one copy, and that Icejade still works as long as you have 2 Aegirine and 2 Cradle to find it. PaeppTricks plays only 1 and finds it with Icejade Cradle."
       },
       {
         "name": "Icejade Aegirine",
@@ -5594,7 +5602,7 @@
         "name": "Icejade Creation Aegirocassis",
         "role": "extender",
         "copies": 3,
-        "note": "The other Level 7 WATER Tuner. Its useful part is the equip effect: from your hand or Graveyard you can equip it to an Icejade monster, which then gains 400 ATK and DEF for each banished monster. While it is equipped you can Special Summon it. The creator says its effect is not as interesting as Ran Aegirine, but it counts as a Level 7 Tuner for the skill and the Synchro Summon. Copies: YRalps plays 3, Palladino BR plays 3."
+        "note": "The other Level 7 WATER Tuner. Its useful part is the equip effect: from your hand or Graveyard you can equip it to an Icejade monster, which then gains 400 ATK and DEF for each banished monster. While it is equipped you can Special Summon it. The creator says its effect is not as interesting as Ran Aegirine, but it counts as a Level 7 Tuner for the skill and the Synchro Summon. Copies: YRalps plays 3, Palladino BR plays 3. In the Crimson list it is also the Level 7 Tuner for Crimson Dragon and Juraishin."
       },
       {
         "name": "Icejade Kosmochlor",
@@ -5605,8 +5613,8 @@
       {
         "name": "Icejade Tremora",
         "role": "extender",
-        "copies": 1,
-        "note": "Level 5 WATER. From the hand: send it to the Graveyard to Special Summon a WATER monster from your hand, a free discard for the skill. In the Graveyard, if a face-up WATER monster of yours is destroyed, banish it to Special Summon an Icejade monster from your hand or Graveyard. Copies: YRalps plays 1, Palladino BR plays 1."
+        "copies": 3,
+        "note": "Level 5 WATER. From the hand: send it to the Graveyard to Special Summon a WATER monster from your hand, a free discard for the skill. In the Graveyard, if a face-up WATER monster of yours is destroyed, banish it to Special Summon an Icejade monster from your hand or Graveyard. Copies: YRalps plays 1, Palladino BR plays 1. PaeppTricks plays 3: send one to Special Summon another, which gives a Level 5 body for Crimson Dragon."
       },
       {
         "name": "Icejade Tinola",
@@ -5751,6 +5759,42 @@
         "role": "extender",
         "copies": 1,
         "note": "Link-2 DARK. Not discussed beyond \"a standard card nowadays\", with I:P Masquerena. He says if you do not own them it does not matter, he does not use them in his replays."
+      },
+      {
+        "name": "Icejade Acti",
+        "role": "starter",
+        "copies": 3,
+        "note": "Crimson build: your Level 4 Normal Summon. It can send a WATER monster to draw 1, and it leads to the two Level 11 Synchros."
+      },
+      {
+        "name": "Synchro Rumble",
+        "role": "extender",
+        "copies": 1,
+        "note": "Crimson build: brings a Tuner back from the Graveyard, and can protect Crimson Dragon from destruction. Crimson Dragon adds it when summoned."
+      },
+      {
+        "name": "Crimson Dragon",
+        "role": "extender",
+        "copies": 1,
+        "note": "Level 12 Synchro. Its Quick Effect swaps a Level 7 or higher Synchro for a Dragon Synchro of the same Level, even on the opponent's turn."
+      },
+      {
+        "name": "Crystal Clear Wing Synchro Dragon",
+        "role": "payoff",
+        "copies": 1,
+        "note": "Summoned through Crimson Dragon from a Level 10 Synchro. It negates a Spell or Trap and cannot be affected by a monster effect it responds to."
+      },
+      {
+        "name": "Shooting Majestic Star Dragon",
+        "role": "payoff",
+        "copies": 1,
+        "note": "Summoned through Crimson Dragon from a Level 11 Synchro. It negates and banishes one card or effect each turn."
+      },
+      {
+        "name": "Juraishin, the Cursed Thunder God",
+        "role": "payoff",
+        "copies": 1,
+        "note": "Level 11 Synchro. On the opponent's turn, pay 1500 LP to destroy all their face-up monsters or all their face-up Spells and Traps."
       }
     ],
     "synergies": [
@@ -5861,6 +5905,26 @@
             "name": "Icejade Creation Aegirocassis",
             "reason": "Ruddy Rose Dragon banishes all Graveyards, so the equipped Creation Aegirocassis gets bigger.",
             "link": "powers up"
+          }
+        ]
+      },
+      {
+        "card": "Crimson Dragon",
+        "partners": [
+          {
+            "name": "Icejade Gymir Aegirine",
+            "reason": "Turn the Level 10 into Crystal Clear Wing when you want a Spell or Trap negate.",
+            "link": "swaps"
+          },
+          {
+            "name": "Juraishin, the Cursed Thunder God",
+            "reason": "Turn the Level 11 into Shooting Majestic Star Dragon and keep Juraishin too by making it first.",
+            "link": "swaps"
+          },
+          {
+            "name": "Synchro Rumble",
+            "reason": "Crimson Dragon adds Synchro Rumble when it is Special Summoned.",
+            "link": "searches"
           }
         ]
       }
@@ -7792,6 +7856,1146 @@
         "chainNotes": "The opponent played a Dark Magician deck with Necro Valley and a Ritual: it brought out Dark Magician, then gave him a Lava Golem. When Lava Golem was Summoned to his side, he chained Icejade Erosion and brought Kosmochlor back as another copy (\"that is why more copies of Kosmochlor are worth it\"). Later he negated the opponent's Necro Valley (the captions do not say with which card) so that Creation Aegirocassis could come back from the Graveyard. He finished with a direct attack from Lava Golem plus the burn from Icejade Curse. He says he made one mistake: he put a monster in Attack Position when Defense Position would have dealt much more damage, because an Icejade monster with Creation Kingfisher equipped can attack in Defense Position and uses its DEF.",
         "endBoard": "After turn one: Gymir Aegirine, Kosmochlor (Defense Position), Ran Aegirine and Marincess Coral Anemone, with the Field Spell and Icejade Erosion.",
         "weakSpots": "This line was rebuilt from captions with only the opening hand seen on screen, so the later turns are medium confidence. A Lava Golem on your own field is a risk if the opponent has an answer; Icejade Erosion and a second Kosmochlor are how the video recovers."
+      },
+      {
+        "id": "paepp-t1-level-10",
+        "build": "paepp",
+        "choice": "Going first: three Level 10s",
+        "title": "Going first with the Level 3: Gymir Aegirine, Crystal Clear Wing and Chengying (through Droll & Lock Bird)",
+        "hand": [
+          "Icejade Cradle",
+          "Icejade Aegirine",
+          "Icejade Tremora",
+          "Icejade Acti"
+        ],
+        "requires": {
+          "turn": "first",
+          "hand": [
+            "Icejade Cradle",
+            "Icejade Aegirine"
+          ]
+        },
+        "skillPlan": {
+          "uses": true,
+          "note": "Effect 2 after Cradle finds Ran Aegirine, effect 3 once Gymir Aegirine is on the field."
+        },
+        "start": {
+          "hand": [
+            "Icejade Cradle",
+            "Icejade Aegirine",
+            "Icejade Tremora",
+            "Icejade Acti"
+          ]
+        },
+        "steps": [
+          {
+            "type": "card",
+            "card": "Icejade Cradle",
+            "action": "activate",
+            "reason": "Add Icejade Ran Aegirine from your Deck.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=loPvyLWL6sY",
+              "timestamp": "6:32"
+            },
+            "moves": [
+              {
+                "card": "Icejade Cradle",
+                "from": "hand",
+                "to": "graveyard"
+              },
+              {
+                "card": "Icejade Ran Aegirine",
+                "from": "deck",
+                "to": "hand"
+              }
+            ]
+          },
+          {
+            "type": "skill",
+            "skill": "A World of Ice and Water",
+            "when": "Main Phase (effect 2)",
+            "needs": "Reveal a Level 7 WATER Tuner in your hand and send 1 card from your hand to the Graveyard.",
+            "gives": "Add up to 2 Icejade cards from your Deck and Set Icejade Cenote Enion Cradle from outside your Deck.",
+            "used": true,
+            "reason": "Reveal Ran Aegirine. The opponent answers your search with Droll & Lock Bird, so plan without more searches.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=loPvyLWL6sY",
+              "timestamp": "6:48"
+            },
+            "moves": [
+              {
+                "card": "Icejade Acti",
+                "from": "hand",
+                "to": "graveyard"
+              },
+              {
+                "card": "Icejade Tremora",
+                "from": "deck",
+                "to": "hand"
+              },
+              {
+                "card": "Icejade Erosion",
+                "from": "deck",
+                "to": "hand"
+              },
+              {
+                "card": "Icejade Cenote Enion Cradle",
+                "from": "deck",
+                "to": "spell-trap-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Icejade Ran Aegirine",
+            "action": "special-summon",
+            "reason": "Send Icejade Aegirine to Special Summon Ran Aegirine and an Icejade Token (Level 3).",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=loPvyLWL6sY",
+              "timestamp": "6:54"
+            },
+            "moves": [
+              {
+                "card": "Icejade Aegirine",
+                "from": "hand",
+                "to": "graveyard"
+              },
+              {
+                "card": "Icejade Ran Aegirine",
+                "from": "hand",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Icejade Gymir Aegirine",
+            "action": "special-summon",
+            "reason": "Synchro Summon Gymir Aegirine with Ran Aegirine (7) and the Icejade Token (3).",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=loPvyLWL6sY",
+              "timestamp": "7:00"
+            },
+            "moves": [
+              {
+                "card": "Icejade Ran Aegirine",
+                "from": "monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Icejade Gymir Aegirine",
+                "from": "extra-deck",
+                "to": "extra-monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "skill",
+            "skill": "A World of Ice and Water",
+            "when": "With a Level 10 Synchro or an opposing monster on the field (effect 3)",
+            "needs": "An Icejade monster in your Deck with a different name from the ones you control.",
+            "gives": "That monster in face-down Defense Position, and 1 Icejade Spell or Trap Set from your hand or Deck.",
+            "used": true,
+            "reason": "Put Aegirocassis face-down and Set Icejade Manifestation instead of Erosion, for one more Special Summon.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=loPvyLWL6sY",
+              "timestamp": "7:08"
+            },
+            "moves": [
+              {
+                "card": "Icejade Creation Aegirocassis",
+                "from": "deck",
+                "to": "monster-zone"
+              },
+              {
+                "card": "Icejade Manifestation",
+                "from": "deck",
+                "to": "spell-trap-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Icejade Tremora",
+            "action": "activate",
+            "reason": "Send one Tremora from your hand to Special Summon the other one.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=loPvyLWL6sY",
+              "timestamp": "7:52"
+            },
+            "moves": [
+              {
+                "card": "Icejade Tremora",
+                "from": "hand",
+                "to": "graveyard"
+              },
+              {
+                "card": "Icejade Tremora",
+                "from": "hand",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Icejade Cenote Enion Cradle",
+            "action": "activate",
+            "reason": "Activate the Field Spell and add Icejade Aegirine back from your Graveyard.",
+            "confidence": "medium",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=loPvyLWL6sY",
+              "timestamp": "7:54"
+            },
+            "moves": [
+              {
+                "card": "Icejade Aegirine",
+                "from": "graveyard",
+                "to": "hand"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Crimson Dragon",
+            "action": "special-summon",
+            "reason": "Synchro Summon Crimson Dragon with Tremora (5) and Aegirocassis (7). Flip Aegirocassis face-up first if it is still face-down.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=loPvyLWL6sY",
+              "timestamp": "8:00"
+            },
+            "moves": [
+              {
+                "card": "Icejade Tremora",
+                "from": "monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Icejade Creation Aegirocassis",
+                "from": "monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Crimson Dragon",
+                "from": "extra-deck",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Crimson Dragon",
+            "action": "activate",
+            "reason": "Crimson Dragon targets Gymir Aegirine (a Level 10) and becomes Crystal Clear Wing. You keep Gymir.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=loPvyLWL6sY",
+              "timestamp": "8:09"
+            },
+            "moves": [
+              {
+                "card": "Crimson Dragon",
+                "from": "monster-zone",
+                "to": "extra-deck"
+              },
+              {
+                "card": "Crystal Clear Wing Synchro Dragon",
+                "from": "extra-deck",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Icejade Aegirine",
+            "action": "normal-summon",
+            "reason": "Normal Summon Icejade Aegirine. Its search does nothing under Droll & Lock Bird.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=loPvyLWL6sY",
+              "timestamp": "8:12"
+            },
+            "moves": [
+              {
+                "card": "Icejade Aegirine",
+                "from": "hand",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Icejade Manifestation",
+            "action": "activate",
+            "reason": "Manifestation Special Summons a second Aegirocassis from your Deck.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=loPvyLWL6sY",
+              "timestamp": "8:16"
+            },
+            "moves": [
+              {
+                "card": "Icejade Manifestation",
+                "from": "spell-trap-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Icejade Creation Aegirocassis",
+                "from": "deck",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Swordsoul Supreme Sovereign - Chengying",
+            "action": "special-summon",
+            "reason": "Synchro Summon Chengying with Aegirocassis (7) and Aegirine (3).",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=loPvyLWL6sY",
+              "timestamp": "8:21"
+            },
+            "moves": [
+              {
+                "card": "Icejade Creation Aegirocassis",
+                "from": "monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Icejade Aegirine",
+                "from": "monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Swordsoul Supreme Sovereign - Chengying",
+                "from": "extra-deck",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Icejade Erosion",
+            "action": "set",
+            "reason": "Set Icejade Erosion and end your turn.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=loPvyLWL6sY",
+              "timestamp": "8:23"
+            },
+            "moves": [
+              {
+                "card": "Icejade Erosion",
+                "from": "hand",
+                "to": "spell-trap-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Icejade Creation Aegirocassis",
+            "action": "activate",
+            "reason": "Equip Aegirocassis from the Graveyard to one of your Icejade monsters for more ATK and as a spare body later.",
+            "confidence": "medium",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=loPvyLWL6sY",
+              "timestamp": "8:26"
+            },
+            "moves": [
+              {
+                "card": "Icejade Creation Aegirocassis",
+                "from": "graveyard",
+                "to": "spell-trap-zone"
+              }
+            ]
+          }
+        ],
+        "endBoard": "Gymir Aegirine, Crystal Clear Wing and Chengying, with Icejade Erosion Set and Aegirocassis equipped.",
+        "chainNotes": "Gymir Aegirine protects your monsters; Clear Wing answers a Spell or Trap; Erosion negates one face-up card.",
+        "weakSpots": "Effects that do not target or destroy can still get through, and Erosion has to destroy one of your Icejade monsters."
+      },
+      {
+        "id": "paepp-t1-level-11",
+        "build": "paepp",
+        "choice": "Going first: two Level 11s",
+        "title": "Going first with the Level 4: Gymir Aegirine, Juraishin and Shooting Majestic Star Dragon",
+        "hand": [
+          "Icejade Cradle",
+          "Icejade Creation Aegirocassis",
+          "Icejade Acti",
+          "Synchro Rumble"
+        ],
+        "requires": {
+          "turn": "first",
+          "hand": [
+            "Icejade Cradle",
+            "Icejade Creation Aegirocassis"
+          ]
+        },
+        "skillPlan": {
+          "uses": true,
+          "note": "Effect 2 first here: you already hold a Level 7 Tuner (Aegirocassis) to reveal."
+        },
+        "start": {
+          "hand": [
+            "Icejade Cradle",
+            "Icejade Creation Aegirocassis",
+            "Icejade Acti",
+            "Synchro Rumble"
+          ]
+        },
+        "steps": [
+          {
+            "type": "skill",
+            "skill": "A World of Ice and Water",
+            "when": "Main Phase (effect 2)",
+            "needs": "Reveal a Level 7 WATER Tuner in your hand and send 1 card from your hand to the Graveyard.",
+            "gives": "Add up to 2 Icejade cards from your Deck and Set Icejade Cenote Enion Cradle from outside your Deck.",
+            "used": true,
+            "reason": "Reveal Aegirocassis and send it to the Graveyard, then take two more copies of Icejade Cradle.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=loPvyLWL6sY",
+              "timestamp": "12:40"
+            },
+            "moves": [
+              {
+                "card": "Icejade Creation Aegirocassis",
+                "from": "hand",
+                "to": "graveyard"
+              },
+              {
+                "card": "Icejade Cradle",
+                "from": "deck",
+                "to": "hand"
+              },
+              {
+                "card": "Icejade Cradle",
+                "from": "deck",
+                "to": "hand"
+              },
+              {
+                "card": "Icejade Cenote Enion Cradle",
+                "from": "deck",
+                "to": "spell-trap-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Icejade Cradle",
+            "action": "activate",
+            "reason": "Add Icejade Ran Aegirine from your Deck.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=loPvyLWL6sY",
+              "timestamp": "12:46"
+            },
+            "moves": [
+              {
+                "card": "Icejade Cradle",
+                "from": "hand",
+                "to": "graveyard"
+              },
+              {
+                "card": "Icejade Ran Aegirine",
+                "from": "deck",
+                "to": "hand"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Icejade Cradle",
+            "action": "activate",
+            "reason": "Add Icejade Tremora from your Deck.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=loPvyLWL6sY",
+              "timestamp": "12:49"
+            },
+            "moves": [
+              {
+                "card": "Icejade Cradle",
+                "from": "hand",
+                "to": "graveyard"
+              },
+              {
+                "card": "Icejade Tremora",
+                "from": "deck",
+                "to": "hand"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Icejade Cradle",
+            "action": "activate",
+            "reason": "Add Icejade Tremora from your Deck.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=loPvyLWL6sY",
+              "timestamp": "12:52"
+            },
+            "moves": [
+              {
+                "card": "Icejade Cradle",
+                "from": "hand",
+                "to": "graveyard"
+              },
+              {
+                "card": "Icejade Tremora",
+                "from": "deck",
+                "to": "hand"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Icejade Ran Aegirine",
+            "action": "special-summon",
+            "reason": "Send Icejade Acti to Special Summon Ran Aegirine and an Icejade Token (Level 3).",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=loPvyLWL6sY",
+              "timestamp": "12:57"
+            },
+            "moves": [
+              {
+                "card": "Icejade Acti",
+                "from": "hand",
+                "to": "graveyard"
+              },
+              {
+                "card": "Icejade Ran Aegirine",
+                "from": "hand",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Icejade Gymir Aegirine",
+            "action": "special-summon",
+            "reason": "Synchro Summon Gymir Aegirine with Ran Aegirine (7) and the Icejade Token (3).",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=loPvyLWL6sY",
+              "timestamp": "13:02"
+            },
+            "moves": [
+              {
+                "card": "Icejade Ran Aegirine",
+                "from": "monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Icejade Gymir Aegirine",
+                "from": "extra-deck",
+                "to": "extra-monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "skill",
+            "skill": "A World of Ice and Water",
+            "when": "With a Level 10 Synchro or an opposing monster on the field (effect 3)",
+            "needs": "An Icejade monster in your Deck with a different name from the ones you control.",
+            "gives": "That monster in face-down Defense Position, and 1 Icejade Spell or Trap Set from your hand or Deck.",
+            "used": true,
+            "reason": "Put Aegirocassis face-down and Set Icejade Erosion.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=loPvyLWL6sY",
+              "timestamp": "13:04"
+            },
+            "moves": [
+              {
+                "card": "Icejade Creation Aegirocassis",
+                "from": "deck",
+                "to": "monster-zone"
+              },
+              {
+                "card": "Icejade Erosion",
+                "from": "deck",
+                "to": "spell-trap-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Icejade Cenote Enion Cradle",
+            "action": "activate",
+            "reason": "Activate the Field Spell and add Icejade Acti back from your Graveyard.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=loPvyLWL6sY",
+              "timestamp": "13:07"
+            },
+            "moves": [
+              {
+                "card": "Icejade Acti",
+                "from": "graveyard",
+                "to": "hand"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Icejade Tremora",
+            "action": "activate",
+            "reason": "Send one Tremora from your hand to Special Summon the other one.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=loPvyLWL6sY",
+              "timestamp": "13:16"
+            },
+            "moves": [
+              {
+                "card": "Icejade Tremora",
+                "from": "hand",
+                "to": "graveyard"
+              },
+              {
+                "card": "Icejade Tremora",
+                "from": "hand",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Crimson Dragon",
+            "action": "special-summon",
+            "reason": "Synchro Summon Crimson Dragon with Tremora (5) and Aegirocassis (7). Flip Aegirocassis face-up first if it is still face-down.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=loPvyLWL6sY",
+              "timestamp": "13:19"
+            },
+            "moves": [
+              {
+                "card": "Icejade Tremora",
+                "from": "monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Icejade Creation Aegirocassis",
+                "from": "monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Crimson Dragon",
+                "from": "extra-deck",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Icejade Acti",
+            "action": "normal-summon",
+            "reason": "Normal Summon Acti.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=loPvyLWL6sY",
+              "timestamp": "13:23"
+            },
+            "moves": [
+              {
+                "card": "Icejade Acti",
+                "from": "hand",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Synchro Rumble",
+            "action": "activate",
+            "reason": "Synchro Rumble brings Aegirocassis back from the Graveyard.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=loPvyLWL6sY",
+              "timestamp": "13:28"
+            },
+            "moves": [
+              {
+                "card": "Synchro Rumble",
+                "from": "hand",
+                "to": "graveyard"
+              },
+              {
+                "card": "Icejade Creation Aegirocassis",
+                "from": "graveyard",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Juraishin, the Cursed Thunder God",
+            "action": "special-summon",
+            "reason": "Synchro Summon Juraishin with Acti (4) and Aegirocassis (7).",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=loPvyLWL6sY",
+              "timestamp": "13:31"
+            },
+            "moves": [
+              {
+                "card": "Icejade Acti",
+                "from": "monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Icejade Creation Aegirocassis",
+                "from": "monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Juraishin, the Cursed Thunder God",
+                "from": "extra-deck",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Crimson Dragon",
+            "action": "activate",
+            "reason": "Crimson Dragon targets Juraishin (a Level 11) and becomes Shooting Majestic Star Dragon. Juraishin stays on the field.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=loPvyLWL6sY",
+              "timestamp": "13:36"
+            },
+            "moves": [
+              {
+                "card": "Crimson Dragon",
+                "from": "monster-zone",
+                "to": "extra-deck"
+              },
+              {
+                "card": "Shooting Majestic Star Dragon",
+                "from": "extra-deck",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Icejade Creation Aegirocassis",
+            "action": "activate",
+            "reason": "Equip Aegirocassis from the Graveyard to Gymir Aegirine.",
+            "confidence": "medium",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=loPvyLWL6sY",
+              "timestamp": "13:40"
+            },
+            "moves": [
+              {
+                "card": "Icejade Creation Aegirocassis",
+                "from": "graveyard",
+                "to": "spell-trap-zone"
+              }
+            ]
+          }
+        ],
+        "endBoard": "Gymir Aegirine, Juraishin and Shooting Majestic Star Dragon, with Icejade Erosion Set.",
+        "chainNotes": "On the opposing turn use one answer at a time: Shooting Majestic negates and banishes, Erosion negates, Juraishin wipes the face-up field.",
+        "weakSpots": "Kaiju and Lava Golem style cards tribute your monsters; in the video Erosion brings Aegirine back when that happens."
+      },
+      {
+        "id": "paepp-t2-labrynth",
+        "build": "paepp",
+        "choice": "Going second: vs Labrynth",
+        "title": "Going second against Labrynth: Gymir Aegirine and Crimson Dragon, then Crystal Clear Wing on their turn",
+        "hand": [
+          "Icejade Cradle",
+          "Icejade Acti",
+          "Icejade Manifestation",
+          "Icejade Acti"
+        ],
+        "requires": {
+          "turn": "second",
+          "hand": [
+            "Icejade Cradle",
+            "Icejade Manifestation"
+          ]
+        },
+        "skillPlan": {
+          "uses": true,
+          "note": "Effect 2 after Cradle finds Ran Aegirine, effect 3 right after Ran is Summoned."
+        },
+        "start": {
+          "hand": [
+            "Icejade Cradle",
+            "Icejade Acti",
+            "Icejade Manifestation",
+            "Icejade Acti",
+            "Icejade Cenote Enion Cradle"
+          ]
+        },
+        "steps": [
+          {
+            "type": "card",
+            "card": "Icejade Cradle",
+            "action": "activate",
+            "reason": "Add Icejade Ran Aegirine from your Deck.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=loPvyLWL6sY",
+              "timestamp": "10:16"
+            },
+            "moves": [
+              {
+                "card": "Icejade Cradle",
+                "from": "hand",
+                "to": "graveyard"
+              },
+              {
+                "card": "Icejade Ran Aegirine",
+                "from": "deck",
+                "to": "hand"
+              }
+            ]
+          },
+          {
+            "type": "skill",
+            "skill": "A World of Ice and Water",
+            "when": "Main Phase (effect 2)",
+            "needs": "Reveal a Level 7 WATER Tuner in your hand and send 1 card from your hand to the Graveyard.",
+            "gives": "Add up to 2 Icejade cards from your Deck and Set Icejade Cenote Enion Cradle from outside your Deck.",
+            "used": true,
+            "reason": "You drew the Field Spell. Reveal Ran Aegirine, send an Acti and take two more Cradles.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=loPvyLWL6sY",
+              "timestamp": "10:18"
+            },
+            "moves": [
+              {
+                "card": "Icejade Acti",
+                "from": "hand",
+                "to": "graveyard"
+              },
+              {
+                "card": "Icejade Cradle",
+                "from": "deck",
+                "to": "hand"
+              },
+              {
+                "card": "Icejade Cradle",
+                "from": "deck",
+                "to": "hand"
+              },
+              {
+                "card": "Icejade Cenote Enion Cradle",
+                "from": "deck",
+                "to": "spell-trap-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Icejade Cradle",
+            "action": "activate",
+            "reason": "Add Icejade Aegirine from your Deck.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=loPvyLWL6sY",
+              "timestamp": "10:28"
+            },
+            "moves": [
+              {
+                "card": "Icejade Cradle",
+                "from": "hand",
+                "to": "graveyard"
+              },
+              {
+                "card": "Icejade Aegirine",
+                "from": "deck",
+                "to": "hand"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Icejade Cradle",
+            "action": "activate",
+            "reason": "Add Icejade Creation Aegirocassis from your Deck.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=loPvyLWL6sY",
+              "timestamp": "10:31"
+            },
+            "moves": [
+              {
+                "card": "Icejade Cradle",
+                "from": "hand",
+                "to": "graveyard"
+              },
+              {
+                "card": "Icejade Creation Aegirocassis",
+                "from": "deck",
+                "to": "hand"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Icejade Ran Aegirine",
+            "action": "special-summon",
+            "reason": "Send Icejade Creation Aegirocassis to Special Summon Ran Aegirine and an Icejade Token (Level 3).",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=loPvyLWL6sY",
+              "timestamp": "10:36"
+            },
+            "moves": [
+              {
+                "card": "Icejade Creation Aegirocassis",
+                "from": "hand",
+                "to": "graveyard"
+              },
+              {
+                "card": "Icejade Ran Aegirine",
+                "from": "hand",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "skill",
+            "skill": "A World of Ice and Water",
+            "when": "With a Level 10 Synchro or an opposing monster on the field (effect 3)",
+            "needs": "An Icejade monster in your Deck with a different name from the ones you control.",
+            "gives": "That monster in face-down Defense Position, and 1 Icejade Spell or Trap Set from your hand or Deck.",
+            "used": true,
+            "reason": "Put a second Aegirocassis face-down and Set Icejade Erosion.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=loPvyLWL6sY",
+              "timestamp": "10:39"
+            },
+            "moves": [
+              {
+                "card": "Icejade Creation Aegirocassis",
+                "from": "deck",
+                "to": "monster-zone"
+              },
+              {
+                "card": "Icejade Erosion",
+                "from": "deck",
+                "to": "spell-trap-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Icejade Gymir Aegirine",
+            "action": "special-summon",
+            "reason": "Synchro Summon Gymir Aegirine with Ran Aegirine (7) and the Icejade Token (3).",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=loPvyLWL6sY",
+              "timestamp": "10:43"
+            },
+            "moves": [
+              {
+                "card": "Icejade Ran Aegirine",
+                "from": "monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Icejade Gymir Aegirine",
+                "from": "extra-deck",
+                "to": "extra-monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Icejade Manifestation",
+            "action": "activate",
+            "reason": "The opponent has a monster, so Manifestation works: Special Summon Tremora from your Deck.",
+            "confidence": "medium",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=loPvyLWL6sY",
+              "timestamp": "10:46"
+            },
+            "moves": [
+              {
+                "card": "Icejade Manifestation",
+                "from": "hand",
+                "to": "graveyard"
+              },
+              {
+                "card": "Icejade Tremora",
+                "from": "deck",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Crimson Dragon",
+            "action": "special-summon",
+            "reason": "Synchro Summon Crimson Dragon with Tremora (5) and Aegirocassis (7). Flip Aegirocassis face-up first if it is still face-down.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=loPvyLWL6sY",
+              "timestamp": "10:50"
+            },
+            "moves": [
+              {
+                "card": "Icejade Tremora",
+                "from": "monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Icejade Creation Aegirocassis",
+                "from": "monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Crimson Dragon",
+                "from": "extra-deck",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Icejade Erosion",
+            "action": "chain",
+            "reason": "Don't copy this: he activated Erosion in the same chain as Crimson Dragon's search, Welcome Labrynth destroyed it, and Infinite Impermanence got through. He calls it his misplay.",
+            "confidence": "medium",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=loPvyLWL6sY",
+              "timestamp": "10:58"
+            },
+            "moves": [
+              {
+                "card": "Icejade Erosion",
+                "from": "spell-trap-zone",
+                "to": "graveyard"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Icejade Gymir Aegirine",
+            "action": "activate",
+            "reason": "Gymir Aegirine: your face-up monsters cannot be destroyed or banished by their card effects this turn.",
+            "confidence": "medium",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=loPvyLWL6sY",
+              "timestamp": "11:10"
+            },
+            "moves": []
+          },
+          {
+            "type": "card",
+            "card": "Icejade Cenote Enion Cradle",
+            "action": "activate",
+            "reason": "Activate the Field Spell the skill Set, and add Ran Aegirine back from your Graveyard.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=loPvyLWL6sY",
+              "timestamp": "11:18"
+            },
+            "moves": [
+              {
+                "card": "Icejade Ran Aegirine",
+                "from": "graveyard",
+                "to": "hand"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Icejade Aegirine",
+            "action": "normal-summon",
+            "reason": "Normal Summon Aegirine; the Field Spell then lowers the ATK of their monsters.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=loPvyLWL6sY",
+              "timestamp": "11:22"
+            },
+            "moves": [
+              {
+                "card": "Icejade Aegirine",
+                "from": "hand",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Icejade Creation Aegirocassis",
+            "action": "activate",
+            "reason": "Equip Aegirocassis from the Graveyard to one of your Icejade monsters for more ATK and as a spare body later.",
+            "confidence": "medium",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=loPvyLWL6sY",
+              "timestamp": "11:24"
+            },
+            "moves": [
+              {
+                "card": "Icejade Creation Aegirocassis",
+                "from": "graveyard",
+                "to": "spell-trap-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Icejade Gymir Aegirine",
+            "action": "attack",
+            "reason": "Attack their weakened monsters.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=loPvyLWL6sY",
+              "timestamp": "11:26"
+            },
+            "moves": []
+          },
+          {
+            "type": "card",
+            "card": "Crimson Dragon",
+            "action": "activate",
+            "reason": "In their Draw Phase, Crimson Dragon targets Gymir Aegirine and becomes Crystal Clear Wing.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=loPvyLWL6sY",
+              "timestamp": "11:30"
+            },
+            "moves": [
+              {
+                "card": "Crimson Dragon",
+                "from": "monster-zone",
+                "to": "extra-deck"
+              },
+              {
+                "card": "Crystal Clear Wing Synchro Dragon",
+                "from": "extra-deck",
+                "to": "monster-zone"
+              }
+            ]
+          }
+        ],
+        "endBoard": "Gymir Aegirine, Crystal Clear Wing and Icejade Aegirine after an attack. The duel goes on and the opponent concedes later (about 12:20).",
+        "chainNotes": "Don't activate two Icejade or Crimson effects in the same chain: one removal can then undo both.",
+        "weakSpots": "Dark Ruler No More is the card he says the deck cannot negate."
       }
     ],
     "videoLists": [
@@ -7986,6 +9190,102 @@
             "count": 1
           }
         ]
+      },
+      {
+        "id": "paepp",
+        "title": "Crimson Icejade (no Icejade Curse)",
+        "creator": "PaeppTricks",
+        "url": "https://www.youtube.com/watch?v=loPvyLWL6sY",
+        "playName": "Crimson Icejade · PaeppTricks",
+        "playNote": "22 cards. Crimson Dragon turns your Synchros into Crystal Clear Wing or Shooting Majestic Star Dragon. No floodgate.",
+        "main": [
+          {
+            "name": "Icejade Ran Aegirine",
+            "count": 1
+          },
+          {
+            "name": "Icejade Kosmochlor",
+            "count": 1
+          },
+          {
+            "name": "Icejade Aegirine",
+            "count": 3
+          },
+          {
+            "name": "Icejade Creation Aegirocassis",
+            "count": 3
+          },
+          {
+            "name": "Icejade Tremora",
+            "count": 3
+          },
+          {
+            "name": "Icejade Creation Kingfisher",
+            "count": 1
+          },
+          {
+            "name": "Icejade Acti",
+            "count": 3
+          },
+          {
+            "name": "Synchro Rumble",
+            "count": 1
+          },
+          {
+            "name": "Icejade Cradle",
+            "count": 3
+          },
+          {
+            "name": "Icejade Manifestation",
+            "count": 1
+          },
+          {
+            "name": "Icejade Cenote Enion Cradle",
+            "count": 1
+          },
+          {
+            "name": "Icejade Erosion",
+            "count": 1
+          }
+        ],
+        "extra": [
+          {
+            "name": "Egyptian God Slime",
+            "count": 1
+          },
+          {
+            "name": "Crimson Dragon",
+            "count": 1
+          },
+          {
+            "name": "Shooting Majestic Star Dragon",
+            "count": 1
+          },
+          {
+            "name": "Juraishin, the Cursed Thunder God",
+            "count": 1
+          },
+          {
+            "name": "Crystal Clear Wing Synchro Dragon",
+            "count": 1
+          },
+          {
+            "name": "Icejade Gymir Aegirine",
+            "count": 1
+          },
+          {
+            "name": "Swordsoul Supreme Sovereign - Chengying",
+            "count": 1
+          },
+          {
+            "name": "Underworld Goddess of the Closed World",
+            "count": 1
+          },
+          {
+            "name": "I:P Masquerena",
+            "count": 1
+          }
+        ]
       }
     ],
     "buildDifferences": [
@@ -7993,31 +9293,36 @@
         "topic": "Cost and core",
         "a": "YRalps plays 3 Ran Aegirine, 3 Aegirine, 3 Cradle, 3 Creation Aegirocassis and only 1 Kosmochlor, with the counter trap Materiactor Critical (found by Exagard).",
         "b": "Palladino BR plays 1 Ran Aegirine, 2 Aegirine, 3 Cradle, 3 Creation Aegirocassis and 2 Kosmochlor, and no Materiactor package. He built it because he owns only one Ran Aegirine.",
-        "why": "If you own few copies of the new Ran Aegirine, the budget list shows the cards you can start with. The full list finds Ran Aegirine more often and has more protection."
+        "why": "If you own few copies of the new Ran Aegirine, the budget list shows the cards you can start with. The full list finds Ran Aegirine more often and has more protection.",
+        "c": "22 cards: 1 Ran Aegirine, 3 Aegirine, 3 Cradle, 3 Aegirocassis, 3 Tremora and 3 Acti, with no hand traps and no floodgate."
       },
       {
         "topic": "The list around the Icejade cards",
         "a": "YRalps adds 3 Nibiru, 3 Droll & Lock Bird and 2 Lightning Storm, and says he is still testing them.",
         "b": "Palladino BR adds 3 Lava Golem, 1 Icejade Creation Kingfisher and a second copy of the Field Spell, and no hand traps.",
-        "why": "YRalps' extra cards stop the opponent's turn. Palladino BR's cards add damage with Icejade Curse and flexibility, since Lava Golem does not lock you to WATER."
+        "why": "YRalps' extra cards stop the opponent's turn. Palladino BR's cards add damage with Icejade Curse and flexibility, since Lava Golem does not lock you to WATER.",
+        "c": "Synchro Rumble and no Icejade Curse, so it is not a lock deck."
       },
       {
         "topic": "Turn one",
         "a": "Gymir Aegirine, Materiactor Exagard (a counter trap), the Field Spell, Icejade Curse and Kosmochlor, with Erosion Set.",
         "b": "Gymir Aegirine, then Marincess Coral Anemone using Aegirine and the face-down Level 5 or Level 10 monster, which brings Ran Aegirine back, then Kosmochlor and Creation Aegirocassis equipped to Ran, with Erosion and Curse.",
-        "why": "Exagard gives a Speed 3 counter trap. Coral gives an extra Level 7 body and lets the Field Spell return Kosmochlor, so the lock is rebuilt even if the opponent removes it."
+        "why": "Exagard gives a Speed 3 counter trap. Coral gives an extra Level 7 body and lets the Field Spell return Kosmochlor, so the lock is rebuilt even if the opponent removes it.",
+        "c": "With Aegirine: Gymir, Crystal Clear Wing, Chengying. With Acti: Gymir, Juraishin, Shooting Majestic Star Dragon."
       },
       {
         "topic": "Extra Deck",
         "a": "YRalps: Ruddy Rose Dragon, 2 Gymir Aegirine, Chengying, Materiactor Exagard, Masquerena, Underworld Goddess, Zealantis and Knightmare Phoenix.",
         "b": "Palladino BR: Egyptian God Slime, 1 Gymir Aegirine, 2 Chengying, TY-PHON, Marincess Great Bubble Reef, Masquerena, S:P Little Knight and Marincess Coral Anemone (9 cards).",
-        "why": "The Coral Anemone line is only in the budget list. Both lists lean on Gymir Aegirine as the protection Synchro."
+        "why": "The Coral Anemone line is only in the budget list. Both lists lean on Gymir Aegirine as the protection Synchro.",
+        "c": "Crimson Dragon, Crystal Clear Wing, Shooting Majestic Star Dragon, Juraishin, Egyptian God Slime, Gymir, Chengying, Underworld Goddess and Masquerena."
       },
       {
         "topic": "Replays in the videos",
         "a": "YRalps shows two going-first lines and one going-second line with the same Synchro plan.",
         "b": "Palladino BR shows a practice combo against the computer and two replays, all of them going first.",
-        "why": "This guide has no going-second line for the budget list. He says the deck is control and that going first is better."
+        "why": "This guide has no going-second line for the budget list. He says the deck is control and that going first is better.",
+        "c": "Several duels both ways; this guide models two going first and one going second."
       }
     ]
   },

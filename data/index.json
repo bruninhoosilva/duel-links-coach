@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T04:37:10.429Z",
+  "generatedAt": "2026-12-30T02:24:56.161Z",
   "dataFetchedAt": "2026-11-02T14:02:14.478Z",
   "decks": [
     {
@@ -111,9 +111,9 @@
       "name": "Icejade",
       "format": "speed",
       "status": "verified",
-      "updated": "2026-11-23",
+      "updated": "2026-12-29",
       "skill": "A World of Ice and Water",
-      "scenarios": 6,
+      "scenarios": 9,
       "stats": {
         "decks": 10,
         "totalDecks": 612,

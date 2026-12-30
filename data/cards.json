@@ -4778,6 +4778,31 @@
       }
     ]
   },
+  "Crystal Clear Wing Synchro Dragon": {
+    "name": "Crystal Clear Wing Synchro Dragon",
+    "pt": "Dragão Sincro de Asas Transparentes Cristalinas",
+    "image": "img/cards/crystal-clear-wing-synchro-dragon.jpg",
+    "type": "Monster",
+    "race": "Dragon",
+    "attribute": "WIND",
+    "level": 10,
+    "atk": 3000,
+    "def": 2500,
+    "monsterType": [
+      "Synchro",
+      "Effect"
+    ],
+    "text": "1 Tuner Synchro Monster + 1 non-Tuner \"Clear Wing\" monster\r\nOnce per turn, when your opponent activates a monster effect (except during the Damage Step) (Quick Effect): You can activate this effect; until the end of this turn, this face-up card is unaffected by the activated effects of your opponent's monsters, also this card gains ATK equal to that opponent's monster's original ATK. Once per turn, when a Spell/Trap Card or effect is activated (Quick Effect): You can negate the activation, and if you do, destroy that card. If this Synchro Summoned card you control is sent to your GY by an opponent's card: You can add 1 WIND monster from your Deck to your hand.",
+    "obtain": [
+      {
+        "kind": "set",
+        "name": "Chaos Voltage",
+        "boxType": "Main Box",
+        "amount": 1,
+        "url": "https://www.duellinksmeta.com/articles/sets/chaos-voltage/"
+      }
+    ]
+  },
   "Egyptian God Slime": {
     "name": "Egyptian God Slime",
     "pt": "Deus Egípcio Limo",
@@ -4846,6 +4871,37 @@
         "boxType": "Mini Box",
         "amount": 1,
         "url": "https://www.duellinksmeta.com/articles/sets/rampage-of-the-forest/"
+      }
+    ]
+  },
+  "Icejade Acti": {
+    "name": "Icejade Acti",
+    "pt": "Gelojade Acti",
+    "image": "img/cards/icejade-acti.jpg",
+    "type": "Monster",
+    "race": "Aqua",
+    "attribute": "WATER",
+    "level": 4,
+    "atk": 1000,
+    "def": 1000,
+    "monsterType": [
+      "Effect"
+    ],
+    "text": "If this card is Normal or Special Summoned: You can send 1 WATER monster from your hand to the GY; draw 1 card. If a face-up WATER monster(s) you control is destroyed by battle or card effect, while this card is in your GY: You can banish this card; Special Summon 1 \"Icejade\" monster from your hand or GY, except \"Icejade Acti\". You can only use each effect of \"Icejade Acti\" once per turn.",
+    "obtain": [
+      {
+        "kind": "set",
+        "name": "The Ultimate Chaos",
+        "boxType": "Main Box",
+        "amount": 8,
+        "url": "https://www.duellinksmeta.com/articles/sets/the-ultimate-chaos/"
+      },
+      {
+        "kind": "set",
+        "name": "Selection Box Mini Vol. 8",
+        "boxType": "Selection Box Mini",
+        "amount": 12,
+        "url": "https://www.duellinksmeta.com/articles/sets/selection-box-mini-vol-08/"
       }
     ]
   },
@@ -5210,6 +5266,29 @@
       }
     ]
   },
+  "Juraishin, the Cursed Thunder God": {
+    "name": "Juraishin, the Cursed Thunder God",
+    "pt": null,
+    "image": "img/cards/juraishin-the-cursed-thunder-god.jpg",
+    "type": "Monster",
+    "race": "Psychic",
+    "attribute": "EARTH",
+    "level": 11,
+    "atk": 3100,
+    "def": 3100,
+    "monsterType": [
+      "Synchro",
+      "Effect"
+    ],
+    "text": "1 Tuner + 1+ non-Tuner monsters\nEach time your opponent activates a card or effect, gain 300 LP immediately after it resolves. During your opponent's turn (Quick Effect): You can pay 1500 LP and Tribute this card, then activate 1 of these effects;\n● Destroy all face-up monsters your opponent controls.\n● Destroy all face-up Spells/Traps your opponent controls.\nYou can only use this effect of \"Jura the Curse-Thunder Deity\" once per turn.",
+    "obtain": [
+      {
+        "kind": "other",
+        "name": "Ranked Duels Ticket",
+        "url": null
+      }
+    ]
+  },
   "Lightning Storm": {
     "name": "Lightning Storm",
     "pt": "Tempestade de Relâmpagos",
@@ -5380,6 +5459,31 @@
         "boxType": "Structure Deck EX",
         "amount": 1,
         "url": "https://www.duellinksmeta.com/articles/ruddy-rose-burning/"
+      }
+    ]
+  },
+  "Shooting Majestic Star Dragon": {
+    "name": "Shooting Majestic Star Dragon",
+    "pt": "Dragão Majestoso Estelar da Explosão",
+    "image": "img/cards/shooting-majestic-star-dragon.jpg",
+    "type": "Monster",
+    "race": "Dragon",
+    "attribute": "WIND",
+    "level": 11,
+    "atk": 4000,
+    "def": 3300,
+    "monsterType": [
+      "Synchro",
+      "Effect"
+    ],
+    "text": "\"Majestic Dragon\" + 1+ non-Tuner monsters, including a Dragon Synchro Monster\r\nMust first be Synchro Summoned. Once per turn: You can negate the effects of 1 Effect Monster your opponent controls. This card gains 1 additional attack each Battle Phase for every monster in your GY that is \"Stardust Dragon\" or is a Synchro Monster with \"Stardust Dragon\" in its text. Once per turn, when your opponent activates a card or effect (Quick Effect): You can banish this card (until the End Phase), and if you do, negate the activation, and if you do that, banish that card.",
+    "obtain": [
+      {
+        "kind": "set",
+        "name": "Shooting Majesty",
+        "boxType": "Main Box",
+        "amount": 1,
+        "url": "https://www.duellinksmeta.com/articles/sets/shooting-majesty/"
       }
     ]
   },
@@ -7353,31 +7457,6 @@
         "boxType": "Main Box",
         "amount": 6,
         "url": "https://www.duellinksmeta.com/articles/sets/red-supernova/"
-      }
-    ]
-  },
-  "Crystal Clear Wing Synchro Dragon": {
-    "name": "Crystal Clear Wing Synchro Dragon",
-    "pt": "Dragão Sincro de Asas Transparentes Cristalinas",
-    "image": "img/cards/crystal-clear-wing-synchro-dragon.jpg",
-    "type": "Monster",
-    "race": "Dragon",
-    "attribute": "WIND",
-    "level": 10,
-    "atk": 3000,
-    "def": 2500,
-    "monsterType": [
-      "Synchro",
-      "Effect"
-    ],
-    "text": "1 Tuner Synchro Monster + 1 non-Tuner \"Clear Wing\" monster\r\nOnce per turn, when your opponent activates a monster effect (except during the Damage Step) (Quick Effect): You can activate this effect; until the end of this turn, this face-up card is unaffected by the activated effects of your opponent's monsters, also this card gains ATK equal to that opponent's monster's original ATK. Once per turn, when a Spell/Trap Card or effect is activated (Quick Effect): You can negate the activation, and if you do, destroy that card. If this Synchro Summoned card you control is sent to your GY by an opponent's card: You can add 1 WIND monster from your Deck to your hand.",
-    "obtain": [
-      {
-        "kind": "set",
-        "name": "Chaos Voltage",
-        "boxType": "Main Box",
-        "amount": 1,
-        "url": "https://www.duellinksmeta.com/articles/sets/chaos-voltage/"
       }
     ]
   },

@@ -9,7 +9,7 @@
 | [Dark Magician](dark-magician.md) | verified | 2026-12-18 | The Eye of the United Dragon | 1 | 25 |
 | [Elemental HERO](elemental-hero.md) | verified | 2026-12-18 | Miracle Neos Contact | 1 | 24 |
 | [Horus](horus.md) | verified | 2026-10-16 | Precious Cards of the Dark | 1 | 23 |
-| [Icejade](icejade.md) | verified | 2026-11-23 | A World of Ice and Water | 2 | 30 |
+| [Icejade](icejade.md) | verified | 2026-12-29 | A World of Ice and Water | 3 | 36 |
 | [Magician of Black Chaos](magician-of-black-chaos.md) | verified | 2026-12-18 | Black Chaos Rising | 1 | 16 |
 | [Marincess](marincess.md) | verified | 2026-12-18 | Deep Blue of the Mother Ocean | 1 | 23 |
 | [Mathmech](mathmech.md) | verified | 2026-11-09 | Mathmech Slicer | 2 | 29 |

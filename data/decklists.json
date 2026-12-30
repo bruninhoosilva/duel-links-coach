@@ -3774,7 +3774,7 @@
         "video": true,
         "author": "YRalps",
         "event": "Video list",
-        "created": "2026-11-23",
+        "created": "2026-12-29",
         "url": "https://www.youtube.com/watch?v=kRHL-dwVf30",
         "tier": null,
         "main": [
@@ -3878,7 +3878,7 @@
         "video": true,
         "author": "Palladino BR",
         "event": "Video list",
-        "created": "2026-11-23",
+        "created": "2026-12-29",
         "url": "https://www.youtube.com/watch?v=0EQrlGkQMOI",
         "tier": null,
         "main": [
@@ -3966,6 +3966,106 @@
           }
         ],
         "mainSize": 20,
+        "extraSize": 9,
+        "distance": 0
+      },
+      {
+        "id": "video-paepp",
+        "video": true,
+        "author": "PaeppTricks",
+        "event": "Video list",
+        "created": "2026-12-29",
+        "url": "https://www.youtube.com/watch?v=loPvyLWL6sY",
+        "tier": null,
+        "main": [
+          {
+            "name": "Icejade Ran Aegirine",
+            "count": 1
+          },
+          {
+            "name": "Icejade Kosmochlor",
+            "count": 1
+          },
+          {
+            "name": "Icejade Aegirine",
+            "count": 3
+          },
+          {
+            "name": "Icejade Creation Aegirocassis",
+            "count": 3
+          },
+          {
+            "name": "Icejade Tremora",
+            "count": 3
+          },
+          {
+            "name": "Icejade Creation Kingfisher",
+            "count": 1
+          },
+          {
+            "name": "Icejade Acti",
+            "count": 3
+          },
+          {
+            "name": "Synchro Rumble",
+            "count": 1
+          },
+          {
+            "name": "Icejade Cradle",
+            "count": 3
+          },
+          {
+            "name": "Icejade Manifestation",
+            "count": 1
+          },
+          {
+            "name": "Icejade Cenote Enion Cradle",
+            "count": 1
+          },
+          {
+            "name": "Icejade Erosion",
+            "count": 1
+          }
+        ],
+        "extra": [
+          {
+            "name": "Egyptian God Slime",
+            "count": 1
+          },
+          {
+            "name": "Crimson Dragon",
+            "count": 1
+          },
+          {
+            "name": "Shooting Majestic Star Dragon",
+            "count": 1
+          },
+          {
+            "name": "Juraishin, the Cursed Thunder God",
+            "count": 1
+          },
+          {
+            "name": "Crystal Clear Wing Synchro Dragon",
+            "count": 1
+          },
+          {
+            "name": "Icejade Gymir Aegirine",
+            "count": 1
+          },
+          {
+            "name": "Swordsoul Supreme Sovereign - Chengying",
+            "count": 1
+          },
+          {
+            "name": "Underworld Goddess of the Closed World",
+            "count": 1
+          },
+          {
+            "name": "I:P Masquerena",
+            "count": 1
+          }
+        ],
+        "mainSize": 22,
         "extraSize": 9,
         "distance": 0
       },

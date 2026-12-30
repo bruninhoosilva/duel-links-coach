@@ -67,6 +67,12 @@ Confidence labels: **high** = shown clearly on screen or stated by the creator; 
 - Five play lines. The first (Spirit Dragon, Crimson Dragon, Shenshen, Abyss) and the second turn-one option (Sanaphond, True Light, Shenshen) are explained by the creator, not replayed; every step is medium confidence. The three replays (vs Elemental HERO, Dragon Maid, Horus/Bystial) are rebuilt from his narration and the frames: the frames were checked in detail only for the first replay, so the other two are narration-based. Several cards in the replays (which Kaiju, how many Melodies, the opponent's exact fusion and traps) are not named clearly, so those steps are medium confidence or left out.
 - Open question: whether True Light can be activated the turn it is Set (the skill's second effect lets a Set card be activated the same turn, but in the first line True Light was added by the first effect). The skill's first effect also sends Blue-Eyes Ultimate Dragon and Black Luster Soldier to the Graveyard; the board simulation leaves them out.
 
+## Icejade, Crimson build (added 2026-12-29)
+- Source: PaeppTricks (English, uploaded 2026-11-01). List read from the deck screen in 1080p (22 main / 9 Extra; counts and type counts match the header).
+- Plays read from 3 to 4 second frames; the card panel shows names clearly. Timestamps can be a few seconds off.
+- Medium confidence: the card the Field Spell returns at 7:54, which monster Aegirocassis is equipped to (8:26, 11:24, 13:40), and the chain and timing steps of the Labrynth turn (10:46 to 11:10).
+- Not modeled: the Gimmick Puppet duel (15:24), the HERO comeback going second (19:00, depends on a full Graveyard) and the Destiny HERO duel (22:30).
+
 ## Icejade (updated 2026-11-23), two videos / two builds
 - Source: YRalps (Portuguese, narrated). Deck list read from the deck screen at the start of the video (27 main / 9 Extra, totals and the type counts in the header match). Downloaded: the deck-list section and three replays (about 51 MB). The data was refreshed on 2026-11-02 first, because the skill "A World of Ice and Water" was not in the data from 2026-10-13.
 - The creator says he plays 2 Nibiru and 2 Droll & Lock Bird, but the deck screen shows 3 of each (the screen is the only version whose totals match the header: 27 main cards). The guide follows the screen and says so on both cards.

@@ -83,6 +83,9 @@ What was built, in order, and why. Dates are the days the work was done (the git
 ## 2026-12-18: Marincess, a new Speed guide read from a video without commentary
 - Playmaker Yu-Gi-Oh!'s Deep Blue of the Mother Ocean deck: two play lines (going first and going second), each step with its reason (protection, negation or ATK).
 
+## 2026-12-29: Crimson Icejade, a third Icejade build
+- PaeppTricks' 22-card Crimson Dragon list with two going-first lines and one going-second line.
+
 ## 2026-12-28: Red-Eyes Triple Dragoon, a second Red-Eyes build
 - PaeppTricks' 30-card list with the Dark Magician engine, two going-first and two going-second lines, read from four replays.
 
