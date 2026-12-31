@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T02:43:48.237Z",
+  "generatedAt": "2026-12-31T02:48:25.721Z",
   "dataFetchedAt": "2026-12-31T02:31:06.938Z",
   "decks": [
     {
@@ -275,7 +275,7 @@
       "name": "Red-Eyes",
       "format": "speed",
       "status": "verified",
-      "updated": "2026-12-28",
+      "updated": "2026-12-30",
       "skill": "Red-Eyes Armament",
       "scenarios": 6,
       "stats": {
@@ -295,7 +295,7 @@
       "name": "Shining Sarcophagus",
       "format": "speed",
       "status": "verified",
-      "updated": "2026-12-21",
+      "updated": "2026-12-30",
       "skill": "Light the Way to the Future",
       "scenarios": 2,
       "stats": {
@@ -335,7 +335,7 @@
       "name": "Vaalmonica",
       "format": "speed",
       "status": "verified",
-      "updated": "2026-12-21",
+      "updated": "2026-12-30",
       "skill": "Whispers of Good and Evil",
       "scenarios": 6,
       "stats": {

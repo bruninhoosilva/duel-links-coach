@@ -153,9 +153,7 @@ Confidence labels: **high** = shown clearly on screen or stated by the creator; 
 - His other two going-second duels (16:22, 19:54) are not modeled.
 - Banlist: from 2027-01-08 Dark Magic Attack is Limit 2, so it cannot be played together with 2 Bystial Druiswurm.
 
-## Card data refresh of 2026-12-30: guides not yet re-read
-The new data changed rules text that older guides may describe in the old way (`npm run check` passes, it does not read prose):
-- Vaalmonica skill "Whispers of Good and Evil": setting from the hand now draws 1 card (was draw 2 and shuffle 1). Its play lines still say the old effect.
-- Red-Eyes Dark Dragoon: its destroy effect now deals half the original ATK (dark-magician, red-eyes, shining-sarcophagus).
-- Wake Up Your Elemental HERO: now half the original ATK (elemental-hero).
-- Lava Golem: now 500 damage each Standby Phase (was 1000).
+## Card data refresh of 2026-12-30: older guides updated
+Guide text was changed to match the new card and skill rules: Vaalmonica's skill (draw 1 when Set from the hand), Red-Eyes Dark Dragoon (half the original ATK) and Lava Golem (500 damage).
+- The Vaalmonica replays were played with the older skill (draw 2, put 1 back). In the ABC line the draw that found Vaalmonica Scelta is no longer certain.
+- The other play lines were not replayed against the new rules: any damage total or win they describe was true when the video was recorded.

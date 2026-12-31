@@ -2,7 +2,7 @@
 
 > Generated from the guide file by `npm run docs:decks`. Do not edit by hand: change `guides/red-eyes.json` and regenerate. Caveats that are not in the data live in [known-issues.md](known-issues.md).
 
-- Status: **verified**, last updated 2026-12-28
+- Status: **verified**, last updated 2026-12-30
 - Format: speed
 - Guide file: `guides/red-eyes.json`
 - Skill: **Red-Eyes Armament**

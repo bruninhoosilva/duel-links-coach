@@ -20285,7 +20285,7 @@
     "deck": "Red-Eyes",
     "format": "speed",
     "status": "verified",
-    "updated": "2026-12-28",
+    "updated": "2026-12-30",
     "featuredCard": "Red-Eyes Black Dragon",
     "skill": {
       "name": "Red-Eyes Armament",
@@ -20480,7 +20480,7 @@
         "name": "Red-Eyes Dark Dragoon",
         "role": "payoff",
         "copies": 2,
-        "note": "The two Dragoons are the goal. It cannot be destroyed by card effects and cannot be targeted, it destroys monsters and burns for their ATK, and once per turn it discards a card to negate an activation and destroy that card (it is an omni-negate). Two of them mean two omni-negates that are hard to remove. Made with Dark Magician plus Red-Eyes Black Dragon or a Dragon Effect Monster.",
+        "note": "The two Dragoons are the goal. It cannot be destroyed by card effects and cannot be targeted, it destroys monsters and burns for half their original ATK, and once per turn it discards a card to negate an activation and destroy that card (it is an omni-negate). Two of them mean two omni-negates that are hard to remove. Made with Dark Magician plus Red-Eyes Black Dragon or a Dragon Effect Monster.",
         "substitutes": [
           {
             "name": "Dark Paladin",
@@ -23616,7 +23616,7 @@
     "deck": "Shining Sarcophagus",
     "format": "speed",
     "status": "verified",
-    "updated": "2026-12-21",
+    "updated": "2026-12-30",
     "featuredCard": "Silent Magician Zero",
     "skill": {
       "name": "Light the Way to the Future",
@@ -23785,7 +23785,7 @@
         "name": "Lava Golem",
         "role": "removal",
         "copies": 3,
-        "note": "Build 2 plays 3 Lava Golem to remove two monsters of the opponent from turn two onward, since your own Normal Summon is not needed. Build 2 says one-tribute Kaijus are a trade: Lava Golem is stronger, but it costs you 1000 damage each turn, and the Kaijus do not. Build 1 does not play it."
+        "note": "Build 2 plays 3 Lava Golem to remove two monsters of the opponent from turn two onward, since your own Normal Summon is not needed. Build 2 says one-tribute Kaijus are a trade: Lava Golem is stronger, but it costs you 500 damage each turn, and the Kaijus do not. Build 1 does not play it."
       },
       {
         "name": "Witch of the Black Forest",
@@ -27407,7 +27407,7 @@
     "deck": "Vaalmonica",
     "format": "speed",
     "status": "verified",
-    "updated": "2026-12-21",
+    "updated": "2026-12-30",
     "featuredCard": "Angello Vaalmonica",
     "skill": {
       "name": "Whispers of Good and Evil",
@@ -27417,7 +27417,7 @@
         "Selettrice Vaalmonica"
       ],
       "trigger": "Effect 1 is always on. Effects 2 and 3 can be used once per Duel each. Effect 2 needs a Vaalmonica monster in your hand to reveal (any of Angello, Dimonno or Selettrice). Effect 3 needs the opponent to control a card, so it is a turn-two effect (or when the opponent has a card on the field).",
-      "enabler": "Effect 1 (always): at the start of the Duel you get Pendulum Zones, and your opponent cannot target a Vaalmonica monster in your Pendulum Zone with card effects. Effect 2 (once per Duel): reveal a Vaalmonica monster in your hand and add 1 Vaalmonica card from your deck. Effect 3 (once per Duel): if your opponent controls a card, Set a Vaalmonica Spell/Trap from your hand or deck to your field (it can be activated this turn); if you Set it from your hand, you draw 2 cards and shuffle 1 card of your hand into the Deck.",
+      "enabler": "Effect 1 (always): at the start of the Duel you get Pendulum Zones, and your opponent cannot target a Vaalmonica monster in your Pendulum Zone with card effects. Effect 2 (once per Duel): reveal a Vaalmonica monster in your hand and add 1 Vaalmonica card from your deck. Effect 3 (once per Duel): if your opponent controls a card, Set a Vaalmonica Spell/Trap from your hand or deck to your field (it can be activated this turn); if you Set it from your hand, you also draw 1 card.",
       "adds": []
     },
     "sideSkills": [],
@@ -27439,7 +27439,7 @@
     "strengths": [
       "Turn one passes with a single monster: Lava Golem and Mothsphere do nothing, and an opponent who holds Lava Golem has a dead card.",
       "The interaction is spread out: a counter trap, traps that destroy a Spell/Trap, return a monster or negate a monster, the Scales' effects, Zebufera copying a trap on the opponent's turn and the Field Spell stealing a monster.",
-      "The skill gives consistency and draw power: it finds the missing card, and Set from the hand draws 2.",
+      "The skill gives consistency and draw power: it finds the missing card, and Set from the hand draws 1.",
       "It is a cheap deck: all the cards are in one mini box, and the Extra Deck only needs a few cards from outside (I:P Masquerena, Gallant Granite or an Xyz, Goddess, Phoenix).",
       "Turn two is strong: with a Continuous Trap and a Scale you have 3 counters at once and steal a monster, and Duralume destroys monsters and attacks three times."
     ],
@@ -27763,7 +27763,7 @@
         },
         "skillPlan": {
           "uses": true,
-          "note": "Effect 1 (always): at the start of the Duel you get Pendulum Zones, and your opponent cannot target a Vaalmonica monster in your Pendulum Zone with card effects. Effect 2 (once per Duel): reveal a Vaalmonica monster in your hand and add 1 Vaalmonica card from your deck. Effect 3 (once per Duel): if your opponent controls a card, Set a Vaalmonica Spell/Trap from your hand or deck to your field (it can be activated this turn); if you Set it from your hand, you draw 2 cards and shuffle 1 card of your hand into the Deck. On turn one you only need effect 2 (reveal a Level 4 Vaalmonica monster from your hand): effect 3 needs an opponent's card on the field. The deck runs on Resonance Counters: a Spell/Trap that gains you LP puts a counter on Angello, and one that costs you LP puts one on Dimonno. The board here does not show counters, so each step says how many counters the Pendulum Zones hold."
+          "note": "Effect 1 (always): at the start of the Duel you get Pendulum Zones, and your opponent cannot target a Vaalmonica monster in your Pendulum Zone with card effects. Effect 2 (once per Duel): reveal a Vaalmonica monster in your hand and add 1 Vaalmonica card from your deck. Effect 3 (once per Duel): if your opponent controls a card, Set a Vaalmonica Spell/Trap from your hand or deck to your field (it can be activated this turn); if you Set it from your hand, you also draw 1 card. On turn one you only need effect 2 (reveal a Level 4 Vaalmonica monster from your hand): effect 3 needs an opponent's card on the field. The deck runs on Resonance Counters: a Spell/Trap that gains you LP puts a counter on Angello, and one that costs you LP puts one on Dimonno. The board here does not show counters, so each step says how many counters the Pendulum Zones hold."
         },
         "start": {
           "hand": [
@@ -28169,7 +28169,7 @@
         },
         "skillPlan": {
           "uses": true,
-          "note": "Effect 1 (always): at the start of the Duel you get Pendulum Zones, and your opponent cannot target a Vaalmonica monster in your Pendulum Zone with card effects. Effect 2 (once per Duel): reveal a Vaalmonica monster in your hand and add 1 Vaalmonica card from your deck. Effect 3 (once per Duel): if your opponent controls a card, Set a Vaalmonica Spell/Trap from your hand or deck to your field (it can be activated this turn); if you Set it from your hand, you draw 2 cards and shuffle 1 card of your hand into the Deck. Going second the opponent controls cards, so effect 3 works: Set a Spell/Trap from your hand and draw 2 (YRalps does that with the counter trap). The deck runs on Resonance Counters: a Spell/Trap that gains you LP puts a counter on Angello, and one that costs you LP puts one on Dimonno. The board here does not show counters, so each step says how many counters the Pendulum Zones hold."
+          "note": "Effect 1 (always): at the start of the Duel you get Pendulum Zones, and your opponent cannot target a Vaalmonica monster in your Pendulum Zone with card effects. Effect 2 (once per Duel): reveal a Vaalmonica monster in your hand and add 1 Vaalmonica card from your deck. Effect 3 (once per Duel): if your opponent controls a card, Set a Vaalmonica Spell/Trap from your hand or deck to your field (it can be activated this turn); if you Set it from your hand, you also draw 1 card. Going second the opponent controls cards, so effect 3 works: Set a Spell/Trap from your hand and draw 2 (YRalps does that with the counter trap). The deck runs on Resonance Counters: a Spell/Trap that gains you LP puts a counter on Angello, and one that costs you LP puts one on Dimonno. The board here does not show counters, so each step says how many counters the Pendulum Zones hold."
         },
         "start": {
           "hand": [
@@ -28248,7 +28248,7 @@
             "skill": "Whispers of Good and Evil",
             "when": "The opponent controls a card (effect 3)",
             "needs": "Your opponent controls a card.",
-            "gives": "Set a Vaalmonica Spell/Trap from your hand (the counter trap): you draw 2 cards and shuffle 1 card from your hand into the Deck.",
+            "gives": "Set a Vaalmonica Spell/Trap from your hand (the counter trap): you also draw 1 card. (The replay used the older skill, which drew 2 and put 1 back.)",
             "used": true,
             "reason": "The creator draws to find more Lava Golem and staples, and says the skill gives this deck a lot of draw power.",
             "confidence": "medium",
@@ -28409,7 +28409,7 @@
         },
         "skillPlan": {
           "uses": true,
-          "note": "Effect 1 (always): at the start of the Duel you get Pendulum Zones, and your opponent cannot target a Vaalmonica monster in your Pendulum Zone with card effects. Effect 2 (once per Duel): reveal a Vaalmonica monster in your hand and add 1 Vaalmonica card from your deck. Effect 3 (once per Duel): if your opponent controls a card, Set a Vaalmonica Spell/Trap from your hand or deck to your field (it can be activated this turn); if you Set it from your hand, you draw 2 cards and shuffle 1 card of your hand into the Deck. Here you use effect 2 (reveal Selettrice, add the Continuous Trap) and effect 3 (Set it). The deck runs on Resonance Counters: a Spell/Trap that gains you LP puts a counter on Angello, and one that costs you LP puts one on Dimonno. The board here does not show counters, so each step says how many counters the Pendulum Zones hold."
+          "note": "Effect 1 (always): at the start of the Duel you get Pendulum Zones, and your opponent cannot target a Vaalmonica monster in your Pendulum Zone with card effects. Effect 2 (once per Duel): reveal a Vaalmonica monster in your hand and add 1 Vaalmonica card from your deck. Effect 3 (once per Duel): if your opponent controls a card, Set a Vaalmonica Spell/Trap from your hand or deck to your field (it can be activated this turn); if you Set it from your hand, you also draw 1 card. Here you use effect 2 (reveal Selettrice, add the Continuous Trap) and effect 3 (Set it). The deck runs on Resonance Counters: a Spell/Trap that gains you LP puts a counter on Angello, and one that costs you LP puts one on Dimonno. The board here does not show counters, so each step says how many counters the Pendulum Zones hold."
         },
         "start": {
           "hand": [
@@ -28516,7 +28516,7 @@
             "skill": "Whispers of Good and Evil",
             "when": "The opponent controls a card (effect 3)",
             "needs": "Your opponent controls a card.",
-            "gives": "Set Followed Rhythm from your hand and activate it the same turn: it destroys one of his Set cards. Set from the hand: draw 2 and shuffle 1 (the draw finds Scelta).",
+            "gives": "Set Followed Rhythm from your hand and activate it the same turn: it destroys one of his Set cards. Set from the hand: you also draw 1. The replay used the older skill (draw 2, put 1 back) and drew Scelta there; with 1 draw you may not find it.",
             "used": true,
             "reason": "He says he should have activated the trap earlier to force a back-row card. The opponent answers with the Voice of the Union and special summons: you destroy his other trap.",
             "confidence": "medium",
@@ -28660,7 +28660,7 @@
         },
         "skillPlan": {
           "uses": true,
-          "note": "Effect 1 (always): at the start of the Duel you get Pendulum Zones, and your opponent cannot target a Vaalmonica monster in your Pendulum Zone with card effects. Effect 2 (once per Duel): reveal a Vaalmonica monster in your hand and add 1 Vaalmonica card from your deck. Effect 3 (once per Duel): if your opponent controls a card, Set a Vaalmonica Spell/Trap from your hand or deck to your field (it can be activated this turn); if you Set it from your hand, you draw 2 cards and shuffle 1 card of your hand into the Deck. On turn one he uses effect 2 only. The order of the Spells is a ladder: Scelta, then Invitare, then Versare, and Disarmonia if you reach it. The deck runs on Resonance Counters: a Spell/Trap that gains you LP puts a counter on Angello, and one that costs you LP puts one on Dimonno. The board here does not show counters, so each step says how many counters the Pendulum Zones hold."
+          "note": "Effect 1 (always): at the start of the Duel you get Pendulum Zones, and your opponent cannot target a Vaalmonica monster in your Pendulum Zone with card effects. Effect 2 (once per Duel): reveal a Vaalmonica monster in your hand and add 1 Vaalmonica card from your deck. Effect 3 (once per Duel): if your opponent controls a card, Set a Vaalmonica Spell/Trap from your hand or deck to your field (it can be activated this turn); if you Set it from your hand, you also draw 1 card. On turn one he uses effect 2 only. The order of the Spells is a ladder: Scelta, then Invitare, then Versare, and Disarmonia if you reach it. The deck runs on Resonance Counters: a Spell/Trap that gains you LP puts a counter on Angello, and one that costs you LP puts one on Dimonno. The board here does not show counters, so each step says how many counters the Pendulum Zones hold."
         },
         "start": {
           "hand": [
@@ -29079,7 +29079,7 @@
         },
         "skillPlan": {
           "uses": true,
-          "note": "Effect 1 (always): at the start of the Duel you get Pendulum Zones, and your opponent cannot target a Vaalmonica monster in your Pendulum Zone with card effects. Effect 2 (once per Duel): reveal a Vaalmonica monster in your hand and add 1 Vaalmonica card from your deck. Effect 3 (once per Duel): if your opponent controls a card, Set a Vaalmonica Spell/Trap from your hand or deck to your field (it can be activated this turn); if you Set it from your hand, you draw 2 cards and shuffle 1 card of your hand into the Deck. You reveal Selettrice for the skill and take the Field Spell. The deck runs on Resonance Counters: a Spell/Trap that gains you LP puts a counter on Angello, and one that costs you LP puts one on Dimonno. The board here does not show counters, so each step says how many counters the Pendulum Zones hold."
+          "note": "Effect 1 (always): at the start of the Duel you get Pendulum Zones, and your opponent cannot target a Vaalmonica monster in your Pendulum Zone with card effects. Effect 2 (once per Duel): reveal a Vaalmonica monster in your hand and add 1 Vaalmonica card from your deck. Effect 3 (once per Duel): if your opponent controls a card, Set a Vaalmonica Spell/Trap from your hand or deck to your field (it can be activated this turn); if you Set it from your hand, you also draw 1 card. You reveal Selettrice for the skill and take the Field Spell. The deck runs on Resonance Counters: a Spell/Trap that gains you LP puts a counter on Angello, and one that costs you LP puts one on Dimonno. The board here does not show counters, so each step says how many counters the Pendulum Zones hold."
         },
         "start": {
           "hand": [
@@ -29381,7 +29381,7 @@
         },
         "skillPlan": {
           "uses": true,
-          "note": "Effect 1 (always): at the start of the Duel you get Pendulum Zones, and your opponent cannot target a Vaalmonica monster in your Pendulum Zone with card effects. Effect 2 (once per Duel): reveal a Vaalmonica monster in your hand and add 1 Vaalmonica card from your deck. Effect 3 (once per Duel): if your opponent controls a card, Set a Vaalmonica Spell/Trap from your hand or deck to your field (it can be activated this turn); if you Set it from your hand, you draw 2 cards and shuffle 1 card of your hand into the Deck. Going second you can use effect 3 right away because the opponent controls cards. The deck runs on Resonance Counters: a Spell/Trap that gains you LP puts a counter on Angello, and one that costs you LP puts one on Dimonno. The board here does not show counters, so each step says how many counters the Pendulum Zones hold."
+          "note": "Effect 1 (always): at the start of the Duel you get Pendulum Zones, and your opponent cannot target a Vaalmonica monster in your Pendulum Zone with card effects. Effect 2 (once per Duel): reveal a Vaalmonica monster in your hand and add 1 Vaalmonica card from your deck. Effect 3 (once per Duel): if your opponent controls a card, Set a Vaalmonica Spell/Trap from your hand or deck to your field (it can be activated this turn); if you Set it from your hand, you also draw 1 card. Going second you can use effect 3 right away because the opponent controls cards. The deck runs on Resonance Counters: a Spell/Trap that gains you LP puts a counter on Angello, and one that costs you LP puts one on Dimonno. The board here does not show counters, so each step says how many counters the Pendulum Zones hold."
         },
         "start": {
           "hand": [
