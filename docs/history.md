@@ -94,3 +94,7 @@ What was built, in order, and why. Dates are the days the work was done (the git
 
 ## 2026-12-21: Quasar, a new Speed guide read from a battle-only video
 - Zetafit Gaming's Bonds of the Converging Stars deck (Crimson Dragon, Shooting Quasar Dragon, Red Supernova Dragon): two play lines (going second against Dark Magician, going first against Dinosaurs), read from the replay frames and the duel log. Extra Deck only partly readable; see known-issues.
+
+## 2026-12-30: Chimera and Mikanko (Rafael's new skill)
+- Card, skill and top-deck data refreshed from Duel Links Meta (Speed only) to get "Ironclad Guardian's Domain".
+- Two new guides from two videos (PaeppTricks: Chimera; YRalps: Mikanko), 39 new card pictures.

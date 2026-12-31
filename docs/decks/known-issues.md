@@ -140,3 +140,22 @@ Confidence labels: **high** = shown clearly on screen or stated by the creator; 
 - One video (Zetafit Gaming, battle only, no commentary). Plays were read from the replay frames and the duel log on the right of the screen; **the reasons are our reading of the card texts**. Two play lines from the three duels he won: going second against Dark Magician (from 0:00) and going first against a Dinosaur/Bystial deck (from 7:03). Replay 2 (Dark Magician, 3:29) was also won but not built; replays 4 (Shaddoll) and 5 (Elemental HERO) were lost.
 - **Deck list:** all 29 cards confirmed by the user against the deck screen (15:51): Droll & Lock Bird x2 and Synchro Overtop (main deck slots 6-7 and 16) were guesses that turned out right. Extra Deck: Crimson Dragon, 2 Red Supernova Dragon, Shooting Quasar Dragon, Crystal Clear Wing, Ruddy Rose Dragon, 2 Stardust Dragon, Satellite Warrior. Shooting Star Dragon, Accel Synchro Stardust Dragon and Formula Synchron are not in it; they come from the skill.
 - Medium confidence: Duel 3 at 7:41 the log shows Accel Synchro Stardust Dragon Special Summoning Formula Synchron from the Graveyard (the user could only find Formula Synchron at 6:40, so this is worth a recheck); the cost of Forbidden Droplet at 9:08 (taken from the duel log as Accel Synchro Stardust Dragon, never shown on screen because the opponent surrendered).
+
+## Chimera (added 2026-12-30)
+- PaeppTricks, one video. List (25 main / 9 Extra) read from the deck screen at 1080p: high confidence.
+- One play line (going first), checked against the replay frames. Medium: which card Nightmare Apprentice discards (read from the cards left in hand, 9:43).
+- No going-second line: the creator shows none. His advice is 3 Kaijus and 2 Forbidden Droplet in the free slots.
+- No card picture source for Nightmare Magician.
+
+## Mikanko (added 2026-12-30)
+- YRalps, one video. List (28 main / 9 Extra) read from the deck screen at 1080p: high confidence.
+- Two play lines. Medium in the going-second line: what Herald adds (19:15) and Eatos as the Kagura Tribute (19:18). The replay hand going first held a Mulcharmy Fuwalos that is not in his current list.
+- His other two going-second duels (16:22, 19:54) are not modeled.
+- Banlist: from 2027-01-08 Dark Magic Attack is Limit 2, so it cannot be played together with 2 Bystial Druiswurm.
+
+## Card data refresh of 2026-12-30: guides not yet re-read
+The new data changed rules text that older guides may describe in the old way (`npm run check` passes, it does not read prose):
+- Vaalmonica skill "Whispers of Good and Evil": setting from the hand now draws 1 card (was draw 2 and shuffle 1). Its play lines still say the old effect.
+- Red-Eyes Dark Dragoon: its destroy effect now deals half the original ATK (dark-magician, red-eyes, shining-sarcophagus).
+- Wake Up Your Elemental HERO: now half the original ATK (elemental-hero).
+- Lava Golem: now 500 damage each Standby Phase (was 1000).

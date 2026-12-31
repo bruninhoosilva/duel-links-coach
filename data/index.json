@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T02:24:56.161Z",
-  "dataFetchedAt": "2026-11-02T14:02:14.478Z",
+  "generatedAt": "2026-12-31T02:43:48.237Z",
+  "dataFetchedAt": "2026-12-31T02:31:06.938Z",
   "decks": [
     {
       "slug": "blue-eyes",
@@ -11,15 +11,35 @@
       "skill": "Master of Blue-Eyes",
       "scenarios": 5,
       "stats": {
-        "decks": 2,
-        "totalDecks": 612,
-        "share": 0.0032679738562091504,
+        "decks": 1,
+        "totalDecks": 364,
+        "share": 0.0027472527472527475,
         "tiers": {},
         "commonTier": null
       },
       "featured": {
         "name": "Blue-Eyes White Dragon",
         "image": "img/cards/blue-eyes-white-dragon.jpg"
+      }
+    },
+    {
+      "slug": "chimera",
+      "name": "Chimera",
+      "format": "speed",
+      "status": "verified",
+      "updated": "2026-12-30",
+      "skill": "Ironclad Guardian's Domain",
+      "scenarios": 1,
+      "stats": {
+        "decks": 7,
+        "totalDecks": 364,
+        "share": 0.019230769230769232,
+        "tiers": {},
+        "commonTier": null
+      },
+      "featured": {
+        "name": "Chimera the Illusion Beast",
+        "image": "img/cards/chimera-the-illusion-beast.jpg"
       }
     },
     {
@@ -31,9 +51,9 @@
       "skill": "I'll Show You Perfection!",
       "scenarios": 2,
       "stats": {
-        "decks": 26,
-        "totalDecks": 612,
-        "share": 0.042483660130718956,
+        "decks": 18,
+        "totalDecks": 364,
+        "share": 0.04945054945054945,
         "tiers": {},
         "commonTier": null
       },
@@ -51,13 +71,13 @@
       "skill": "The Eye of the United Dragon",
       "scenarios": 2,
       "stats": {
-        "decks": 47,
-        "totalDecks": 612,
-        "share": 0.07679738562091504,
+        "decks": 42,
+        "totalDecks": 364,
+        "share": 0.11538461538461539,
         "tiers": {
-          "3": 47
+          "1": 42
         },
-        "commonTier": 3
+        "commonTier": 1
       },
       "featured": {
         "name": "Dark Magician",
@@ -73,11 +93,13 @@
       "skill": "Miracle Neos Contact",
       "scenarios": 2,
       "stats": {
-        "decks": 28,
-        "totalDecks": 612,
-        "share": 0.0457516339869281,
-        "tiers": {},
-        "commonTier": null
+        "decks": 20,
+        "totalDecks": 364,
+        "share": 0.054945054945054944,
+        "tiers": {
+          "3": 20
+        },
+        "commonTier": 3
       },
       "featured": {
         "name": "Elemental HERO Thunder Giant - Voltic Thunder",
@@ -93,13 +115,11 @@
       "skill": "Precious Cards of the Dark",
       "scenarios": 2,
       "stats": {
-        "decks": 89,
-        "totalDecks": 612,
-        "share": 0.1454248366013072,
-        "tiers": {
-          "3": 89
-        },
-        "commonTier": 3
+        "decks": 12,
+        "totalDecks": 364,
+        "share": 0.03296703296703297,
+        "tiers": {},
+        "commonTier": null
       },
       "featured": {
         "name": "Horus the Black Flame Deity",
@@ -115,13 +135,13 @@
       "skill": "A World of Ice and Water",
       "scenarios": 9,
       "stats": {
-        "decks": 10,
-        "totalDecks": 612,
-        "share": 0.016339869281045753,
+        "decks": 32,
+        "totalDecks": 364,
+        "share": 0.08791208791208792,
         "tiers": {
-          "3": 10
+          "2": 32
         },
-        "commonTier": 3
+        "commonTier": 2
       },
       "featured": {
         "name": "Icejade Gymir Aegirine",
@@ -157,9 +177,9 @@
       "skill": "Deep Blue of the Mother Ocean",
       "scenarios": 2,
       "stats": {
-        "decks": 6,
-        "totalDecks": 612,
-        "share": 0.00980392156862745,
+        "decks": 3,
+        "totalDecks": 364,
+        "share": 0.008241758241758242,
         "tiers": {},
         "commonTier": null
       },
@@ -177,9 +197,9 @@
       "skill": "Mathmech Slicer",
       "scenarios": 7,
       "stats": {
-        "decks": 9,
-        "totalDecks": 612,
-        "share": 0.014705882352941176,
+        "decks": 10,
+        "totalDecks": 364,
+        "share": 0.027472527472527472,
         "tiers": {},
         "commonTier": null
       },
@@ -197,17 +217,37 @@
       "skill": "Precious Cards of the Dark",
       "scenarios": 2,
       "stats": {
-        "decks": 92,
-        "totalDecks": 612,
-        "share": 0.1503267973856209,
+        "decks": 37,
+        "totalDecks": 364,
+        "share": 0.10164835164835165,
         "tiers": {
-          "1": 92
+          "2": 37
         },
-        "commonTier": 1
+        "commonTier": 2
       },
       "featured": {
         "name": "Mementoal Tecuhtlica - Combined Creation",
         "image": "img/cards/mementoal-tecuhtlica-combined-creation.jpg"
+      }
+    },
+    {
+      "slug": "mikanko",
+      "name": "Mikanko",
+      "format": "speed",
+      "status": "verified",
+      "updated": "2026-12-30",
+      "skill": "Ironclad Guardian's Domain",
+      "scenarios": 2,
+      "stats": {
+        "decks": 1,
+        "totalDecks": 364,
+        "share": 0.0027472527472527475,
+        "tiers": {},
+        "commonTier": null
+      },
+      "featured": {
+        "name": "Ohime the Manifested Mikanko",
+        "image": "img/cards/ohime-the-manifested-mikanko.jpg"
       }
     },
     {
@@ -220,7 +260,7 @@
       "scenarios": 2,
       "stats": {
         "decks": 0,
-        "totalDecks": 612,
+        "totalDecks": 364,
         "share": 0,
         "tiers": {},
         "commonTier": null
@@ -239,9 +279,9 @@
       "skill": "Red-Eyes Armament",
       "scenarios": 6,
       "stats": {
-        "decks": 2,
-        "totalDecks": 612,
-        "share": 0.0032679738562091504,
+        "decks": 0,
+        "totalDecks": 364,
+        "share": 0,
         "tiers": {},
         "commonTier": null
       },
@@ -259,9 +299,9 @@
       "skill": "Light the Way to the Future",
       "scenarios": 2,
       "stats": {
-        "decks": 33,
-        "totalDecks": 612,
-        "share": 0.05392156862745098,
+        "decks": 10,
+        "totalDecks": 364,
+        "share": 0.027472527472527472,
         "tiers": {},
         "commonTier": null
       },
@@ -279,9 +319,9 @@
       "skill": "Intertwining Memories",
       "scenarios": 6,
       "stats": {
-        "decks": 9,
-        "totalDecks": 612,
-        "share": 0.014705882352941176,
+        "decks": 7,
+        "totalDecks": 364,
+        "share": 0.019230769230769232,
         "tiers": {},
         "commonTier": null
       },
@@ -299,13 +339,11 @@
       "skill": "Whispers of Good and Evil",
       "scenarios": 6,
       "stats": {
-        "decks": 20,
-        "totalDecks": 612,
-        "share": 0.032679738562091505,
-        "tiers": {
-          "2": 20
-        },
-        "commonTier": 2
+        "decks": 9,
+        "totalDecks": 364,
+        "share": 0.024725274725274724,
+        "tiers": {},
+        "commonTier": null
       },
       "featured": {
         "name": "Angello Vaalmonica",
@@ -321,9 +359,9 @@
       "skill": "Sun God's Flare",
       "scenarios": 3,
       "stats": {
-        "decks": 0,
-        "totalDecks": 612,
-        "share": 0,
+        "decks": 1,
+        "totalDecks": 364,
+        "share": 0.0027472527472527475,
         "tiers": {},
         "commonTier": null
       },

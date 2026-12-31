@@ -5,6 +5,7 @@
 | Deck | Status | Updated | Skill | Videos | Cards |
 |---|---|---|---|---|---|
 | [Blue-Eyes](blue-eyes.md) | verified | 2026-10-29 | Master of Blue-Eyes | 1 | 24 |
+| [Chimera](chimera.md) | verified | 2026-12-30 | Ironclad Guardian's Domain | 1 | 24 |
 | [Cyber Dragon](cyber-dragon.md) | verified | 2026-10-19 | I'll Show You Perfection! | 2 | 27 |
 | [Dark Magician](dark-magician.md) | verified | 2026-12-18 | The Eye of the United Dragon | 1 | 25 |
 | [Elemental HERO](elemental-hero.md) | verified | 2026-12-18 | Miracle Neos Contact | 1 | 24 |
@@ -14,6 +15,7 @@
 | [Marincess](marincess.md) | verified | 2026-12-18 | Deep Blue of the Mother Ocean | 1 | 23 |
 | [Mathmech](mathmech.md) | verified | 2026-11-09 | Mathmech Slicer | 2 | 29 |
 | [Memento](memento.md) | verified | 2026-12-18 | Precious Cards of the Dark | 1 | 26 |
+| [Mikanko](mikanko.md) | verified | 2026-12-30 | Ironclad Guardian's Domain | 1 | 30 |
 | [Quasar](quasar.md) | verified | 2026-12-21 | Bonds of the Converging Stars | 1 | 20 |
 | [Red-Eyes](red-eyes.md) | verified | 2026-12-28 | Red-Eyes Armament | 2 | 39 |
 | [Shining Sarcophagus](shining-sarcophagus.md) | verified | 2026-12-21 | Light the Way to the Future | 2 | 31 |

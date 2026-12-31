@@ -1601,6 +1601,1094 @@
       ]
     }
   },
+  "chimera": {
+    "deck": "Chimera",
+    "format": "speed",
+    "status": "verified",
+    "updated": "2026-12-30",
+    "featuredCard": "Chimera the Illusion Beast",
+    "skill": {
+      "name": "Ironclad Guardian's Domain",
+      "enablerCards": [],
+      "trigger": "Effects 2 and 3 are once per duel. Effect 2 needs no monster in your Graveyard. Effect 3 needs you to control Guardian Eatos, or your opponent to control a monster.",
+      "enabler": "Effect 1: no drawing by card effects on the first turn of the duel. Effect 2: in your Main Phase, add 1 of 4 Guardian monsters from outside your Deck to your hand (this deck takes Guardian Eatos). Effect 3: add up to 2 Equip Spells from your Deck (this deck takes Fleuret de Fleur and Re-Fusion).",
+      "adds": [
+        {
+          "card": "Guardian Eatos",
+          "copies": 1,
+          "note": "Added to your hand by the skill, from outside your Deck"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "title": "Rafael exclusive skill: free Guardian Eatos & Equip Spells",
+        "creator": "PaeppTricks",
+        "language": "en",
+        "url": "https://www.youtube.com/watch?v=YwnCzmiiFK8"
+      }
+    ],
+    "gamePlan": "A going-first combo deck. The skill gives you Guardian Eatos and two Equip Spells for free. Then the Chimera cards Fusion Summon twice, Fleuret de Fleur and Re-Fusion bring monsters back, and you end on Centur-Ion Auxila, Shooting Quasar Dragon and F.A. Dawn Dragster with Centur-Ion True Awakening Set.",
+    "strengths": [
+      "You only need the Chimera part of your hand: Eatos and both Equip Spells come from the skill.",
+      "The end board negates: Quasar (any card or effect), Dawn Dragster (a Spell or Trap) and True Awakening (a counter Trap).",
+      "You keep Chimera fusions in the Graveyard that can return on the opponent's turn."
+    ],
+    "weaknesses": [
+      "Weak going second. The creator suggests filling the 5 free slots with 3 Kaijus and 2 Forbidden Droplet.",
+      "Some key cards are single copies, so drawing them can get in the way.",
+      "The creator says it is a fun deck, not a competitive one."
+    ],
+    "cards": [
+      {
+        "name": "Guardian Eatos",
+        "role": "starter",
+        "copies": 1,
+        "note": "Added by the skill. Special Summon it first, while your Graveyard has no monster. It is later used for Centur-Ion Auxila."
+      },
+      {
+        "name": "Cornfield Coatl",
+        "role": "starter",
+        "copies": 3,
+        "note": "Discard it to add a monster that mentions Chimera Fusion (Mirror Swordknight). Also protects your Chimera cards from targeting."
+      },
+      {
+        "name": "Mirror Swordknight",
+        "role": "starter",
+        "copies": 3,
+        "note": "Tribute it to Special Summon Gazelle from the Deck. Comes back later as Fusion Material."
+      },
+      {
+        "name": "Gazelle the King of Mythical Claws",
+        "role": "starter",
+        "copies": 3,
+        "note": "On summon adds Big-Winged Berfomet or Chimera Fusion. Used as Fusion Material, it adds an Illusion monster."
+      },
+      {
+        "name": "Big-Winged Berfomet",
+        "role": "starter",
+        "copies": 3,
+        "note": "On summon adds a Level 4 Beast and/or Chimera Fusion. Used as Fusion Material, it revives an Illusion monster."
+      },
+      {
+        "name": "Chimera Fusion",
+        "role": "starter",
+        "copies": 3,
+        "note": "Fuses from hand or field. It returns to your hand while you have a Chimera in the field or Graveyard, so one copy makes two fusions."
+      },
+      {
+        "name": "Nightmare Apprentice",
+        "role": "extender",
+        "copies": 1,
+        "note": "Special Summons itself by discarding 1 card, then adds Nightmare Magician."
+      },
+      {
+        "name": "Nightmare Magician",
+        "role": "extender",
+        "copies": 1,
+        "note": "Mostly the card you send away for Stand Up Centur-Ion!."
+      },
+      {
+        "name": "Fleuret de Fleur",
+        "role": "extender",
+        "copies": 1,
+        "note": "Equip Spell from the skill: revives the Level 1 Double Resonator."
+      },
+      {
+        "name": "Re-Fusion",
+        "role": "extender",
+        "copies": 1,
+        "note": "Equip Spell from the skill: pay 800 LP to revive a Fusion Monster."
+      },
+      {
+        "name": "Double Resonator",
+        "role": "extender",
+        "copies": 1,
+        "note": "Sent from the Deck by Berfomet. Revived for a Level 7 Synchro; later banished to make a Fiend a Tuner."
+      },
+      {
+        "name": "Phantom King Hydride",
+        "role": "extender",
+        "copies": 1,
+        "note": "Sent by Shooting Riser Dragon to lower its Level. Revived by Synchro Rumble and used as a non-Tuner."
+      },
+      {
+        "name": "Stand Up Centur-Ion!",
+        "role": "extender",
+        "copies": 1,
+        "note": "Field Spell: send 1 card to place Primera, and lets you Synchro Summon when a monster is Special Summoned."
+      },
+      {
+        "name": "Centur-Ion Primera",
+        "role": "extender",
+        "copies": 1,
+        "note": "A Level 4 Tuner that sits in your Spell & Trap Zone, then Special Summons itself."
+      },
+      {
+        "name": "Centur-Ion True Awakening",
+        "role": "payoff",
+        "copies": 1,
+        "note": "Counter Trap: send a face-up monster card from your Spell & Trap Zone to negate and destroy."
+      },
+      {
+        "name": "Synchro Rumble",
+        "role": "extender",
+        "copies": 1,
+        "note": "Added by Crimson Dragon. Revives Hydride."
+      },
+      {
+        "name": "Chimera the King of Phantom Beasts",
+        "role": "payoff",
+        "copies": 1,
+        "note": "First fusion. Sends a random card from the opponent's hand to the Graveyard in the End Phase."
+      },
+      {
+        "name": "Berfomet the Mythical King of Phantom Beasts",
+        "role": "payoff",
+        "copies": 2,
+        "note": "Second fusion. Sends Double Resonator from the Deck."
+      },
+      {
+        "name": "Chimera the Illusion Beast",
+        "role": "payoff",
+        "copies": 1,
+        "note": "Follow-up fusion on a later turn."
+      },
+      {
+        "name": "Shooting Riser Dragon",
+        "role": "extender",
+        "copies": 1,
+        "note": "Level 7 Tuner Synchro that sends Hydride and becomes Level 4."
+      },
+      {
+        "name": "Centur-Ion Auxila",
+        "role": "payoff",
+        "copies": 1,
+        "note": "Level 12: protects your face-up Spell/Trap Zone cards and adds a Centur-Ion card."
+      },
+      {
+        "name": "Crimson Dragon",
+        "role": "extender",
+        "copies": 1,
+        "note": "Adds Synchro Rumble, then swaps itself for Shooting Quasar Dragon."
+      },
+      {
+        "name": "Shooting Quasar Dragon",
+        "role": "payoff",
+        "copies": 1,
+        "note": "Negates and destroys any card or effect once per turn."
+      },
+      {
+        "name": "F.A. Dawn Dragster",
+        "role": "payoff",
+        "copies": 1,
+        "note": "Negates a Spell or Trap. Any Level 7 generic Synchro works here.",
+        "substitutes": [
+          {
+            "name": "Clear Wing Synchro Dragon",
+            "why": "The creator says it can be better when monster effects of Level 5 or higher are the problem, for example against Blue-Eyes."
+          }
+        ]
+      }
+    ],
+    "synergies": [
+      {
+        "card": "Mirror Swordknight",
+        "partners": [
+          {
+            "name": "Gazelle the King of Mythical Claws",
+            "link": "brings out",
+            "reason": "Tribute Swordknight to Special Summon Gazelle from the Deck."
+          }
+        ]
+      },
+      {
+        "card": "Big-Winged Berfomet",
+        "partners": [
+          {
+            "name": "Mirror Swordknight",
+            "link": "revives",
+            "reason": "When used as Fusion Material, Big-Winged Berfomet brings Swordknight back for a second fusion."
+          }
+        ]
+      },
+      {
+        "card": "Berfomet the Mythical King of Phantom Beasts",
+        "partners": [
+          {
+            "name": "Double Resonator",
+            "link": "sends",
+            "reason": "It puts Double Resonator in the Graveyard, ready for Fleuret de Fleur."
+          }
+        ]
+      },
+      {
+        "card": "Shooting Riser Dragon",
+        "partners": [
+          {
+            "name": "Phantom King Hydride",
+            "link": "sends",
+            "reason": "Sending a Level 3 makes Riser Level 4, so Riser plus Eatos (Level 8) is Level 12."
+          }
+        ]
+      },
+      {
+        "card": "Crimson Dragon",
+        "partners": [
+          {
+            "name": "Shooting Quasar Dragon",
+            "link": "swaps into",
+            "reason": "It returns to the Extra Deck to Summon a Dragon Synchro with the Level of your Level 12 Synchro."
+          }
+        ]
+      }
+    ],
+    "videoList": {
+      "creator": "PaeppTricks",
+      "url": "https://www.youtube.com/watch?v=YwnCzmiiFK8",
+      "main": [
+        {
+          "name": "Nightmare Magician",
+          "count": 1
+        },
+        {
+          "name": "Nightmare Apprentice",
+          "count": 1
+        },
+        {
+          "name": "Centur-Ion Primera",
+          "count": 1
+        },
+        {
+          "name": "Big-Winged Berfomet",
+          "count": 3
+        },
+        {
+          "name": "Cornfield Coatl",
+          "count": 3
+        },
+        {
+          "name": "Gazelle the King of Mythical Claws",
+          "count": 3
+        },
+        {
+          "name": "Mirror Swordknight",
+          "count": 3
+        },
+        {
+          "name": "Phantom King Hydride",
+          "count": 1
+        },
+        {
+          "name": "Double Resonator",
+          "count": 1
+        },
+        {
+          "name": "Stand Up Centur-Ion!",
+          "count": 1
+        },
+        {
+          "name": "Synchro Rumble",
+          "count": 1
+        },
+        {
+          "name": "Chimera Fusion",
+          "count": 3
+        },
+        {
+          "name": "Re-Fusion",
+          "count": 1
+        },
+        {
+          "name": "Fleuret de Fleur",
+          "count": 1
+        },
+        {
+          "name": "Centur-Ion True Awakening",
+          "count": 1
+        }
+      ],
+      "extra": [
+        {
+          "name": "Chimera the Illusion Beast",
+          "count": 1
+        },
+        {
+          "name": "Chimera the King of Phantom Beasts",
+          "count": 1
+        },
+        {
+          "name": "Berfomet the Mythical King of Phantom Beasts",
+          "count": 2
+        },
+        {
+          "name": "Crimson Dragon",
+          "count": 1
+        },
+        {
+          "name": "Shooting Quasar Dragon",
+          "count": 1
+        },
+        {
+          "name": "F.A. Dawn Dragster",
+          "count": 1
+        },
+        {
+          "name": "Shooting Riser Dragon",
+          "count": 1
+        },
+        {
+          "name": "Centur-Ion Auxila",
+          "count": 1
+        }
+      ]
+    },
+    "scenarios": [
+      {
+        "id": "chimera-t1-quasar",
+        "title": "Going first: Auxila, Quasar and Dragster",
+        "choice": "Going first",
+        "hand": [
+          "Cornfield Coatl",
+          "Stand Up Centur-Ion!",
+          "Chimera Fusion",
+          "Chimera Fusion"
+        ],
+        "requires": {
+          "turn": "first",
+          "hand": [
+            "Cornfield Coatl",
+            "Chimera Fusion"
+          ]
+        },
+        "skillPlan": {
+          "uses": true,
+          "note": "Both the Eatos effect and the Equip Spell effect."
+        },
+        "start": {
+          "hand": [
+            "Cornfield Coatl",
+            "Stand Up Centur-Ion!",
+            "Chimera Fusion",
+            "Chimera Fusion"
+          ],
+          "note": "The creator's hand in the first replay. The deck also needs its single copies to still be in the Deck."
+        },
+        "steps": [
+          {
+            "type": "skill",
+            "skill": "Ironclad Guardian's Domain",
+            "when": "Main Phase 1, before anything goes to your Graveyard",
+            "needs": "No monster in your Graveyard",
+            "gives": "Guardian Eatos to your hand",
+            "used": true,
+            "reason": "Eatos must come first: both the skill and its own Special Summon need an empty monster Graveyard.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=YwnCzmiiFK8",
+              "timestamp": "8:05"
+            },
+            "moves": [
+              {
+                "card": "Guardian Eatos",
+                "from": "deck",
+                "to": "hand"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Guardian Eatos",
+            "action": "special-summon",
+            "reason": "Special Summon it from your hand.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=YwnCzmiiFK8",
+              "timestamp": "8:12"
+            },
+            "moves": [
+              {
+                "card": "Guardian Eatos",
+                "from": "hand",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "skill",
+            "skill": "Ironclad Guardian's Domain",
+            "when": "While you control Guardian Eatos",
+            "needs": "Guardian Eatos on your field",
+            "gives": "Fleuret de Fleur and Re-Fusion to your hand",
+            "used": true,
+            "reason": "Two free cards that do the reviving later.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=YwnCzmiiFK8",
+              "timestamp": "8:22"
+            },
+            "moves": [
+              {
+                "card": "Fleuret de Fleur",
+                "from": "deck",
+                "to": "hand"
+              },
+              {
+                "card": "Re-Fusion",
+                "from": "deck",
+                "to": "hand"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Cornfield Coatl",
+            "action": "activate",
+            "reason": "Discard it to add Mirror Swordknight.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=YwnCzmiiFK8",
+              "timestamp": "8:35"
+            },
+            "moves": [
+              {
+                "card": "Cornfield Coatl",
+                "from": "hand",
+                "to": "graveyard"
+              },
+              {
+                "card": "Mirror Swordknight",
+                "from": "deck",
+                "to": "hand"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Mirror Swordknight",
+            "action": "normal-summon",
+            "reason": "Your Normal Summon.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=YwnCzmiiFK8",
+              "timestamp": "8:36"
+            },
+            "moves": [
+              {
+                "card": "Mirror Swordknight",
+                "from": "hand",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Mirror Swordknight",
+            "action": "activate",
+            "reason": "Tribute it to Special Summon Gazelle from the Deck.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=YwnCzmiiFK8",
+              "timestamp": "8:37"
+            },
+            "moves": [
+              {
+                "card": "Mirror Swordknight",
+                "from": "monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Gazelle the King of Mythical Claws",
+                "from": "deck",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Gazelle the King of Mythical Claws",
+            "action": "activate",
+            "reason": "Add Big-Winged Berfomet.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=YwnCzmiiFK8",
+              "timestamp": "8:39"
+            },
+            "moves": [
+              {
+                "card": "Big-Winged Berfomet",
+                "from": "deck",
+                "to": "hand"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Chimera Fusion",
+            "action": "activate",
+            "reason": "Fuse Gazelle and Big-Winged Berfomet. The new monster will take a random card from the opponent's hand in the End Phase.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=YwnCzmiiFK8",
+              "timestamp": "8:41"
+            },
+            "moves": [
+              {
+                "card": "Chimera Fusion",
+                "from": "hand",
+                "to": "graveyard"
+              },
+              {
+                "card": "Gazelle the King of Mythical Claws",
+                "from": "monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Big-Winged Berfomet",
+                "from": "hand",
+                "to": "graveyard"
+              },
+              {
+                "card": "Chimera the King of Phantom Beasts",
+                "from": "extra-deck",
+                "to": "extra-monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Gazelle the King of Mythical Claws",
+            "action": "activate",
+            "reason": "Used as material: add an Illusion monster.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=YwnCzmiiFK8",
+              "timestamp": "8:45"
+            },
+            "moves": [
+              {
+                "card": "Nightmare Apprentice",
+                "from": "deck",
+                "to": "hand"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Big-Winged Berfomet",
+            "action": "activate",
+            "reason": "Used as material: revive Mirror Swordknight.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=YwnCzmiiFK8",
+              "timestamp": "8:48"
+            },
+            "moves": [
+              {
+                "card": "Mirror Swordknight",
+                "from": "graveyard",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Chimera Fusion",
+            "action": "activate",
+            "reason": "Its Graveyard effect returns it to your hand.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=YwnCzmiiFK8",
+              "timestamp": "8:57"
+            },
+            "moves": [
+              {
+                "card": "Chimera Fusion",
+                "from": "graveyard",
+                "to": "hand"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Chimera Fusion",
+            "action": "activate",
+            "reason": "Second fusion: the first Chimera plus Swordknight.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=YwnCzmiiFK8",
+              "timestamp": "8:59"
+            },
+            "moves": [
+              {
+                "card": "Chimera Fusion",
+                "from": "hand",
+                "to": "graveyard"
+              },
+              {
+                "card": "Chimera the King of Phantom Beasts",
+                "from": "extra-monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Mirror Swordknight",
+                "from": "monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Berfomet the Mythical King of Phantom Beasts",
+                "from": "extra-deck",
+                "to": "extra-monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Berfomet the Mythical King of Phantom Beasts",
+            "action": "activate",
+            "reason": "Send Double Resonator from the Deck.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=YwnCzmiiFK8",
+              "timestamp": "9:09"
+            },
+            "moves": [
+              {
+                "card": "Double Resonator",
+                "from": "deck",
+                "to": "graveyard"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Fleuret de Fleur",
+            "action": "activate",
+            "reason": "Revive the Level 1 Double Resonator.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=YwnCzmiiFK8",
+              "timestamp": "9:15"
+            },
+            "moves": [
+              {
+                "card": "Fleuret de Fleur",
+                "from": "hand",
+                "to": "spell-trap-zone"
+              },
+              {
+                "card": "Double Resonator",
+                "from": "graveyard",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Shooting Riser Dragon",
+            "action": "special-summon",
+            "reason": "Level 1 + Level 6 = 7.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=YwnCzmiiFK8",
+              "timestamp": "9:19"
+            },
+            "moves": [
+              {
+                "card": "Double Resonator",
+                "from": "monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Berfomet the Mythical King of Phantom Beasts",
+                "from": "extra-monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Fleuret de Fleur",
+                "from": "spell-trap-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Shooting Riser Dragon",
+                "from": "extra-deck",
+                "to": "extra-monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Shooting Riser Dragon",
+            "action": "activate",
+            "reason": "Send Hydride (Level 3), so Riser becomes Level 4.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=YwnCzmiiFK8",
+              "timestamp": "9:21"
+            },
+            "moves": [
+              {
+                "card": "Phantom King Hydride",
+                "from": "deck",
+                "to": "graveyard"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Centur-Ion Auxila",
+            "action": "special-summon",
+            "reason": "Level 4 Riser + Level 8 Eatos = 12.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=YwnCzmiiFK8",
+              "timestamp": "9:29"
+            },
+            "moves": [
+              {
+                "card": "Shooting Riser Dragon",
+                "from": "extra-monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Guardian Eatos",
+                "from": "monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Centur-Ion Auxila",
+                "from": "extra-deck",
+                "to": "extra-monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Centur-Ion Auxila",
+            "action": "activate",
+            "reason": "Add a Centur-Ion card. Here he already holds Stand Up Centur-Ion!, so he takes True Awakening. Without it, take Stand Up.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=YwnCzmiiFK8",
+              "timestamp": "9:38"
+            },
+            "moves": [
+              {
+                "card": "Centur-Ion True Awakening",
+                "from": "deck",
+                "to": "hand"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Nightmare Apprentice",
+            "action": "special-summon",
+            "reason": "Discard 1 card to Special Summon it. The discarded card (Chimera Fusion) is read from the cards left in hand.",
+            "confidence": "medium",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=YwnCzmiiFK8",
+              "timestamp": "9:43"
+            },
+            "moves": [
+              {
+                "card": "Chimera Fusion",
+                "from": "hand",
+                "to": "graveyard"
+              },
+              {
+                "card": "Nightmare Apprentice",
+                "from": "hand",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Nightmare Apprentice",
+            "action": "activate",
+            "reason": "Add Nightmare Magician, a card to send away next.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=YwnCzmiiFK8",
+              "timestamp": "9:44"
+            },
+            "moves": [
+              {
+                "card": "Nightmare Magician",
+                "from": "deck",
+                "to": "hand"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Stand Up Centur-Ion!",
+            "action": "activate",
+            "reason": "Activate the Field Spell.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=YwnCzmiiFK8",
+              "timestamp": "9:46"
+            },
+            "moves": [
+              {
+                "card": "Stand Up Centur-Ion!",
+                "from": "hand",
+                "to": "spell-trap-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Stand Up Centur-Ion!",
+            "action": "activate",
+            "reason": "Send Nightmare Magician and place Primera as a face-up Continuous Trap.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=YwnCzmiiFK8",
+              "timestamp": "9:47"
+            },
+            "moves": [
+              {
+                "card": "Nightmare Magician",
+                "from": "hand",
+                "to": "graveyard"
+              },
+              {
+                "card": "Centur-Ion Primera",
+                "from": "deck",
+                "to": "spell-trap-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Centur-Ion Primera",
+            "action": "activate",
+            "reason": "Primera Special Summons itself. If Auxila gave you Stand Up instead, Primera adds True Awakening here.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=YwnCzmiiFK8",
+              "timestamp": "9:49"
+            },
+            "moves": [
+              {
+                "card": "Centur-Ion Primera",
+                "from": "spell-trap-zone",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Re-Fusion",
+            "action": "activate",
+            "reason": "Pay 800 LP and revive Berfomet (you need a Fiend on the field).",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=YwnCzmiiFK8",
+              "timestamp": "9:56"
+            },
+            "moves": [
+              {
+                "card": "Re-Fusion",
+                "from": "hand",
+                "to": "spell-trap-zone"
+              },
+              {
+                "card": "Berfomet the Mythical King of Phantom Beasts",
+                "from": "graveyard",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Double Resonator",
+            "action": "activate",
+            "reason": "Banish it from the Graveyard: Berfomet is now a Tuner.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=YwnCzmiiFK8",
+              "timestamp": "10:07"
+            },
+            "moves": [
+              {
+                "card": "Double Resonator",
+                "from": "graveyard",
+                "to": "banished"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Crimson Dragon",
+            "action": "special-summon",
+            "reason": "Level 6 + Level 6 = 12.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=YwnCzmiiFK8",
+              "timestamp": "10:12"
+            },
+            "moves": [
+              {
+                "card": "Berfomet the Mythical King of Phantom Beasts",
+                "from": "monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Nightmare Apprentice",
+                "from": "monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Re-Fusion",
+                "from": "spell-trap-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Crimson Dragon",
+                "from": "extra-deck",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Crimson Dragon",
+            "action": "activate",
+            "reason": "Add Synchro Rumble.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=YwnCzmiiFK8",
+              "timestamp": "10:16"
+            },
+            "moves": [
+              {
+                "card": "Synchro Rumble",
+                "from": "deck",
+                "to": "hand"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Crimson Dragon",
+            "action": "activate",
+            "reason": "Target Auxila (Level 12) and swap into Shooting Quasar Dragon.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=YwnCzmiiFK8",
+              "timestamp": "10:18"
+            },
+            "moves": [
+              {
+                "card": "Crimson Dragon",
+                "from": "monster-zone",
+                "to": "extra-deck"
+              },
+              {
+                "card": "Shooting Quasar Dragon",
+                "from": "extra-deck",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Synchro Rumble",
+            "action": "activate",
+            "reason": "Revive Hydride. After this you can only Special Summon Synchro Monsters from the Extra Deck.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=YwnCzmiiFK8",
+              "timestamp": "10:22"
+            },
+            "moves": [
+              {
+                "card": "Synchro Rumble",
+                "from": "hand",
+                "to": "graveyard"
+              },
+              {
+                "card": "Phantom King Hydride",
+                "from": "graveyard",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "F.A. Dawn Dragster",
+            "action": "special-summon",
+            "reason": "Primera is the Tuner and Hydride counts as a non-Tuner: 4 + 3 = 7.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=YwnCzmiiFK8",
+              "timestamp": "10:30"
+            },
+            "moves": [
+              {
+                "card": "Phantom King Hydride",
+                "from": "monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Centur-Ion Primera",
+                "from": "monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "F.A. Dawn Dragster",
+                "from": "extra-deck",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Centur-Ion True Awakening",
+            "action": "set",
+            "reason": "Set your counter Trap.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=YwnCzmiiFK8",
+              "timestamp": "10:40"
+            },
+            "moves": [
+              {
+                "card": "Centur-Ion True Awakening",
+                "from": "hand",
+                "to": "spell-trap-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Centur-Ion Auxila",
+            "action": "activate",
+            "reason": "In the End Phase, Auxila puts Primera back: it is what True Awakening will send as its cost.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=YwnCzmiiFK8",
+              "timestamp": "10:42"
+            },
+            "moves": [
+              {
+                "card": "Centur-Ion Primera",
+                "from": "graveyard",
+                "to": "spell-trap-zone"
+              }
+            ]
+          }
+        ],
+        "chainNotes": "On the opponent's turn: Quasar negates any card or effect, Dawn Dragster negates a Spell or Trap, True Awakening negates by sending Primera. The Chimera fusions in your Graveyard can bring monsters back.",
+        "endBoard": "Centur-Ion Auxila, Shooting Quasar Dragon, F.A. Dawn Dragster, Stand Up Centur-Ion!, Primera as a Continuous Trap and True Awakening Set. The opponent loses 1 random card from hand.",
+        "weakSpots": "The deck has no way to draw during turn one (skill rule), and a hand without the Chimera cards cannot start."
+      }
+    ]
+  },
   "cyber-dragon": {
     "deck": "Cyber Dragon",
     "format": "speed",
@@ -16676,6 +17764,1437 @@
         }
       ]
     }
+  },
+  "mikanko": {
+    "deck": "Mikanko",
+    "format": "speed",
+    "status": "verified",
+    "updated": "2026-12-30",
+    "featuredCard": "Ohime the Manifested Mikanko",
+    "skill": {
+      "name": "Ironclad Guardian's Domain",
+      "enablerCards": [],
+      "trigger": "Effects 2 and 3 are once per duel. Effect 2 needs no monster in your Graveyard. Effect 3 needs you to control Guardian Eatos, or your opponent to control a monster.",
+      "enabler": "Effect 1: no drawing by card effects on the first turn of the duel (so no Mulcharmy Fuwalos here). Effect 2: add 1 of 4 Guardian monsters from outside your Deck to your hand (this deck takes Guardian Eatos). Effect 3: add up to 2 Equip Spells from your Deck (Mikanko Water Arabesque and Infernoble Arms - Durendal).",
+      "adds": [
+        {
+          "card": "Guardian Eatos",
+          "copies": 1,
+          "note": "Added to your hand by the skill, from outside your Deck"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "title": "Rei dos Jogos: a nova skill do Rafael",
+        "creator": "YRalps",
+        "language": "pt",
+        "url": "https://www.youtube.com/watch?v=Jsj2aewDLTE"
+      }
+    ],
+    "gamePlan": "BANLIST WARNING: from January 8, 2027 Dark Magic Attack is Limit 2. The Limit 2 list is shared (2 cards in total), so this list, with 2 Bystial Druiswurm and 1 Dark Magic Attack, will not be legal: drop Dark Magic Attack or one Druiswurm. A combo that needs no card in your opening hand. The skill gives Guardian Eatos and two Equip Spells; those reach the Mikanko monsters, a Level 4 Synchro, ASHLAN U1000 and the Dark Magician cards. Going first you end on Herald of the Arc Light, A Bao A Qu, I:P Masquerena and a Set Mikanko Promise. Going second you use Arabesque, Lava Golem and Mikanko attacks.",
+    "strengths": [
+      "The going-first combo starts from the skill alone.",
+      "Up to six interruptions on the end board, according to the creator.",
+      "Herald banishes cards the opponent would send from hand or Deck to the Graveyard.",
+      "Going second, equipped Mikanko monsters make the opponent take the battle damage."
+    ],
+    "weaknesses": [
+      "Droll & Lock Bird and Nibiru hurt it a lot.",
+      "Very little follow-up if the board is broken (the creator calls it a glass cannon).",
+      "Hand traps sent to the Graveyard do not work well while your Herald is on the field, because it banishes them."
+    ],
+    "cards": [
+      {
+        "name": "Guardian Eatos",
+        "role": "starter",
+        "copies": 1,
+        "note": "Added by the skill. Special Summon it while your Graveyard has no monster; this can be done more than once."
+      },
+      {
+        "name": "Mikanko Water Arabesque",
+        "role": "starter",
+        "copies": 1,
+        "note": "Summons a Mikanko from hand or Deck and returns the equipped monster to the hand. Going second it works on the opponent's monster."
+      },
+      {
+        "name": "\"Infernoble Arms - Durendal\"",
+        "role": "starter",
+        "copies": 1,
+        "note": "Equip it, destroy it and search Renaud."
+      },
+      {
+        "name": "Ha-Re the Sword Mikanko",
+        "role": "starter",
+        "copies": 1,
+        "note": "When equipped, adds a Mikanko Equip Spell (Fire Dance)."
+      },
+      {
+        "name": "Infernoble Knight - Renaud",
+        "role": "extender",
+        "copies": 1,
+        "note": "Special Summons itself as a Tuner and gets Durendal back."
+      },
+      {
+        "name": "Mikanko Fire Dance",
+        "role": "extender",
+        "copies": 1,
+        "note": "Revives Ha-Re for ASHLAN, or as a second attacker."
+      },
+      {
+        "name": "Illusion of Chaos",
+        "role": "extender",
+        "copies": 1,
+        "note": "Reveal it to add Magician's Rod, then put it back on the Deck so Magicians' Souls can send it."
+      },
+      {
+        "name": "Magician's Rod",
+        "role": "extender",
+        "copies": 1,
+        "note": "Normal Summon it to add Dark Magical Curtain."
+      },
+      {
+        "name": "Dark Magical Curtain",
+        "role": "starter",
+        "copies": 3,
+        "note": "Summons Dark Magician and adds a Spell that mentions it. The one combo card he plays at 3, also good against Droll or Fuwalos."
+      },
+      {
+        "name": "Dark Magician",
+        "role": "extender",
+        "copies": 1,
+        "note": "Summoned by the Curtain, then banished for Dark Magician of Destruction."
+      },
+      {
+        "name": "Magicians' Souls",
+        "role": "extender",
+        "copies": 1,
+        "note": "Sends a Level 6+ Spellcaster from the Deck and Special Summons itself."
+      },
+      {
+        "name": "The Gaze of Timaeus",
+        "role": "payoff",
+        "copies": 1,
+        "note": "Turns Dark Magician of Destruction into Red-Eyes Dark Dragoon, even on the opponent's turn."
+      },
+      {
+        "name": "Dark Magic Attack",
+        "role": "removal",
+        "copies": 1,
+        "note": "Going second: destroys all the opponent's Spells and Traps once you control Dark Magician."
+      },
+      {
+        "name": "Ohime the Manifested Mikanko",
+        "role": "payoff",
+        "copies": 1,
+        "note": "Reveal it to add Mikanko Promise; later your Ritual Monster."
+      },
+      {
+        "name": "Mikanko Kagura",
+        "role": "removal",
+        "copies": 1,
+        "note": "Ritual Spell: can destroy opponent cards, one for each differently named Equip Spell in your Graveyard."
+      },
+      {
+        "name": "Mikanko Promise",
+        "role": "payoff",
+        "copies": 1,
+        "note": "Trap: summons Ni-Ni and equips her, so she can take an opponent's monster."
+      },
+      {
+        "name": "Ni-Ni the Mirror Mikanko",
+        "role": "payoff",
+        "copies": 1,
+        "note": "On the opponent's turn, while equipped, takes control of a monster until the End Phase."
+      },
+      {
+        "name": "Lava Golem",
+        "role": "removal",
+        "copies": 3,
+        "note": "Going second: Tributes 2 of the opponent's monsters. Arabesque can return it to your hand to use again."
+      },
+      {
+        "name": "Nibiru, the Primal Being",
+        "role": "hand-trap",
+        "copies": 3,
+        "note": "Going second."
+      },
+      {
+        "name": "The Winged Dragon of Ra - Sphere Mode",
+        "role": "removal",
+        "copies": 2,
+        "note": "Going second. The creator says to play 3 if you have them."
+      },
+      {
+        "name": "Bystial Druiswurm",
+        "role": "hand-trap",
+        "copies": 2,
+        "note": "Hand trap and removal that also works with your own LIGHT or DARK monsters in the Graveyard."
+      },
+      {
+        "name": "Herald of the Arc Light",
+        "role": "payoff",
+        "copies": 1,
+        "note": "Tribute it to negate and destroy. Sent to the Graveyard, it adds a Ritual card."
+      },
+      {
+        "name": "ASHLAN U1000",
+        "role": "extender",
+        "copies": 1,
+        "note": "Reveal a Ritual Monster to add another with a different Type and Attribute."
+      },
+      {
+        "name": "Knightmare Phoenix",
+        "role": "extender",
+        "copies": 1,
+        "note": "Link Fiend made with Rod and Destruction."
+      },
+      {
+        "name": "A Bao A Qu, the Lightless Shadow",
+        "role": "payoff",
+        "copies": 1,
+        "note": "Discard 1: destroy a card, or banish itself to revive a LIGHT or DARK monster (Herald)."
+      },
+      {
+        "name": "I:P Masquerena",
+        "role": "payoff",
+        "copies": 1,
+        "note": "Link Summons on the opponent's turn, for example into S:P Little Knight."
+      },
+      {
+        "name": "S:P Little Knight",
+        "role": "removal",
+        "copies": 1,
+        "note": "Banishes a card."
+      },
+      {
+        "name": "Underworld Goddess of the Closed World",
+        "role": "removal",
+        "copies": 1,
+        "note": "Going second: uses an opponent's monster as Link Material."
+      },
+      {
+        "name": "Dark Magician of Destruction",
+        "role": "extender",
+        "copies": 1,
+        "note": "Fusion made by banishing Dark Magician; adds a Dark Magician card."
+      },
+      {
+        "name": "Red-Eyes Dark Dragoon",
+        "role": "payoff",
+        "copies": 1,
+        "note": "Made with The Gaze of Timaeus."
+      }
+    ],
+    "synergies": [
+      {
+        "card": "Mikanko Water Arabesque",
+        "partners": [
+          {
+            "name": "Ha-Re the Sword Mikanko",
+            "link": "summons",
+            "reason": "Arabesque brings Ha-Re from the Deck already equipped, so she searches Fire Dance."
+          }
+        ]
+      },
+      {
+        "card": "\"Infernoble Arms - Durendal\"",
+        "partners": [
+          {
+            "name": "Infernoble Knight - Renaud",
+            "link": "searches",
+            "reason": "Renaud then recovers Durendal."
+          }
+        ]
+      },
+      {
+        "card": "Herald of the Arc Light",
+        "partners": [
+          {
+            "name": "Illusion of Chaos",
+            "link": "searches",
+            "reason": "When Herald leaves for the Graveyard, it adds Illusion of Chaos, the way into the Dark Magician cards."
+          }
+        ]
+      },
+      {
+        "card": "Dark Magical Curtain",
+        "partners": [
+          {
+            "name": "Dark Magician",
+            "link": "summons",
+            "reason": "Then Dark Magician is banished for Dark Magician of Destruction."
+          }
+        ]
+      },
+      {
+        "card": "Mikanko Promise",
+        "partners": [
+          {
+            "name": "Ni-Ni the Mirror Mikanko",
+            "link": "summons",
+            "reason": "Ni-Ni, equipped from the Graveyard, takes an opponent's monster."
+          }
+        ]
+      }
+    ],
+    "videoList": {
+      "creator": "YRalps",
+      "url": "https://www.youtube.com/watch?v=Jsj2aewDLTE",
+      "main": [
+        {
+          "name": "Illusion of Chaos",
+          "count": 1
+        },
+        {
+          "name": "Ohime the Manifested Mikanko",
+          "count": 1
+        },
+        {
+          "name": "Nibiru, the Primal Being",
+          "count": 3
+        },
+        {
+          "name": "The Winged Dragon of Ra - Sphere Mode",
+          "count": 2
+        },
+        {
+          "name": "Lava Golem",
+          "count": 3
+        },
+        {
+          "name": "Ha-Re the Sword Mikanko",
+          "count": 1
+        },
+        {
+          "name": "Infernoble Knight - Renaud",
+          "count": 1
+        },
+        {
+          "name": "Ni-Ni the Mirror Mikanko",
+          "count": 1
+        },
+        {
+          "name": "Magician's Rod",
+          "count": 1
+        },
+        {
+          "name": "Magicians' Souls",
+          "count": 1
+        },
+        {
+          "name": "Bystial Druiswurm",
+          "count": 2
+        },
+        {
+          "name": "Dark Magician",
+          "count": 1
+        },
+        {
+          "name": "Dark Magical Curtain",
+          "count": 3
+        },
+        {
+          "name": "The Gaze of Timaeus",
+          "count": 1
+        },
+        {
+          "name": "Mikanko Water Arabesque",
+          "count": 1
+        },
+        {
+          "name": "Dark Magic Attack",
+          "count": 1
+        },
+        {
+          "name": "Mikanko Fire Dance",
+          "count": 1
+        },
+        {
+          "name": "\"Infernoble Arms - Durendal\"",
+          "count": 1
+        },
+        {
+          "name": "Mikanko Kagura",
+          "count": 1
+        },
+        {
+          "name": "Mikanko Promise",
+          "count": 1
+        }
+      ],
+      "extra": [
+        {
+          "name": "Dark Magician of Destruction",
+          "count": 1
+        },
+        {
+          "name": "Red-Eyes Dark Dragoon",
+          "count": 1
+        },
+        {
+          "name": "Herald of the Arc Light",
+          "count": 1
+        },
+        {
+          "name": "ASHLAN U1000",
+          "count": 1
+        },
+        {
+          "name": "S:P Little Knight",
+          "count": 1
+        },
+        {
+          "name": "Underworld Goddess of the Closed World",
+          "count": 1
+        },
+        {
+          "name": "A Bao A Qu, the Lightless Shadow",
+          "count": 1
+        },
+        {
+          "name": "I:P Masquerena",
+          "count": 1
+        },
+        {
+          "name": "Knightmare Phoenix",
+          "count": 1
+        }
+      ]
+    },
+    "scenarios": [
+      {
+        "id": "mikanko-t1",
+        "title": "Going first: the no-card combo",
+        "choice": "Going first",
+        "hand": [
+          "Dark Magical Curtain",
+          "Dark Magical Curtain"
+        ],
+        "requires": {
+          "turn": "first"
+        },
+        "skillPlan": {
+          "uses": true,
+          "note": "Both the Eatos effect and the Equip Spell effect."
+        },
+        "start": {
+          "hand": [
+            "Dark Magical Curtain",
+            "Dark Magical Curtain",
+            "Bystial Druiswurm",
+            "Unknown card"
+          ],
+          "note": "The creator's replay hand. None of these is needed to start. The fourth card was a Mulcharmy Fuwalos he has since removed."
+        },
+        "steps": [
+          {
+            "type": "skill",
+            "skill": "Ironclad Guardian's Domain",
+            "when": "Main Phase 1",
+            "needs": "No monster in your Graveyard",
+            "gives": "Guardian Eatos to your hand",
+            "used": true,
+            "reason": "This is what makes the combo need no card.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=Jsj2aewDLTE",
+              "timestamp": "13:54"
+            },
+            "moves": [
+              {
+                "card": "Guardian Eatos",
+                "from": "deck",
+                "to": "hand"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Guardian Eatos",
+            "action": "special-summon",
+            "reason": "Special Summon it.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=Jsj2aewDLTE",
+              "timestamp": "13:56"
+            },
+            "moves": [
+              {
+                "card": "Guardian Eatos",
+                "from": "hand",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "skill",
+            "skill": "Ironclad Guardian's Domain",
+            "when": "While you control Guardian Eatos",
+            "needs": "Guardian Eatos on your field",
+            "gives": "Water Arabesque and Durendal to your hand",
+            "used": true,
+            "reason": "Both Equip Spells search or summon.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=Jsj2aewDLTE",
+              "timestamp": "13:57"
+            },
+            "moves": [
+              {
+                "card": "Mikanko Water Arabesque",
+                "from": "deck",
+                "to": "hand"
+              },
+              {
+                "card": "\"Infernoble Arms - Durendal\"",
+                "from": "deck",
+                "to": "hand"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Mikanko Water Arabesque",
+            "action": "activate",
+            "reason": "Equip it to Eatos.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=Jsj2aewDLTE",
+              "timestamp": "14:01"
+            },
+            "moves": [
+              {
+                "card": "Mikanko Water Arabesque",
+                "from": "hand",
+                "to": "spell-trap-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Mikanko Water Arabesque",
+            "action": "activate",
+            "reason": "Summon Ha-Re from the Deck (she takes the equip) and return Eatos to your hand.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=Jsj2aewDLTE",
+              "timestamp": "14:02"
+            },
+            "moves": [
+              {
+                "card": "Ha-Re the Sword Mikanko",
+                "from": "deck",
+                "to": "monster-zone"
+              },
+              {
+                "card": "Guardian Eatos",
+                "from": "monster-zone",
+                "to": "hand"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Ha-Re the Sword Mikanko",
+            "action": "activate",
+            "reason": "Add Mikanko Fire Dance.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=Jsj2aewDLTE",
+              "timestamp": "14:03"
+            },
+            "moves": [
+              {
+                "card": "Mikanko Fire Dance",
+                "from": "deck",
+                "to": "hand"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Guardian Eatos",
+            "action": "special-summon",
+            "reason": "Your Graveyard still has no monster, so Eatos comes back.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=Jsj2aewDLTE",
+              "timestamp": "14:05"
+            },
+            "moves": [
+              {
+                "card": "Guardian Eatos",
+                "from": "hand",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "\"Infernoble Arms - Durendal\"",
+            "action": "activate",
+            "reason": "Equip Durendal.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=Jsj2aewDLTE",
+              "timestamp": "14:06"
+            },
+            "moves": [
+              {
+                "card": "\"Infernoble Arms - Durendal\"",
+                "from": "hand",
+                "to": "spell-trap-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "\"Infernoble Arms - Durendal\"",
+            "action": "activate",
+            "reason": "Destroy it and add Renaud.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=Jsj2aewDLTE",
+              "timestamp": "14:07"
+            },
+            "moves": [
+              {
+                "card": "Infernoble Knight - Renaud",
+                "from": "deck",
+                "to": "hand"
+              },
+              {
+                "card": "\"Infernoble Arms - Durendal\"",
+                "from": "spell-trap-zone",
+                "to": "graveyard"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Infernoble Knight - Renaud",
+            "action": "special-summon",
+            "reason": "You control a FIRE Warrior, so he arrives as a Tuner.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=Jsj2aewDLTE",
+              "timestamp": "14:10"
+            },
+            "moves": [
+              {
+                "card": "Infernoble Knight - Renaud",
+                "from": "hand",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Infernoble Knight - Renaud",
+            "action": "activate",
+            "reason": "Get Durendal back: a card to discard later.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=Jsj2aewDLTE",
+              "timestamp": "14:13"
+            },
+            "moves": [
+              {
+                "card": "\"Infernoble Arms - Durendal\"",
+                "from": "graveyard",
+                "to": "hand"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Herald of the Arc Light",
+            "action": "special-summon",
+            "reason": "Renaud + Ha-Re = Level 4.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=Jsj2aewDLTE",
+              "timestamp": "14:14"
+            },
+            "moves": [
+              {
+                "card": "Infernoble Knight - Renaud",
+                "from": "monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Ha-Re the Sword Mikanko",
+                "from": "monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Mikanko Water Arabesque",
+                "from": "spell-trap-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Herald of the Arc Light",
+                "from": "extra-deck",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Mikanko Fire Dance",
+            "action": "activate",
+            "reason": "Revive Ha-Re. You need a second Type and Attribute for ASHLAN (Eatos and Herald are both Fairies).",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=Jsj2aewDLTE",
+              "timestamp": "14:16"
+            },
+            "moves": [
+              {
+                "card": "Mikanko Fire Dance",
+                "from": "hand",
+                "to": "spell-trap-zone"
+              },
+              {
+                "card": "Ha-Re the Sword Mikanko",
+                "from": "graveyard",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "ASHLAN U1000",
+            "action": "special-summon",
+            "reason": "Link Summon with Herald and Ha-Re.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=Jsj2aewDLTE",
+              "timestamp": "14:18"
+            },
+            "moves": [
+              {
+                "card": "Herald of the Arc Light",
+                "from": "monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Ha-Re the Sword Mikanko",
+                "from": "monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Mikanko Fire Dance",
+                "from": "spell-trap-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "ASHLAN U1000",
+                "from": "extra-deck",
+                "to": "extra-monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Herald of the Arc Light",
+            "action": "activate",
+            "reason": "Sent to the Graveyard: add Illusion of Chaos.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=Jsj2aewDLTE",
+              "timestamp": "14:20"
+            },
+            "moves": [
+              {
+                "card": "Illusion of Chaos",
+                "from": "deck",
+                "to": "hand"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "ASHLAN U1000",
+            "action": "activate",
+            "reason": "Reveal Illusion of Chaos and add Ohime.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=Jsj2aewDLTE",
+              "timestamp": "14:22"
+            },
+            "moves": [
+              {
+                "card": "Ohime the Manifested Mikanko",
+                "from": "deck",
+                "to": "hand"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Illusion of Chaos",
+            "action": "activate",
+            "reason": "Add Magician's Rod and put Illusion of Chaos back on top of the Deck.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=Jsj2aewDLTE",
+              "timestamp": "14:25"
+            },
+            "moves": [
+              {
+                "card": "Magician's Rod",
+                "from": "deck",
+                "to": "hand"
+              },
+              {
+                "card": "Illusion of Chaos",
+                "from": "hand",
+                "to": "deck"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Magician's Rod",
+            "action": "normal-summon",
+            "reason": "You still have your Normal Summon.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=Jsj2aewDLTE",
+              "timestamp": "14:28"
+            },
+            "moves": [
+              {
+                "card": "Magician's Rod",
+                "from": "hand",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Magician's Rod",
+            "action": "activate",
+            "reason": "Add Dark Magical Curtain.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=Jsj2aewDLTE",
+              "timestamp": "14:30"
+            },
+            "moves": [
+              {
+                "card": "Dark Magical Curtain",
+                "from": "deck",
+                "to": "hand"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Dark Magical Curtain",
+            "action": "activate",
+            "reason": "Summon Dark Magician and add The Gaze of Timaeus.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=Jsj2aewDLTE",
+              "timestamp": "14:33"
+            },
+            "moves": [
+              {
+                "card": "Dark Magical Curtain",
+                "from": "hand",
+                "to": "graveyard"
+              },
+              {
+                "card": "Dark Magician",
+                "from": "deck",
+                "to": "monster-zone"
+              },
+              {
+                "card": "The Gaze of Timaeus",
+                "from": "deck",
+                "to": "hand"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Dark Magician of Destruction",
+            "action": "special-summon",
+            "reason": "Banish Dark Magician (a Spell was used this turn).",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=Jsj2aewDLTE",
+              "timestamp": "14:37"
+            },
+            "moves": [
+              {
+                "card": "Dark Magician",
+                "from": "monster-zone",
+                "to": "banished"
+              },
+              {
+                "card": "Dark Magician of Destruction",
+                "from": "extra-deck",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Dark Magician of Destruction",
+            "action": "activate",
+            "reason": "Add Magicians' Souls.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=Jsj2aewDLTE",
+              "timestamp": "14:38"
+            },
+            "moves": [
+              {
+                "card": "Magicians' Souls",
+                "from": "deck",
+                "to": "hand"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Knightmare Phoenix",
+            "action": "special-summon",
+            "reason": "A Fiend for the next Link.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=Jsj2aewDLTE",
+              "timestamp": "14:41"
+            },
+            "moves": [
+              {
+                "card": "Magician's Rod",
+                "from": "monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Dark Magician of Destruction",
+                "from": "monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Knightmare Phoenix",
+                "from": "extra-deck",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Magicians' Souls",
+            "action": "activate",
+            "reason": "Send Illusion of Chaos from the top of the Deck and Special Summon Souls.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=Jsj2aewDLTE",
+              "timestamp": "14:43"
+            },
+            "moves": [
+              {
+                "card": "Illusion of Chaos",
+                "from": "deck",
+                "to": "graveyard"
+              },
+              {
+                "card": "Magicians' Souls",
+                "from": "hand",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "A Bao A Qu, the Lightless Shadow",
+            "action": "special-summon",
+            "reason": "Phoenix + ASHLAN make the Link-4.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=Jsj2aewDLTE",
+              "timestamp": "14:47"
+            },
+            "moves": [
+              {
+                "card": "Knightmare Phoenix",
+                "from": "monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "ASHLAN U1000",
+                "from": "extra-monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "A Bao A Qu, the Lightless Shadow",
+                "from": "extra-deck",
+                "to": "extra-monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "A Bao A Qu, the Lightless Shadow",
+            "action": "activate",
+            "reason": "Discard a Curtain: A Bao A Qu leaves until the End Phase and Herald returns.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=Jsj2aewDLTE",
+              "timestamp": "14:50"
+            },
+            "moves": [
+              {
+                "card": "Dark Magical Curtain",
+                "from": "hand",
+                "to": "graveyard"
+              },
+              {
+                "card": "A Bao A Qu, the Lightless Shadow",
+                "from": "extra-monster-zone",
+                "to": "banished"
+              },
+              {
+                "card": "Herald of the Arc Light",
+                "from": "graveyard",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "I:P Masquerena",
+            "action": "special-summon",
+            "reason": "Link Summon with Souls and Eatos.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=Jsj2aewDLTE",
+              "timestamp": "14:53"
+            },
+            "moves": [
+              {
+                "card": "Magicians' Souls",
+                "from": "monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Guardian Eatos",
+                "from": "monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "I:P Masquerena",
+                "from": "extra-deck",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Ohime the Manifested Mikanko",
+            "action": "activate",
+            "reason": "Reveal Ohime, add Mikanko Promise, discard a spare card. Keep Ohime.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=Jsj2aewDLTE",
+              "timestamp": "14:55"
+            },
+            "moves": [
+              {
+                "card": "Mikanko Promise",
+                "from": "deck",
+                "to": "hand"
+              },
+              {
+                "card": "Dark Magical Curtain",
+                "from": "hand",
+                "to": "graveyard"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Mikanko Promise",
+            "action": "set",
+            "reason": "Set the Trap.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=Jsj2aewDLTE",
+              "timestamp": "14:57"
+            },
+            "moves": [
+              {
+                "card": "Mikanko Promise",
+                "from": "hand",
+                "to": "spell-trap-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "A Bao A Qu, the Lightless Shadow",
+            "action": "activate",
+            "reason": "It returns in the End Phase.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=Jsj2aewDLTE",
+              "timestamp": "14:59"
+            },
+            "moves": [
+              {
+                "card": "A Bao A Qu, the Lightless Shadow",
+                "from": "banished",
+                "to": "monster-zone"
+              }
+            ]
+          }
+        ],
+        "chainNotes": "Herald can be tributed to negate. A Bao A Qu can discard to destroy a card or revive Herald. I:P can make S:P Little Knight. Mikanko Promise brings Ni-Ni to take a monster. The Gaze of Timaeus makes Red-Eyes Dark Dragoon.",
+        "endBoard": "Herald of the Arc Light, I:P Masquerena, A Bao A Qu and a Set Mikanko Promise, with The Gaze of Timaeus and Ohime in hand.",
+        "weakSpots": "Draw Lock or Nibiru in the middle of the line stop it. Dark Magical Curtain in hand is your best answer to Droll & Lock Bird."
+      },
+      {
+        "id": "mikanko-t2",
+        "title": "Going second: vs Dark Magician",
+        "choice": "Going second",
+        "hand": [
+          "Lava Golem",
+          "Ni-Ni the Mirror Mikanko",
+          "Infernoble Knight - Renaud",
+          "Mikanko Kagura",
+          "Mikanko Promise"
+        ],
+        "requires": {
+          "turn": "second",
+          "hand": [
+            "Lava Golem"
+          ]
+        },
+        "skillPlan": {
+          "uses": true,
+          "note": "Both effects. The opponent has monsters, so the Equip Spells can be taken at once."
+        },
+        "start": {
+          "hand": [
+            "Lava Golem",
+            "Ni-Ni the Mirror Mikanko",
+            "Infernoble Knight - Renaud",
+            "Mikanko Kagura",
+            "Mikanko Promise"
+          ],
+          "note": "The creator's replay hand. The opponent's field is not tracked by the board."
+        },
+        "steps": [
+          {
+            "type": "skill",
+            "skill": "Ironclad Guardian's Domain",
+            "when": "Main Phase 1",
+            "needs": "No monster in your Graveyard",
+            "gives": "Guardian Eatos to your hand",
+            "used": true,
+            "reason": "Take Eatos first.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=Jsj2aewDLTE",
+              "timestamp": "18:33"
+            },
+            "moves": [
+              {
+                "card": "Guardian Eatos",
+                "from": "deck",
+                "to": "hand"
+              }
+            ]
+          },
+          {
+            "type": "skill",
+            "skill": "Ironclad Guardian's Domain",
+            "when": "The opponent controls a monster",
+            "needs": "An opponent monster",
+            "gives": "Water Arabesque and Durendal to your hand",
+            "used": true,
+            "reason": "You do not need Eatos on the field for this now.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=Jsj2aewDLTE",
+              "timestamp": "18:37"
+            },
+            "moves": [
+              {
+                "card": "Mikanko Water Arabesque",
+                "from": "deck",
+                "to": "hand"
+              },
+              {
+                "card": "\"Infernoble Arms - Durendal\"",
+                "from": "deck",
+                "to": "hand"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Lava Golem",
+            "action": "special-summon",
+            "reason": "Tribute 2 of their monsters and give them Lava Golem. It is on their field, so the board does not show it.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=Jsj2aewDLTE",
+              "timestamp": "18:42"
+            },
+            "moves": [
+              {
+                "card": "Lava Golem",
+                "from": "hand",
+                "to": "deck"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Guardian Eatos",
+            "action": "special-summon",
+            "reason": "Special Summon Eatos.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=Jsj2aewDLTE",
+              "timestamp": "18:44"
+            },
+            "moves": [
+              {
+                "card": "Guardian Eatos",
+                "from": "hand",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Mikanko Water Arabesque",
+            "action": "activate",
+            "reason": "Equip it to their Lava Golem.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=Jsj2aewDLTE",
+              "timestamp": "18:45"
+            },
+            "moves": [
+              {
+                "card": "Mikanko Water Arabesque",
+                "from": "hand",
+                "to": "spell-trap-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Mikanko Water Arabesque",
+            "action": "activate",
+            "reason": "Summon Ha-Re from the Deck; Lava Golem returns to your hand.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=Jsj2aewDLTE",
+              "timestamp": "18:47"
+            },
+            "moves": [
+              {
+                "card": "Ha-Re the Sword Mikanko",
+                "from": "deck",
+                "to": "monster-zone"
+              },
+              {
+                "card": "Lava Golem",
+                "from": "deck",
+                "to": "hand"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Ha-Re the Sword Mikanko",
+            "action": "activate",
+            "reason": "Add Mikanko Fire Dance.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=Jsj2aewDLTE",
+              "timestamp": "18:52"
+            },
+            "moves": [
+              {
+                "card": "Mikanko Fire Dance",
+                "from": "deck",
+                "to": "hand"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Infernoble Knight - Renaud",
+            "action": "special-summon",
+            "reason": "As a Tuner. They answer with The Gaze of Timaeus and end with two monsters again.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=Jsj2aewDLTE",
+              "timestamp": "18:54"
+            },
+            "moves": [
+              {
+                "card": "Infernoble Knight - Renaud",
+                "from": "hand",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Lava Golem",
+            "action": "special-summon",
+            "reason": "Give them Lava Golem a second time.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=Jsj2aewDLTE",
+              "timestamp": "19:04"
+            },
+            "moves": [
+              {
+                "card": "Lava Golem",
+                "from": "hand",
+                "to": "deck"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Herald of the Arc Light",
+            "action": "special-summon",
+            "reason": "Renaud + Ha-Re.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=Jsj2aewDLTE",
+              "timestamp": "19:08"
+            },
+            "moves": [
+              {
+                "card": "Infernoble Knight - Renaud",
+                "from": "monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Ha-Re the Sword Mikanko",
+                "from": "monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Mikanko Water Arabesque",
+                "from": "spell-trap-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Herald of the Arc Light",
+                "from": "extra-deck",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Herald of the Arc Light",
+            "action": "activate",
+            "reason": "They use Nibiru: tribute Herald to negate it, so Eatos survives.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=Jsj2aewDLTE",
+              "timestamp": "19:11"
+            },
+            "moves": [
+              {
+                "card": "Herald of the Arc Light",
+                "from": "monster-zone",
+                "to": "graveyard"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Herald of the Arc Light",
+            "action": "activate",
+            "reason": "Herald in the Graveyard adds a Ritual card. He already holds Kagura, so Ohime.",
+            "confidence": "medium",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=Jsj2aewDLTE",
+              "timestamp": "19:15"
+            },
+            "moves": [
+              {
+                "card": "Ohime the Manifested Mikanko",
+                "from": "deck",
+                "to": "hand"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Mikanko Kagura",
+            "action": "activate",
+            "reason": "Ritual Summon Ohime and destroy their Eternal Soul (1000 damage, as the card says). Eatos as the Tribute is inferred: it is the only Level 6 or higher monster you have.",
+            "confidence": "medium",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=Jsj2aewDLTE",
+              "timestamp": "19:18"
+            },
+            "moves": [
+              {
+                "card": "Mikanko Kagura",
+                "from": "hand",
+                "to": "graveyard"
+              },
+              {
+                "card": "Guardian Eatos",
+                "from": "monster-zone",
+                "to": "graveyard"
+              },
+              {
+                "card": "Ohime the Manifested Mikanko",
+                "from": "hand",
+                "to": "monster-zone"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "card": "Mikanko Fire Dance",
+            "action": "activate",
+            "reason": "Revive Ha-Re. Attacks by your Mikanko monsters into their Lava Golem damage the opponent, and they surrender.",
+            "confidence": "high",
+            "source": {
+              "url": "https://www.youtube.com/watch?v=Jsj2aewDLTE",
+              "timestamp": "19:44"
+            },
+            "moves": [
+              {
+                "card": "Mikanko Fire Dance",
+                "from": "hand",
+                "to": "spell-trap-zone"
+              },
+              {
+                "card": "Ha-Re the Sword Mikanko",
+                "from": "graveyard",
+                "to": "monster-zone"
+              }
+            ]
+          }
+        ],
+        "chainNotes": "Kagura destroys on resolution, so the opponent has to respond to the Spell itself.",
+        "endBoard": "Ohime and Ha-Re attack into the opponent's Lava Golem.",
+        "weakSpots": "This needs Lava Golem in hand, and the opponent's monsters to Tribute."
+      }
+    ]
   },
   "quasar": {
     "deck": "Quasar",
